@@ -9,7 +9,7 @@ const sourceRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const generatedRoot = resolve(sourceRoot, "..", "site-dist");
 const pageRoot = existsSync(join(generatedRoot, "index.html")) ? generatedRoot : sourceRoot;
 const outDir = join(sourceRoot, "qa", "responsive");
-const chromePath = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+const chromePath = process.env.CHROME_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const viewports = [
   { name: "320", width: 320, height: 1200 },
   { name: "390", width: 390, height: 1200 },

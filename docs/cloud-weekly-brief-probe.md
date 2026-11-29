@@ -1,0 +1,1 @@
+Non-publishing cloud connectivity test.

@@ -1,0 +1,68 @@
+name: Cloud weekly edition validation
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  weekly-validation:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.head_ref, 'codex/weekly-edition-')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Check out private inputs
+        uses: actions/checkout@v4
+        with:
+          repository: bstgeorges/st-georges-reg-horizon-private
+          ref: main
+          ssh-key: ${{ secrets.REG_HORIZON_PRIVATE_DATA_READ_KEY }}
+          path: .private-horizon
+          persist-credentials: false
+      # The repository is public: private validation details must never be
+      # printed into its Actions logs. Fail closed and investigate failures in
+      # a private environment rather than uploading logs here.
+      - name: Run private and release validations
+        shell: bash
+        run: |
+          set -eu
+          check() {
+            local label="$1"
+            shift
+            if ! "$@" > /tmp/weekly-validation.log 2>&1; then
+              echo "Failed: $label. Inspect details in a private environment."
+              exit 1
+            fi
+            echo "Passed: $label"
+          }
+          check 'load private inputs' node scripts/load_private_reg_horizon_data.mjs .private-horizon
+          check 'Signals data' npm run signals:validate
+          check 'candidate data' npm run signals:candidates:validate
+          check 'daily intelligence ledger' npm run daily:intelligence:validate
+          check 'weekly AI risk feed' npm run weekly:ai-risk:validate
+          check 'source registry' npm run signals:sources:validate
+          check 'briefing and release handoff tests' node --test scripts/reconcile_briefing_coverage.test.mjs scripts/assert_release_revision.test.mjs scripts/dispatch_verified_release.test.mjs
+          check 'Regulatory Horizon data' npm run reg-horizon:validate
+          check 'private deadline register' npm run deadline-register:validate
+          check 'Signals health' npm run signals:health:verify
+          check 'site build' npm run site:build
+          check 'site verification' npm run site:verify
+          check 'release order' npm run release:order
+          check 'release readiness' npm run release:readiness
+      - name: Run responsive checks
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: |
+          if ! npm run site:responsive > /tmp/weekly-responsive.log 2>&1; then
+            echo 'Responsive check failed; investigate in a private environment.'
+            exit 1
+          fi
+          echo 'Responsive check passed.'

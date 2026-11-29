@@ -1,44 +1,12 @@
 {
   "version": "2026-08-14",
-  "generatedAt": "2026-11-29T11:14:25.274Z",
+  "generatedAt": "2026-11-29T11:26:54.729Z",
   "windowDays": 14,
-  "mode": "live-snapshot-plus-reviewed-brief-overlay",
+  "mode": "live",
   "topics": [
     {
       "id": "ai",
       "candidates": [
-        {
-          "id": "56246bca6b6ca8bb",
-          "topicId": "ai",
-          "title": "Financial Stability Report – November 2026",
-          "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-          "publishedAt": "2026-11-26T00:00:00.000Z",
-          "dateSource": "daily-intelligence-verified",
-          "sourceRegistryId": "boe",
-          "sourceName": "Bank of England",
-          "sourceTier": "primary",
-          "sourceCategory": "daily-intelligence",
-          "ingestSourceId": "daily-intelligence-ledger",
-          "riskAreas": [],
-          "tags": [
-            "daily-intelligence"
-          ],
-          "matchedKeywords": [],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 75,
-          "reviewStatus": "candidate",
-          "sourceType": "daily-intelligence-ledger",
-          "whyCandidate": "Editorially approved daily intelligence item from 2026-11-27: The Bank identifies limits in operational resilience regulation for frontier AI risks.",
-          "dailyIntelligence": {
-            "entryId": "2026-11-27-boe-financial-stability",
-            "briefingDate": "2026-11-27",
-            "controlImplication": "Challenge scenarios involving shared providers and autonomous behaviour.",
-            "concepts": [
-              "systemic-ai-risk"
-            ]
-          }
-        },
         {
           "id": "5f4a2610d601bfa7",
           "topicId": "ai",
@@ -1302,42 +1270,6 @@
           "whyCandidate": "Pulled from AWS Security Blog via rss ingestion and matched the topic rules."
         },
         {
-          "id": "350ada7cfc09673a",
-          "topicId": "resilience",
-          "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
-          "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-          "publishedAt": "2026-11-23T10:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "uk-boe-pra",
-          "sourceName": "Bank of England and Prudential Regulation Authority",
-          "sourceTier": "primary",
-          "sourceCategory": "prudential",
-          "ingestSourceId": "boe-news-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "digital-resilience",
-            "balance-sheet"
-          ],
-          "tags": [
-            "prudential-policy",
-            "payments",
-            "operational-resilience",
-            "uk"
-          ],
-          "matchedKeywords": [
-            "recovery"
-          ],
-          "titleMatchedKeywords": [
-            "recovery"
-          ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 73,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
-        },
-        {
           "id": "5d6689d8f7973b3c",
           "topicId": "resilience",
           "title": "Transparency and predictability: a foundation for future resilience − speech by Katharine Braddick",
@@ -1451,38 +1383,6 @@
     {
       "id": "financial-crime",
       "candidates": [
-        {
-          "id": "54c244b6e60199d4",
-          "topicId": "financial-crime",
-          "title": "FinCEN Order FIN-2026-R002: temporary limited exceptive relief",
-          "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
-          "publishedAt": "2026-11-24T00:00:00.000Z",
-          "dateSource": "daily-intelligence-verified",
-          "sourceRegistryId": "fincen",
-          "sourceName": "Financial Crimes Enforcement Network",
-          "sourceTier": "primary",
-          "sourceCategory": "daily-intelligence",
-          "ingestSourceId": "daily-intelligence-ledger",
-          "riskAreas": [],
-          "tags": [
-            "daily-intelligence"
-          ],
-          "matchedKeywords": [],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 75,
-          "reviewStatus": "candidate",
-          "sourceType": "daily-intelligence-ledger",
-          "whyCandidate": "Editorially approved daily intelligence item from 2026-11-26: Affected filers must maintain other controls and account for delayed submissions.",
-          "dailyIntelligence": {
-            "entryId": "2026-11-26-fincen-relief",
-            "briefingDate": "2026-11-26",
-            "controlImplication": "Identify eligible filings and reconcile their submission by the order deadline.",
-            "concepts": [
-              "reporting-continuity"
-            ]
-          }
-        },
         {
           "id": "da83c58b48670d40",
           "topicId": "financial-crime",
@@ -1899,38 +1799,6 @@
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "ae6a9e994b3a32ff",
-          "topicId": "cyber",
-          "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
-          "publishedAt": "2026-11-25T18:09:06.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "microsoft-security",
-          "sourceName": "Microsoft Security Blog",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "microsoft-security-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "threat-intelligence"
-          ],
-          "matchedKeywords": [
-            "exploit",
-            "threat"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 93,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Microsoft Security Blog via rss ingestion and matched the topic rules."
         },
         {
           "id": "a91b47f6b68f80ba",
@@ -2467,6 +2335,37 @@
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Palo Alto Networks Unit 42 via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "54a59e192c6c4265",
+          "topicId": "cyber",
+          "title": "Recent Trends and Tactics of Agentic AI Attacks",
+          "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns",
+          "publishedAt": "2026-11-24T15:00:19.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "paloalto-unit42",
+          "sourceName": "Palo Alto Networks Unit 42",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "paloalto-unit42-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "threat-intelligence"
+          ],
+          "matchedKeywords": [
+            "threat"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 76,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Palo Alto Networks Unit 42 via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -2705,42 +2604,6 @@
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "350ada7cfc09673a",
-          "topicId": "technology-failure",
-          "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
-          "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-          "publishedAt": "2026-11-23T10:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "uk-boe-pra",
-          "sourceName": "Bank of England and Prudential Regulation Authority",
-          "sourceTier": "primary",
-          "sourceCategory": "prudential",
-          "ingestSourceId": "boe-news-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "digital-resilience",
-            "balance-sheet"
-          ],
-          "tags": [
-            "prudential-policy",
-            "payments",
-            "operational-resilience",
-            "uk"
-          ],
-          "matchedKeywords": [
-            "recovery"
-          ],
-          "titleMatchedKeywords": [
-            "recovery"
-          ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 73,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
         },
         {
           "id": "febda9ba9babfefd",
@@ -3041,39 +2904,6 @@
           "whyCandidate": "Pulled from Commission nationale de l'informatique et des libertés via sitemap ingestion and matched the topic rules."
         },
         {
-          "id": "3422cbd56f9f6765",
-          "topicId": "data",
-          "title": "Developers creating agentic AI services for consumers reminded to meet their data protection responsibilities",
-          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities",
-          "publishedAt": "2026-11-24T00:00:00.000Z",
-          "dateSource": "page-published",
-          "sourceRegistryId": "ico",
-          "sourceName": "UK Information Commissioner's Office",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "ico-news-sitemap",
-          "fetchType": "sitemap",
-          "riskAreas": [
-            "board-accountability",
-            "ai-and-models"
-          ],
-          "tags": [
-            "data-protection",
-            "privacy",
-            "governance",
-            "ai-data"
-          ],
-          "matchedKeywords": [
-            "data"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 75,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from UK Information Commissioner's Office via sitemap ingestion and matched the topic rules."
-        },
-        {
           "id": "4d8c2cf3fb9404c0",
           "topicId": "data",
           "title": "CEG Report on the Use of Data in the Insurance Sector",
@@ -3250,7 +3080,7 @@
           "topicId": "data",
           "title": "Journée RGPD à Poitiers : cybersécurité, IA et conformité au cœur des enjeux de protection des données",
           "url": "https://www.cnil.fr/fr/journee-rgpd-2026-poitiers",
-          "publishedAt": "2026-10-19T23:00:00.000Z",
+          "publishedAt": "2026-10-20T00:00:00.000Z",
           "dateSource": "page-published",
           "sourceRegistryId": "fr-cnil",
           "sourceName": "Commission nationale de l'informatique et des libertés",
@@ -3461,7 +3291,7 @@
           "topicId": "data",
           "title": "Consultation on confidentiality of data collected under SRS 604.0 | APRA",
           "url": "https://www.apra.gov.au/news-and-publications/consultation-confidentiality-data-collected-under-srs-6040",
-          "publishedAt": "2026-10-22T23:00:00.000Z",
+          "publishedAt": "2026-10-23T00:00:00.000Z",
           "dateSource": "page-published",
           "sourceRegistryId": "apra",
           "sourceName": "Australian Prudential Regulation Authority",
@@ -3681,7 +3511,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 5,
+      "acceptedCandidates": 3,
       "reason": "",
       "error": ""
     },
@@ -3921,7 +3751,7 @@
       "fetchType": "sitemap",
       "status": "ok",
       "fetchedEntries": 8,
-      "acceptedCandidates": 3,
+      "acceptedCandidates": 2,
       "reason": "",
       "error": ""
     },
@@ -4361,7 +4191,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 8,
+      "acceptedCandidates": 7,
       "reason": "",
       "error": ""
     },
@@ -4429,9 +4259,10 @@
       "sourceId": "daily-intelligence-ledger",
       "sourceRegistryId": "",
       "fetchType": "editorial-ledger",
-      "status": "ok",
-      "fetchedEntries": 2,
-      "acceptedCandidates": 2,
+      "status": "quiet",
+      "fetchedEntries": 5,
+      "acceptedCandidates": 0,
+      "reason": "no-approved-items",
       "error": ""
     },
     {

@@ -1,0 +1,24 @@
+name: Record verified production release
+on:
+  workflow_run:
+    workflows: ['Site release (Cloudflare)']
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+  statuses: write
+jobs:
+  record:
+    if: ${{ github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify canonical release and record status
+        env:
+          SOURCE_RUN_ID: ${{ github.event.workflow_run.id }}
+          SOURCE_SHA: ${{ github.event.workflow_run.head_sha }}
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/production-release-status.mjs

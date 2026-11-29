@@ -27,3 +27,11 @@ test('rejects mismatched SHA, branch, workflow and incomplete job pages without 
     await assert.rejects(()=>publishReleaseStatus({runId:id,sha,token:'test',request:s.request})); assert.equal(s.posts.length,0);
   }
 });
+
+test('accepts a successful manual production run only after production gates and rejects an ambiguous failed manual run',async()=>{
+  const manual=stub({...run,event:'workflow_dispatch'});
+  assert.equal((await publishReleaseStatus({runId:id,sha,token:'test',request:manual.request})).verified,true);
+  const failed=stub({...run,event:'workflow_dispatch',conclusion:'failure'});
+  await assert.rejects(()=>publishReleaseStatus({runId:id,sha,token:'test',request:failed.request}));
+  assert.equal(failed.posts.length,0);
+});

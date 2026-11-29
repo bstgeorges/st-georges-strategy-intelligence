@@ -22,9 +22,12 @@ export async function publishReleaseStatus({ runId, sha, token, request = fetch 
     return res.json();
   }
   const run = await get(`${base}/actions/runs/${runId}`);
-  if (String(run.id) !== String(runId) || run.path !== PATH || run.name !== 'Site release (Cloudflare)' || run.event !== 'push' || run.head_branch !== 'main' || run.head_repository?.full_name !== REPO || run.head_sha !== sha || run.status !== 'completed') {
-    throw new Error('Run is not the completed canonical main-branch push for the requested SHA');
+  if (String(run.id) !== String(runId) || run.path !== PATH || run.name !== 'Site release (Cloudflare)' || !['push', 'workflow_dispatch'].includes(run.event) || run.head_branch !== 'main' || run.head_repository?.full_name !== REPO || run.head_sha !== sha || run.status !== 'completed') {
+    throw new Error('Run is not the completed canonical main-branch release for the requested SHA');
   }
+  // A failed manual dispatch might have targeted dev. Leave it unclassified;
+  // only a successful run containing the production-only steps can qualify.
+  if (run.event === 'workflow_dispatch' && run.conclusion !== 'success') throw new Error('Failed manual target cannot be established');
   let verified = false;
   if (run.conclusion === 'success') {
     const result = await get(`${base}/actions/runs/${runId}/jobs?per_page=100`);

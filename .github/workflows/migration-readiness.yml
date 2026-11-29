@@ -58,6 +58,9 @@ jobs:
       - name: Check horizon sync script syntax
         run: node --check scripts/sync_reg_horizon.mjs
 
+      - name: Test verified production status handoff
+        run: node --test .github/scripts/production-release-status.test.mjs
+
       - name: Test briefing coverage reconciliation
         run: node --test scripts/reconcile_briefing_coverage.test.mjs
 

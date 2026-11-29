@@ -49,10 +49,15 @@ function collect(pages, kind, previous, through) {
     states.set(id, state);
     for (const turn of data.turns) for (const item of turn.items || []) {
       if (item.type !== "agentMessage" || typeof item.text !== "string") continue;
-      const heading = item.text.slice(0, 250);
-      const matches = kind === "daily" ? /daily\s+intelligence/i.test(heading) : /ai\s+risk\s*(?:&|&amp;|and)\s*frontier\s+brief/i.test(heading);
-      if (!matches) continue;
-      const date = issueDate(item.text);
+      // Briefings may follow an administrative preamble in the same message.
+      // Match a standalone issue heading, not a sentence discussing the briefing.
+      const heading = kind === "daily"
+        ? /^\s*(?:#{1,6}\s*)?(?:\*\*)?daily\s+intelligence(?:\s+briefing)?(?:\*\*)?\s*(?:[·|—–-]|$)/im.exec(item.text)
+        : /^\s*(?:#{1,6}\s*)?(?:\*\*)?ai\s+risk\s*(?:&|&amp;|and)\s*frontier\s+brief(?:\*\*)?\s*$/im.exec(item.text);
+      if (!heading) continue;
+      // A documented format example is not an undated delivered issue.
+      if (kind === "daily" && /^\s*(?:#{1,6}\s*)?(?:\*\*)?daily\s+intelligence\s*[·|—–-]\s*\\?\[DATE\\?\]/i.test(item.text.slice(heading.index))) continue;
+      const date = issueDate(item.text.slice(heading.index));
       if (!date) throw new Error(`A ${kind} briefing has no recognizable issue date; inspect it rather than silently excluding it.`);
       if (date <= previous || date > through) continue;
       if (item.truncated) throw new Error(`The ${kind} issue dated ${date} was truncated; its full content is required.`);

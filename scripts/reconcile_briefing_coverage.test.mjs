@@ -14,6 +14,13 @@ test("reads multiple messages in one turn and records absent days without failin
   assert.equal(report.latestWeekly.date, "2026-11-13");
 });
 
+test("finds issues after a preamble and ignores administrative mentions", () => {
+  const mixed = page("d", [["admin", "I updated the Daily Intelligence Briefing instructions.\nDAILY INTELLIGENCE · \\[DATE\\] · 07:00 UK"], ["revised", `${"Administrative preamble. ".repeat(30)}\n\nDAILY INTELLIGENCE · SUNDAY 15 NOVEMBER 2026\nRevised issue`]]);
+  assert.deepEqual(reconcileBriefings({ ...args, dailyPages: [mixed] }).daily.map((issue) => issue.id || issue.messageId), ["revised"]);
+  mixed.turns[0].items[1].truncated = true;
+  assert.throws(() => reconcileBriefings({ ...args, dailyPages: [mixed] }), /truncated/);
+});
+
 test("combines continuations and rejects incomplete pagination or truncated current issues", () => {
   const more = page("d2", [["4", "Daily Intelligence Briefing\nMonday, 9 November 2026\nissue"]]);
   assert.ok(!reconcileBriefings({ ...args, dailyPages: [daily, more] }).missingDays.includes("2026-11-09"));

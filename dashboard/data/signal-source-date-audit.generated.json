@@ -1,18 +1,96 @@
 {
-  "generatedAt": "2026-11-22T12:26:50.806Z",
+  "generatedAt": "2026-11-29T11:25:35.807Z",
   "source": "site/data/signals.json",
-  "edition": "2026-11-22",
-  "rowCount": 71,
-  "uniqueUrlCount": 70,
+  "edition": "2026-11-29",
+  "rowCount": 68,
+  "uniqueUrlCount": 67,
   "summary": {
-    "match": 26,
+    "match": 23,
     "candidate-match": 22,
-    "restricted": 4,
+    "restricted": 3,
     "evergreen": 12,
-    "manual-verified": 5,
+    "manual-verified": 6,
     "no-source-date-found": 1
   },
   "results": [
+    {
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "finalUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "status": 200,
+      "expectedDates": [
+        "2026-11-26"
+      ],
+      "sourceDate": "2026-11-26",
+      "sourceDateEvidence": "time.datetime",
+      "candidates": [
+        {
+          "date": "2026-11-26",
+          "source": "time.datetime"
+        },
+        {
+          "date": "2026-11-26",
+          "source": "body.iso"
+        },
+        {
+          "date": "2026-11-24",
+          "source": "body.iso"
+        },
+        {
+          "date": "2026-09-30",
+          "source": "body.iso"
+        },
+        {
+          "date": "2026-11-26",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-11-18",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-11-12",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-10-30",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-11-13",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-10-14",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-10-28",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-11-17",
+          "source": "body.human"
+        }
+      ],
+      "result": "match",
+      "confidence": "verified",
+      "rows": [
+        {
+          "topic": "ai",
+          "section": "top5",
+          "title": "The Bank sees limits in third-party oversight of frontier AI",
+          "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+          "displayedDate": "2026-11-26",
+          "displayedSourceDate": "2026-11-26",
+          "displayedSourceDates": [
+            "2026-11-26"
+          ],
+          "sourceLabel": "Primary / Bank of England / 2026-11-26",
+          "sourceType": "regulator",
+          "manualVerification": null
+        }
+      ]
+    },
     {
       "url": "https://openai.com/index/combatting-adversarial-distillation",
       "finalUrl": "https://openai.com/index/combatting-adversarial-distillation/",
@@ -20,11 +98,11 @@
       "expectedDates": [
         "2026-11-20"
       ],
-      "sourceDate": "2026-11-20",
+      "sourceDate": "2026-11-24",
       "sourceDateEvidence": "body.iso",
       "candidates": [
         {
-          "date": "2026-11-20",
+          "date": "2026-11-24",
           "source": "body.iso"
         },
         {
@@ -32,12 +110,12 @@
           "source": "body.month-first"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-24",
           "source": "body.month-first"
         }
       ],
-      "result": "match",
-      "confidence": "verified",
+      "result": "candidate-match",
+      "confidence": "candidate-match",
       "rows": [
         {
           "topic": "ai",
@@ -120,11 +198,15 @@
           "source": "body.month-first"
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-11-23",
           "source": "body.month-first"
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-22",
+          "source": "body.month-first"
+        },
+        {
+          "date": "2026-11-18",
           "source": "body.month-first"
         }
       ],
@@ -178,6 +260,10 @@
           "source": "body.iso"
         },
         {
+          "date": "2026-11-25",
+          "source": "body.iso"
+        },
+        {
           "date": "2026-11-06",
           "source": "body.iso"
         },
@@ -204,10 +290,6 @@
         {
           "date": "2025-03-11",
           "source": "body.iso"
-        },
-        {
-          "date": "2026-01-29",
-          "source": "body.iso"
         }
       ],
       "result": "match",
@@ -229,84 +311,6 @@
             "status": "manual-verified",
             "verifiedDate": "2026-11-08",
             "reason": "METR's primary assessment is dated 5 November 2026 and gives the 1.9x estimate, 95% confidence interval, redaction caveat and uncertainty."
-          }
-        }
-      ]
-    },
-    {
-      "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026",
-      "finalUrl": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026",
-      "status": 200,
-      "expectedDates": [
-        "2026-10-26"
-      ],
-      "sourceDate": "2026-11-20",
-      "sourceDateEvidence": "time.datetime",
-      "candidates": [
-        {
-          "date": "2026-11-20",
-          "source": "time.datetime"
-        },
-        {
-          "date": "2026-11-20",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-11-19",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-11-17",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-11-16",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-10-26",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-11-20",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-11-19",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-11-18",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-11-17",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-11-16",
-          "source": "body.human"
-        }
-      ],
-      "result": "candidate-match",
-      "confidence": "candidate-match",
-      "rows": [
-        {
-          "topic": "ai",
-          "section": "top5",
-          "title": "AI policies are more common than post-deployment controls",
-          "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026",
-          "displayedDate": "2026-10-26",
-          "displayedSourceDate": "2026-10-26",
-          "displayedSourceDates": [
-            "2026-10-26"
-          ],
-          "sourceLabel": "Primary / Bank of England and Financial Conduct Authority / 2026-10-26",
-          "sourceType": "regulator",
-          "manualVerification": {
-            "status": "manual-verified",
-            "verifiedDate": "2026-11-02",
-            "reason": "Bank of England report dated 26 October 2026 displays the survey findings used here: 94% firm-wide policies, about half for the three post-deployment controls, and response-basis caveats."
           }
         }
       ]
@@ -424,6 +428,60 @@
       ]
     },
     {
+      "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+      "finalUrl": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+      "status": 200,
+      "expectedDates": [
+        "2026-11-23"
+      ],
+      "sourceDate": "2026-11-26",
+      "sourceDateEvidence": "time.datetime",
+      "candidates": [
+        {
+          "date": "2026-11-26",
+          "source": "time.datetime"
+        },
+        {
+          "date": "2026-11-26",
+          "source": "body.iso"
+        },
+        {
+          "date": "2026-11-24",
+          "source": "body.iso"
+        },
+        {
+          "date": "2026-11-23",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-11-26",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-11-24",
+          "source": "body.human"
+        }
+      ],
+      "result": "candidate-match",
+      "confidence": "candidate-match",
+      "rows": [
+        {
+          "topic": "resilience",
+          "section": "top5",
+          "title": "Insurance stress testing exposed recovery-action dependencies",
+          "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+          "displayedDate": "2026-11-23",
+          "displayedSourceDate": "2026-11-23",
+          "displayedSourceDates": [
+            "2026-11-23"
+          ],
+          "sourceLabel": "Primary / Bank of England and Prudential Regulation Authority / 2026-11-23",
+          "sourceType": "regulator",
+          "manualVerification": null
+        }
+      ]
+    },
+    {
       "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026",
       "finalUrl": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026",
       "status": 200,
@@ -512,10 +570,6 @@
           "source": "body.iso"
         },
         {
-          "date": "2026-11-10",
-          "source": "body.iso"
-        },
-        {
           "date": "2026-10-22",
           "source": "body.human"
         },
@@ -525,10 +579,6 @@
         },
         {
           "date": "2026-11-11",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-11-10",
           "source": "body.human"
         }
       ],
@@ -562,28 +612,28 @@
       "expectedDates": [
         "2026-10-23"
       ],
-      "sourceDate": "2026-11-18",
-      "sourceDateEvidence": "body.iso",
+      "sourceDate": "2026-10-23",
+      "sourceDateEvidence": "body.month-first",
       "candidates": [
-        {
-          "date": "2026-11-18",
-          "source": "body.iso"
-        },
         {
           "date": "2026-10-23",
           "source": "body.month-first"
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-11-24",
           "source": "body.month-first"
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-23",
+          "source": "body.month-first"
+        },
+        {
+          "date": "2026-11-18",
           "source": "body.month-first"
         }
       ],
-      "result": "candidate-match",
-      "confidence": "candidate-match",
+      "result": "match",
+      "confidence": "verified",
       "rows": [
         {
           "topic": "resilience",
@@ -672,84 +722,6 @@
       ]
     },
     {
-      "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/capital-adequacy-requirements-car-2027-chapter-9-market-risk",
-      "finalUrl": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/capital-adequacy-requirements-car-2027-chapter-9-market-risk",
-      "status": 200,
-      "expectedDates": [
-        "2026-09-10"
-      ],
-      "sourceDate": "2026-09-14",
-      "sourceDateEvidence": "body.iso",
-      "candidates": [
-        {
-          "date": "2026-09-14",
-          "source": "body.iso"
-        },
-        {
-          "date": "2025-10-24",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-09-10",
-          "source": "body.iso"
-        },
-        {
-          "date": "2027-01-31",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2026-09-10",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2020-05-01",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2012-12-31",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2013-01-01",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2020-10-31",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2015-11-01",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2016-01-31",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2019-01-01",
-          "source": "body.month-first"
-        }
-      ],
-      "result": "candidate-match",
-      "confidence": "candidate-match",
-      "rows": [
-        {
-          "topic": "resilience",
-          "section": "top5",
-          "title": "OSFI’s 2027 market-risk standard sets a timetable for model and data evidence",
-          "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/capital-adequacy-requirements-car-2027-chapter-9-market-risk",
-          "displayedDate": "2026-09-10",
-          "displayedSourceDate": "2026-09-10",
-          "displayedSourceDates": [
-            "2026-09-10"
-          ],
-          "sourceLabel": "Primary / Office of the Superintendent of Financial Institutions / 2026-09-10",
-          "sourceType": "regulator",
-          "manualVerification": null
-        }
-      ]
-    },
-    {
       "url": "https://www.fca.org.uk/firms/operational-resilience",
       "finalUrl": "https://www.fca.org.uk/firms/operational-resilience",
       "status": 200,
@@ -792,11 +764,11 @@
           "source": "body.human"
         },
         {
-          "date": "2026-09-15",
+          "date": "2017-05-17",
           "source": "body.slash"
         },
         {
-          "date": "2017-05-17",
+          "date": "2026-09-15",
           "source": "body.slash"
         },
         {
@@ -828,35 +800,6 @@
             "reviewedDate": "2026-07-21",
             "reason": "Current FCA operational-resilience expectations page retained as a live control baseline; it is not a dated weekly publication."
           }
-        }
-      ]
-    },
-    {
-      "url": "https://www.ft.com/content/32b5af43-6ceb-452d-ac2f-d4cda3f4938c",
-      "finalUrl": "https://www.ft.com/content/32b5af43-6ceb-452d-ac2f-d4cda3f4938c",
-      "status": 403,
-      "expectedDates": [
-        "2026-06-01"
-      ],
-      "sourceDate": "",
-      "sourceDateEvidence": "",
-      "candidates": [],
-      "result": "restricted",
-      "confidence": "restricted",
-      "rows": [
-        {
-          "topic": "resilience",
-          "section": "stillMaterial",
-          "title": "HSBC Australia penalty keeps complaint ageing in the resilience narrative",
-          "url": "https://www.ft.com/content/32b5af43-6ceb-452d-ac2f-d4cda3f4938c",
-          "displayedDate": "2026-06-01",
-          "displayedSourceDate": "2026-06-01",
-          "displayedSourceDates": [
-            "2026-06-01"
-          ],
-          "sourceLabel": "Financial reporting / Financial Times / 2026-06-01",
-          "sourceType": "financial reporting",
-          "manualVerification": null
         }
       ]
     },
@@ -963,7 +906,7 @@
           "source": "body.month-first"
         },
         {
-          "date": "2019-05-19",
+          "date": "2025-02-06",
           "source": "body.month-first"
         }
       ],
@@ -993,23 +936,19 @@
       "expectedDates": [
         "2026-11-16"
       ],
-      "sourceDate": "2026-11-20",
+      "sourceDate": "2026-11-27",
       "sourceDateEvidence": "time.datetime",
       "candidates": [
         {
-          "date": "2026-11-20",
+          "date": "2026-11-27",
           "source": "time.datetime"
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-27",
           "source": "body.iso"
         },
         {
-          "date": "2026-11-19",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-11-16",
+          "date": "2026-11-26",
           "source": "body.iso"
         },
         {
@@ -1017,15 +956,15 @@
           "source": "body.human"
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-27",
           "source": "body.human"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-26",
           "source": "body.human"
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-11-25",
           "source": "body.human"
         }
       ],
@@ -1055,23 +994,19 @@
       "expectedDates": [
         "2026-10-09"
       ],
-      "sourceDate": "2026-11-19",
+      "sourceDate": "2026-11-26",
       "sourceDateEvidence": "time.datetime",
       "candidates": [
         {
-          "date": "2026-11-19",
+          "date": "2026-11-26",
           "source": "time.datetime"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-26",
           "source": "body.iso"
         },
         {
-          "date": "2026-11-13",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-11-10",
+          "date": "2026-11-25",
           "source": "body.iso"
         },
         {
@@ -1083,19 +1018,11 @@
           "source": "body.human"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-26",
           "source": "body.human"
         },
         {
-          "date": "2026-11-18",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-11-13",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-11-10",
+          "date": "2026-11-25",
           "source": "body.human"
         }
       ],
@@ -1175,27 +1102,19 @@
       "expectedDates": [
         "2026-09-22"
       ],
-      "sourceDate": "2026-11-20",
+      "sourceDate": "2026-11-27",
       "sourceDateEvidence": "time.datetime",
       "candidates": [
         {
-          "date": "2026-11-20",
+          "date": "2026-11-27",
           "source": "time.datetime"
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-27",
           "source": "body.iso"
         },
         {
-          "date": "2026-11-19",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-11-17",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-11-16",
+          "date": "2026-11-26",
           "source": "body.iso"
         },
         {
@@ -1219,11 +1138,15 @@
           "source": "body.human"
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-27",
           "source": "body.human"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-26",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-11-25",
           "source": "body.human"
         }
       ],
@@ -1418,9 +1341,13 @@
       "expectedDates": [
         "2026-06-10"
       ],
-      "sourceDate": "2026-11-16",
+      "sourceDate": "2026-11-25",
       "sourceDateEvidence": "body.human",
       "candidates": [
+        {
+          "date": "2026-11-25",
+          "source": "body.human"
+        },
         {
           "date": "2026-11-16",
           "source": "body.human"
@@ -1492,9 +1419,13 @@
       "expectedDates": [
         "2026-11-11"
       ],
-      "sourceDate": "2026-11-16",
+      "sourceDate": "2026-11-25",
       "sourceDateEvidence": "body.human",
       "candidates": [
+        {
+          "date": "2026-11-25",
+          "source": "body.human"
+        },
         {
           "date": "2026-11-16",
           "source": "body.human"
@@ -1726,11 +1657,11 @@
           "source": "body.human"
         },
         {
-          "date": "2026-10-23",
+          "date": "2026-10-14",
           "source": "body.slash"
         },
         {
-          "date": "2026-10-14",
+          "date": "2026-10-23",
           "source": "body.slash"
         }
       ],
@@ -1827,7 +1758,7 @@
           "source": "body.human"
         },
         {
-          "date": "2025-06-05",
+          "date": "2026-11-18",
           "source": "body.human"
         },
         {
@@ -1876,56 +1807,6 @@
       ]
     },
     {
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esmas-annual-data-report-shows-increased-quality-wider-use-and-digital",
-      "finalUrl": "https://www.esma.europa.eu/press-news/esma-news/esmas-annual-data-report-shows-increased-quality-wider-use-and-digital",
-      "status": 200,
-      "expectedDates": [
-        "2026-05-29"
-      ],
-      "sourceDate": "2026-05-29",
-      "sourceDateEvidence": "body.slash",
-      "candidates": [
-        {
-          "date": "2026-05-29",
-          "source": "body.slash"
-        },
-        {
-          "date": "2026-11-18",
-          "source": "body.slash"
-        },
-        {
-          "date": "2026-10-22",
-          "source": "body.slash"
-        },
-        {
-          "date": "2026-10-16",
-          "source": "body.slash"
-        },
-        {
-          "date": "2026-09-30",
-          "source": "body.slash"
-        }
-      ],
-      "result": "match",
-      "confidence": "verified",
-      "rows": [
-        {
-          "topic": "market-structure",
-          "section": "stillMaterial",
-          "title": "ESMA's sixth data-quality report shows measurable effects of transaction-reporting burden reduction across EU market infrastructure",
-          "url": "https://www.esma.europa.eu/press-news/esma-news/esmas-annual-data-report-shows-increased-quality-wider-use-and-digital",
-          "displayedDate": "2026-05-29",
-          "displayedSourceDate": "2026-05-29",
-          "displayedSourceDates": [
-            "2026-05-29"
-          ],
-          "sourceLabel": "Primary / ESMA / 2026-05-29",
-          "sourceType": "regulator",
-          "manualVerification": null
-        }
-      ]
-    },
-    {
       "url": "https://eur-lex.europa.eu/eli/reg/2024/3005/oj",
       "finalUrl": "https://eur-lex.europa.eu/eli/reg/2024/3005/oj",
       "status": 202,
@@ -1951,6 +1832,39 @@
           "sourceLabel": "Primary / EUR-Lex ESG ratings / applies 2026-07-02",
           "sourceType": "regulator",
           "manualVerification": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+      "finalUrl": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+      "status": 200,
+      "expectedDates": [
+        "2026-11-24"
+      ],
+      "sourceDate": "",
+      "sourceDateEvidence": "",
+      "candidates": [],
+      "result": "manual-verified",
+      "confidence": "unknown",
+      "rows": [
+        {
+          "topic": "financial-crime",
+          "section": "top5",
+          "title": "Filing relief creates a bounded reconciliation task",
+          "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+          "displayedDate": "2026-11-24",
+          "displayedSourceDate": "2026-11-24",
+          "displayedSourceDates": [
+            "2026-11-24"
+          ],
+          "sourceLabel": "Primary / Financial Crimes Enforcement Network / 2026-11-24",
+          "sourceType": "regulator",
+          "manualVerification": {
+            "status": "manual-verified",
+            "verifiedDate": "2026-11-29",
+            "reason": "FinCEN order FIN-2026-R002 displays its 24 November 2026 issue date on page one. The primary order and its scope were read directly on 29 November."
+          }
         }
       ]
     },
@@ -2099,56 +2013,6 @@
       ]
     },
     {
-      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-206mr-scams-and-governance-failures-dominate-misconduct-report",
-      "finalUrl": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-206mr-scams-and-governance-failures-dominate-misconduct-report",
-      "status": 200,
-      "expectedDates": [
-        "2026-09-03"
-      ],
-      "sourceDate": "2026-09-03",
-      "sourceDateEvidence": "body.human",
-      "candidates": [
-        {
-          "date": "2026-09-02",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-09-11",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-09-03",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-06-30",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-09-11",
-          "source": "body.slash"
-        }
-      ],
-      "result": "match",
-      "confidence": "verified",
-      "rows": [
-        {
-          "topic": "financial-crime",
-          "section": "top5",
-          "title": "ASIC's misconduct data turns reporting channels into a control-intelligence test",
-          "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-206mr-scams-and-governance-failures-dominate-misconduct-report",
-          "displayedDate": "2026-09-03",
-          "displayedSourceDate": "2026-09-03",
-          "displayedSourceDates": [
-            "2026-09-03"
-          ],
-          "sourceLabel": "Primary / Australian Securities and Investments Commission / 2026-09-03",
-          "sourceType": "regulator",
-          "manualVerification": null
-        }
-      ]
-    },
-    {
       "url": "https://handbook.fca.org.uk/handbook/FCG/1/",
       "finalUrl": "https://handbook.fca.org.uk/handbook/fcg1",
       "status": 200,
@@ -2182,60 +2046,6 @@
       ]
     },
     {
-      "url": "https://www.jmlsg.org.uk/latest-news/jmlsg-consultation-part-i-2/",
-      "finalUrl": "https://www.jmlsg.org.uk/latest-news/jmlsg-consultation-part-i-2/",
-      "status": 200,
-      "expectedDates": [
-        "2026-06-01"
-      ],
-      "sourceDate": "2026-06-01",
-      "sourceDateEvidence": "body.human",
-      "candidates": [
-        {
-          "date": "2026-06-01",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-09-03",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-02-04",
-          "source": "body.human"
-        },
-        {
-          "date": "2025-11-17",
-          "source": "body.human"
-        },
-        {
-          "date": "2025-08-27",
-          "source": "body.human"
-        },
-        {
-          "date": "2025-07-11",
-          "source": "body.human"
-        }
-      ],
-      "result": "match",
-      "confidence": "verified",
-      "rows": [
-        {
-          "topic": "financial-crime",
-          "section": "stillMaterial",
-          "title": "JMLSG consults on Part I amendments covering MLRO cross-border oversight and bank-insolvency exceptions",
-          "url": "https://www.jmlsg.org.uk/latest-news/jmlsg-consultation-part-i-2/",
-          "displayedDate": "2026-06-01",
-          "displayedSourceDate": "2026-06-01",
-          "displayedSourceDates": [
-            "2026-06-01"
-          ],
-          "sourceLabel": "Industry guidance / JMLSG / 2026-06-01",
-          "sourceType": "regulator",
-          "manualVerification": null
-        }
-      ]
-    },
-    {
       "url": "https://www.fca.org.uk/firms/financial-crime/money-laundering-terrorist-financing/cryptoassets-aml-ctf-regime",
       "finalUrl": "https://www.fca.org.uk/firms/financial-crime/money-laundering-terrorist-financing/cryptoassets-aml-ctf-regime",
       "status": 200,
@@ -2262,11 +2072,11 @@
           "source": "body.human"
         },
         {
-          "date": "2026-02-12",
+          "date": "2019-10-24",
           "source": "body.slash"
         },
         {
-          "date": "2019-10-24",
+          "date": "2026-02-12",
           "source": "body.slash"
         },
         {
@@ -2450,6 +2260,44 @@
       ]
     },
     {
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
+      "finalUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+      "status": 200,
+      "expectedDates": [
+        "2026-11-25"
+      ],
+      "sourceDate": "2026-11-25",
+      "sourceDateEvidence": "url.path",
+      "candidates": [
+        {
+          "date": "2026-29-04",
+          "source": "body.slash"
+        },
+        {
+          "date": "2026-11-25",
+          "source": "url.path"
+        }
+      ],
+      "result": "match",
+      "confidence": "verified",
+      "rows": [
+        {
+          "topic": "cyber",
+          "section": "top5",
+          "title": "Microsoft maps the operational traces of ARTEX activity",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
+          "displayedDate": "2026-11-25",
+          "displayedSourceDate": "2026-11-25",
+          "displayedSourceDates": [
+            "2026-11-25"
+          ],
+          "sourceLabel": "Primary / Microsoft Security Blog / 2026-11-25",
+          "sourceType": "company announcement",
+          "manualVerification": null
+        }
+      ]
+    },
+    {
       "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2",
       "finalUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
       "status": 200,
@@ -2592,60 +2440,6 @@
       ]
     },
     {
-      "url": "https://blog.talosintelligence.com/uat-11473-keydrift",
-      "finalUrl": "https://blog.talosintelligence.com/uat-11473-keydrift/",
-      "status": 200,
-      "expectedDates": [
-        "2026-10-28"
-      ],
-      "sourceDate": "2026-10-28",
-      "sourceDateEvidence": "time.datetime",
-      "candidates": [
-        {
-          "date": "2026-10-28",
-          "source": "time.datetime"
-        },
-        {
-          "date": "2026-10-28",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2026-11-17",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2026-11-13",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2026-10-21",
-          "source": "body.month-first"
-        }
-      ],
-      "result": "match",
-      "confidence": "verified",
-      "rows": [
-        {
-          "topic": "cyber",
-          "section": "top5",
-          "title": "Historical KeyDrift activity exposes Cisco SD-WAN control-plane compromise paths",
-          "url": "https://blog.talosintelligence.com/uat-11473-keydrift",
-          "displayedDate": "2026-10-28",
-          "displayedSourceDate": "2026-10-28",
-          "displayedSourceDates": [
-            "2026-10-28"
-          ],
-          "sourceLabel": "Primary / Cisco Talos Intelligence Group / 2026-10-28",
-          "sourceType": "company announcement",
-          "manualVerification": {
-            "status": "manual-verified",
-            "verifiedDate": "2026-11-02",
-            "reason": "Cisco Talos’s primary threat advisory is dated 28 October 2026 and describes historical UAT-11473 activity and KeyDrift; no claim of current exploitation is made."
-          }
-        }
-      ]
-    },
-    {
       "url": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
       "finalUrl": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
       "status": 200,
@@ -2736,47 +2530,35 @@
       "expectedDates": [
         "2026-07-09"
       ],
-      "sourceDate": "2026-11-20",
+      "sourceDate": "2026-11-27",
       "sourceDateEvidence": "body.iso",
       "candidates": [
         {
-          "date": "2026-11-20",
+          "date": "2026-11-27",
           "source": "body.iso"
         },
         {
-          "date": "2026-11-23",
+          "date": "2026-11-30",
           "source": "body.iso"
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-11-25",
           "source": "body.iso"
         },
         {
-          "date": "2026-11-21",
+          "date": "2026-11-28",
           "source": "body.iso"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-09",
           "source": "body.iso"
         },
         {
-          "date": "2026-11-17",
+          "date": "2023-08-01",
           "source": "body.iso"
         },
         {
-          "date": "2026-12-01",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-11-13",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-11-16",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-11-10",
+          "date": "2025-03-01",
           "source": "body.iso"
         },
         {
@@ -2784,7 +2566,15 @@
           "source": "body.iso"
         },
         {
-          "date": "2026-11-09",
+          "date": "2026-11-23",
+          "source": "body.iso"
+        },
+        {
+          "date": "2026-11-26",
+          "source": "body.iso"
+        },
+        {
+          "date": "2026-11-20",
           "source": "body.iso"
         }
       ],
@@ -3114,11 +2904,11 @@
           "source": "body.human"
         },
         {
-          "date": "2026-10-30",
+          "date": "2026-03-15",
           "source": "body.slash"
         },
         {
-          "date": "2026-03-15",
+          "date": "2026-10-30",
           "source": "body.slash"
         },
         {
@@ -3189,32 +2979,32 @@
       "expectedDates": [
         "2026-06-03"
       ],
-      "sourceDate": "2026-06-03",
-      "sourceDateEvidence": "body.slash",
+      "sourceDate": "2026-11-09",
+      "sourceDateEvidence": "body.human",
       "candidates": [
+        {
+          "date": "2026-11-09",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-10-16",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-10-08",
+          "source": "body.human"
+        },
         {
           "date": "2026-06-03",
           "source": "body.slash"
         },
         {
-          "date": "2026-11-09",
-          "source": "body.slash"
-        },
-        {
-          "date": "2026-10-16",
-          "source": "body.slash"
-        },
-        {
           "date": "2026-10-13",
-          "source": "body.slash"
-        },
-        {
-          "date": "2026-10-08",
           "source": "body.slash"
         }
       ],
-      "result": "match",
-      "confidence": "verified",
+      "result": "candidate-match",
+      "confidence": "candidate-match",
       "rows": [
         {
           "topic": "technology-failure",
@@ -3259,11 +3049,11 @@
           "source": "body.human"
         },
         {
-          "date": "2024-11-12",
+          "date": "2023-12-06",
           "source": "body.slash"
         },
         {
-          "date": "2023-12-06",
+          "date": "2024-11-12",
           "source": "body.slash"
         },
         {
@@ -3289,6 +3079,52 @@
             "2024-11-12"
           ],
           "sourceLabel": "Official source / FCA critical third parties",
+          "sourceType": "regulator",
+          "manualVerification": null
+        }
+      ]
+    },
+    {
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities",
+      "finalUrl": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities",
+      "status": 200,
+      "expectedDates": [
+        "2026-11-24"
+      ],
+      "sourceDate": "2026-11-24",
+      "sourceDateEvidence": "meta.date",
+      "candidates": [
+        {
+          "date": "2026-11-24",
+          "source": "meta.date"
+        },
+        {
+          "date": "2026-11-24",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-11-24",
+          "source": "body.month-first"
+        },
+        {
+          "date": "2024-12-17",
+          "source": "body.slash"
+        }
+      ],
+      "result": "match",
+      "confidence": "verified",
+      "rows": [
+        {
+          "topic": "data",
+          "section": "top5",
+          "title": "Consumer-facing AI agents extend data-protection responsibilities",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities",
+          "displayedDate": "2026-11-24",
+          "displayedSourceDate": "2026-11-24",
+          "displayedSourceDates": [
+            "2026-11-24"
+          ],
+          "sourceLabel": "Primary / UK Information Commissioner's Office / 2026-11-24",
           "sourceType": "regulator",
           "manualVerification": null
         }
@@ -3440,67 +3276,29 @@
       ]
     },
     {
-      "url": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
-      "finalUrl": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
-      "status": 200,
-      "expectedDates": [
-        "2026-09-10"
-      ],
-      "sourceDate": "2022-10-10",
-      "sourceDateEvidence": "body.iso",
-      "candidates": [
-        {
-          "date": "2022-10-10",
-          "source": "body.iso"
-        }
-      ],
-      "result": "manual-verified",
-      "confidence": "unknown",
-      "rows": [
-        {
-          "topic": "data",
-          "section": "top5",
-          "title": "CNIL turns e-invoicing platforms into a data-role and retention test",
-          "url": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
-          "displayedDate": "2026-09-10",
-          "displayedSourceDate": "2026-09-10",
-          "displayedSourceDates": [
-            "2026-09-10"
-          ],
-          "sourceLabel": "Primary / Commission nationale de l'informatique et des libertés / 2026-09-10",
-          "sourceType": "regulator",
-          "manualVerification": {
-            "status": "manual-verified",
-            "verifiedDate": "2026-11-22",
-            "reason": "The CNIL primary page displays 10 September 2026 beneath the headline. The date and e-invoicing guidance were checked directly on the primary page. Primary page rechecked on 22 November 2026."
-          }
-        }
-      ]
-    },
-    {
       "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-05",
       "finalUrl": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-05",
       "status": 200,
       "expectedDates": [
         "2026-06-03"
       ],
-      "sourceDate": "2026-11-19",
+      "sourceDate": "2026-11-26",
       "sourceDateEvidence": "time.datetime",
       "candidates": [
         {
-          "date": "2026-11-19",
+          "date": "2026-11-26",
           "source": "time.datetime"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-26",
           "source": "body.iso"
         },
         {
-          "date": "2026-11-13",
+          "date": "2026-11-25",
           "source": "body.iso"
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-24",
           "source": "body.iso"
         },
         {
@@ -3508,19 +3306,15 @@
           "source": "body.human"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-26",
           "source": "body.human"
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-11-25",
           "source": "body.human"
         },
         {
-          "date": "2026-11-13",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-11-10",
+          "date": "2026-11-24",
           "source": "body.human"
         }
       ],
@@ -3570,11 +3364,11 @@
           "source": "body.human"
         },
         {
-          "date": "2026-11-06",
+          "date": "2025-10-20",
           "source": "body.slash"
         },
         {
-          "date": "2025-10-20",
+          "date": "2026-11-06",
           "source": "body.slash"
         },
         {
@@ -3606,48 +3400,40 @@
       ]
     },
     {
-      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/05/ico-response-to-government-on-safe-ai-powered-innovation/",
-      "finalUrl": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/05/ico-response-to-government-on-safe-ai-powered-innovation/",
+      "url": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
+      "finalUrl": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
       "status": 200,
       "expectedDates": [
-        "2026-05-29"
+        "2026-09-10"
       ],
-      "sourceDate": "2026-05-29",
-      "sourceDateEvidence": "meta.date",
+      "sourceDate": "2022-10-10",
+      "sourceDateEvidence": "body.iso",
       "candidates": [
         {
-          "date": "2026-05-29",
-          "source": "meta.date"
-        },
-        {
-          "date": "2026-05-29",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-05-29",
-          "source": "body.month-first"
-        },
-        {
-          "date": "2024-12-17",
-          "source": "body.slash"
+          "date": "2022-10-10",
+          "source": "body.iso"
         }
       ],
-      "result": "match",
-      "confidence": "verified",
+      "result": "manual-verified",
+      "confidence": "unknown",
       "rows": [
         {
           "topic": "data",
           "section": "stillMaterial",
-          "title": "ICO sets out 2026/27 workplan for its AI code of practice and dedicated agentic-AI data protection guidance",
-          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/05/ico-response-to-government-on-safe-ai-powered-innovation/",
-          "displayedDate": "2026-05-29",
-          "displayedSourceDate": "2026-05-29",
+          "title": "CNIL turns e-invoicing platforms into a data-role and retention test",
+          "url": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
+          "displayedDate": "2026-09-10",
+          "displayedSourceDate": "2026-09-10",
           "displayedSourceDates": [
-            "2026-05-29"
+            "2026-09-10"
           ],
-          "sourceLabel": "Primary / ICO / 2026-05-29",
+          "sourceLabel": "Primary / Commission nationale de l'informatique et des libertés / 2026-09-10",
           "sourceType": "regulator",
-          "manualVerification": null
+          "manualVerification": {
+            "status": "manual-verified",
+            "verifiedDate": "2026-11-22",
+            "reason": "The CNIL primary page displays 10 September 2026 beneath the headline. The date and e-invoicing guidance were checked directly on the primary page. Primary page rechecked on 22 November 2026."
+          }
         }
       ]
     }

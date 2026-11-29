@@ -1,112 +1,112 @@
 {
-  "editionNumber": "Edition 23",
-  "title": "A recovery message can become the next attack.",
-  "weekOf": "2026-11-16",
-  "publicationDate": "2026-11-22",
+  "editionNumber": "Edition 24",
+  "title": "Restoring the channel is not the same as clearing the backlog.",
+  "weekOf": "2026-11-23",
+  "publicationDate": "2026-11-29",
   "canonicalUrl": "https://stgeorgesstrategy.com/brief/",
   "status": "current",
   "signalsRanked": 5,
   "streamsScanned": 8,
-  "mainJudgement": "A recovery message can become the next attack.",
+  "mainJudgement": "Restoring the channel is not the same as clearing the backlog.",
   "committeeQuestion": {
-    "domain": "Recovery communications",
-    "question": "During a provider outage, how can staff distinguish an authorised recovery instruction from a convincing phishing message?",
-    "why": "Microsoft observed messages that impersonated service-health notices and claimed held emails would be deleted unless recipients acted.",
-    "evidence": "A timed exercise using the published incident channel and a simulated recovery request, showing how recipients verify the message and where they report uncertainty.",
+    "domain": "Reporting recovery",
+    "question": "Can we identify every delayed regulatory filing and prove it was accepted after the reporting channel returns?",
+    "why": "FinCEN’s limited relief applies to specified filers and submissions; the interruption does not remove other AML/CFT duties.",
+    "evidence": "A reconciliation of expected reports, eligibility, due dates, submission acknowledgements and unresolved items for one affected channel.",
     "links": [
       "brief",
-      "cyber",
+      "financial-crime",
       "technology-failure"
     ]
   },
   "committeeQuestions": [
     {
-      "domain": "Recovery communications",
-      "question": "During a provider outage, how can staff distinguish an authorised recovery instruction from a convincing phishing message?",
-      "why": "Microsoft observed messages that impersonated service-health notices and claimed held emails would be deleted unless recipients acted.",
-      "evidence": "A timed exercise using the published incident channel and a simulated recovery request, showing how recipients verify the message and where they report uncertainty.",
+      "domain": "Reporting recovery",
+      "question": "Can we identify every delayed regulatory filing and prove it was accepted after the reporting channel returns?",
+      "why": "FinCEN’s limited relief applies to specified filers and submissions; the interruption does not remove other AML/CFT duties.",
+      "evidence": "A reconciliation of expected reports, eligibility, due dates, submission acknowledgements and unresolved items for one affected channel.",
       "links": [
         "brief",
-        "cyber",
+        "financial-crime",
         "technology-failure"
       ]
     },
     {
-      "domain": "Credential protection",
-      "question": "Where could customer credentials still be stored or logged in readable form?",
-      "why": "The CNIL found plaintext customer passwords in one enforcement case; the finding does not establish the position at another firm.",
-      "evidence": "A scoped inventory of authentication stores and logs, sample-based verification and a dated remediation decision for any plaintext finding.",
+      "domain": "Shared AI dependencies",
+      "question": "Which important services share an AI provider, and which risks remain if the provider itself stays available?",
+      "why": "The Bank of England distinguishes common-service resilience from risks arising from frontier AI capabilities and use.",
+      "evidence": "One service dependency map with a failure scenario involving unsafe model behaviour as well as provider outage.",
       "links": [
         "brief",
-        "data",
-        "cyber"
+        "ai",
+        "third-party"
       ]
     },
     {
-      "domain": "Clearing dependencies",
-      "question": "Which clearing arrangements depend on outsourced risk-management activity, and when is prior permission needed?",
-      "why": "The Bank of England’s near-final policy describes permissions for CCP outsourcing and is subject to final legislation.",
-      "evidence": "A list of relevant CCP services and contracts, the applicable permission analysis and the owner of any unresolved legal interpretation.",
+      "domain": "Recovery actions under stress",
+      "question": "Which recovery actions would still be deliverable if several insurers and their reinsurers faced the same shock?",
+      "why": "The Bank’s general insurance exercise examined firms’ proposed actions under a severe combined scenario.",
+      "evidence": "A scenario-specific assessment of access, timing and dependencies for a selected group-support or reinsurance action.",
       "links": [
         "brief",
-        "third-party",
+        "resilience",
         "market-structure"
       ]
     }
   ],
   "judgement": {
-    "title": "A recovery message can become the next attack.",
-    "editorialAngle": "Use an observed outage-themed phishing campaign to test whether recovery communications can be verified when staff are under pressure.",
-    "distinctFromPrevious": "Edition 22 tested intervention timing for an agent and recovery from a shared provider outage. Edition 23 examines whether the messages used during recovery can themselves be authenticated.",
-    "observation": "Microsoft says a high-volume campaign on 13 November used messages disguised as Microsoft 365 service-health notifications, claiming held emails would be deleted unless recipients acted. It assessed the activity as likely credential phishing but did not confirm credential capture or post-compromise activity.",
-    "executiveJudgement": "An outage gives an attacker a credible pretext to send urgent instructions just when staff expect unusual messages. Microsoft’s observations do not show that any particular firm was compromised. The decision for a firm is whether its people can verify a recovery request through a channel that does not depend on trusting the message itself.",
-    "implication": "Ask the incident communications owner to run one simulated provider-outage notice. Measure how many recipients use the published verification channel before acting, how long confirmation takes, and what happens when that channel is unavailable. Use the result to decide which recovery instructions need a clearer route.",
+    "title": "Restoring the channel is not the same as clearing the backlog.",
+    "editorialAngle": "Use FinCEN’s limited filing relief to distinguish restoration of a reporting channel from reconciliation of submissions delayed during the outage.",
+    "distinctFromPrevious": "Edition 23 asked staff to authenticate recovery messages during an outage. Edition 24 asks whether delayed regulatory filings can be identified, submitted and independently reconciled after the channel returns.",
+    "observation": "FinCEN issued temporary, limited relief after a service disruption. For institutions using Secure Data Transfer Mode on 18 November, covered reports due through 29 December must be submitted by 30 December. Other AML and counter-financial-crime obligations continue.",
+    "executiveJudgement": "The relief has a defined population and reporting window; it is not a general suspension of financial-crime controls. A channel showing as available does not establish which reports were delayed, accepted or duplicated. The management question is whether a firm can reconstruct its own queue and demonstrate the outcome, rather than infer completion from a technical recovery notice.",
+    "implication": "Ask the reporting owner to reconcile one affected filing queue against source records and acknowledgements. Record eligibility under the order, the number of reports expected, accepted and unresolved, and the action for each gap. Use the result to decide when backlog clearance can be signed off.",
     "archiveCorrection": ""
   },
   "weeklyReadout": {
-    "heading": "Can staff verify a recovery instruction during an outage?",
+    "heading": "Can we prove that the delayed filing queue is clear?",
     "steps": [
-      "Choose a material provider outage scenario.",
-      "Send a simulated recovery notice to the relevant team.",
-      "Measure independent verification and the time to confirm.",
-      "Decide how staff should proceed if the verification channel is unavailable."
+      "Identify the affected filing channel and the relief’s eligible population.",
+      "Reconstruct reports expected during the disruption.",
+      "Match each report to an acceptance acknowledgement.",
+      "Resolve exceptions before signing off backlog clearance."
     ]
   },
   "topSignals": [
     {
-      "topic": "cyber",
-      "title": "Outage recovery messages can become a phishing lure",
-      "label": "Microsoft threat intelligence · observed campaign",
-      "why": "Microsoft reports a high-volume campaign impersonating Microsoft 365 service-health messages. It assesses the activity was likely credential phishing; its evidence did not confirm credential capture or later compromise.",
-      "source": "Primary / Microsoft Security Blog / 2026-11-16"
+      "topic": "financial-crime",
+      "title": "Filing relief creates a bounded reconciliation task",
+      "label": "FinCEN · temporary filing relief",
+      "why": "FinCEN temporarily extended certain filing deadlines after a service disruption. Institutions using SDTM as of 18 November must submit covered reports due through 29 December by 30 December; other AML/CFT obligations continue.",
+      "source": "Primary / Financial Crimes Enforcement Network / 2026-11-24"
     },
     {
       "topic": "ai",
-      "title": "Model safeguards can be challenged through coordinated extraction",
-      "label": "OpenAI · provider account",
-      "why": "OpenAI describes layered defences against adversarial distillation, including request-level protection and investigations. These are the provider’s account of its controls, not independent evidence of their effectiveness.",
-      "source": "Primary / OpenAI / 2026-11-20"
+      "title": "The Bank sees limits in third-party oversight of frontier AI",
+      "label": "Bank of England · financial stability assessment",
+      "why": "The Bank of England says shared-provider oversight can address some concentration risks but may not fully mitigate risks from frontier AI capabilities and their use. This is the Bank’s assessment, not a finding about a particular firm.",
+      "source": "Primary / Bank of England / 2026-11-26"
+    },
+    {
+      "topic": "resilience",
+      "title": "Insurance stress testing exposed recovery-action dependencies",
+      "label": "Bank of England · insurance stress exercise",
+      "why": "The Bank of England says its severe general insurance exercise involved 25 major insurers and tested proposed responses including group support and reinsurance. The scenario is hypothetical and does not establish actual losses.",
+      "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-11-23"
     },
     {
       "topic": "data",
-      "title": "Plaintext passwords exposed a basic control failure",
-      "label": "CNIL · enforcement decision",
-      "why": "France’s CNIL fined an unnamed company €5 million after finding, among other issues, that customer passwords were stored in plaintext. The decision concerns that company, not the state of controls across financial services.",
-      "source": "Primary / Commission nationale de l'informatique et des libertés / 2026-11-18"
+      "title": "Consumer-facing AI agents extend data-protection responsibilities",
+      "label": "ICO · consumer-facing AI guidance",
+      "why": "The ICO reminds developers that consumer-facing agents can access personal information and take actions for users. The blog describes existing data-protection responsibilities; it does not create a new rule.",
+      "source": "Primary / UK Information Commissioner's Office / 2026-11-24"
     },
     {
-      "topic": "financial-crime",
-      "title": "CFTC alleges a large investment scheme misrepresented trading",
-      "label": "CFTC · civil complaint",
-      "why": "The CFTC alleges that a group solicited over $550 million while claiming returns from leveraged foreign-exchange trading. The complaint is an allegation, not a finding of liability.",
-      "source": "Primary / US Commodity Futures Trading Commission / 2026-11-20"
-    },
-    {
-      "topic": "third-party",
-      "title": "CCP outsourcing permissions remain subject to final legislation",
-      "label": "Bank of England · near-final policy",
-      "why": "The Bank of England published a near-final policy on permissions for central counterparties, including outsourcing major risk-management activities. It remains subject to final Treasury legislation.",
-      "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-11-16"
+      "topic": "cyber",
+      "title": "Microsoft maps the operational traces of ARTEX activity",
+      "label": "Microsoft Threat Intelligence · observed activity",
+      "why": "Microsoft Threat Intelligence describes how actors use ARTEX for reconnaissance and other attack stages, and provides hunting guidance. These are Microsoft’s observations, not a sector-wide prevalence estimate.",
+      "source": "Primary / Microsoft Security Blog / 2026-11-25"
     }
   ]
 }

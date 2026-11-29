@@ -1,45 +1,45 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-29",
   "topics": [
     {
       "id": "ai",
       "freshCount": 1,
       "leadRow": {
-        "title": "Model safeguards can be challenged through coordinated extraction",
-        "url": "https://openai.com/index/combatting-adversarial-distillation",
-        "source": "Primary / OpenAI / 2026-11-20",
+        "title": "The Bank sees limits in third-party oversight of frontier AI",
+        "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+        "source": "Primary / Bank of England / 2026-11-26",
         "evidence": {
-          "sourceTitle": "Combatting adversarial distillation",
-          "organisation": "OpenAI",
-          "publishedDate": "2026-11-20",
-          "sourceType": "company announcement",
-          "significance": "OpenAI describes layered defences against adversarial distillation, including request-level protection and investigations. These are the provider’s account of its controls, not independent evidence of their effectiveness.",
-          "sourceUrl": "https://openai.com/index/combatting-adversarial-distillation",
-          "accessedDate": "2026-11-22"
+          "sourceTitle": "Financial Stability Report – November 2026",
+          "organisation": "Bank of England",
+          "publishedDate": "2026-11-26",
+          "sourceType": "regulator",
+          "significance": "The Bank of England says shared-provider oversight can address some concentration risks but may not fully mitigate risks from frontier AI capabilities and their use. This is the Bank’s assessment, not a finding about a particular firm.",
+          "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+          "accessedDate": "2026-11-29"
         }
       }
     },
     {
       "id": "resilience",
-      "freshCount": 0,
+      "freshCount": 1,
       "leadRow": {
-        "title": "APRA links AI risk with shared provider dependencies",
-        "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026",
-        "source": "Primary / Australian Prudential Regulation Authority / 2026-11-12",
+        "title": "Insurance stress testing exposed recovery-action dependencies",
+        "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+        "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-11-23",
         "evidence": {
-          "sourceTitle": "APRA&#039;s System Risk Outlook - November 2026 | APRA",
-          "organisation": "Australian Prudential Regulation Authority",
-          "publishedDate": "2026-11-12",
+          "sourceTitle": "General insurance stress test highlights value of rehearsing crisis response and recovery",
+          "organisation": "Bank of England and Prudential Regulation Authority",
+          "publishedDate": "2026-11-23",
           "sourceType": "regulator",
-          "significance": "APRA says AI can create risks within firms and accelerate external threats, while shared material providers can transmit disruption. Some individual providers support institutions holding more than half of APRA-regulated financial assets; this is Australian supervisory evidence, not a measurement of any individual firm’s exposure.",
-          "sourceUrl": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026",
-          "accessedDate": "2026-11-15"
+          "significance": "The Bank of England says its severe general insurance exercise involved 25 major insurers and tested proposed responses including group support and reinsurance. The scenario is hypothetical and does not establish actual losses.",
+          "sourceUrl": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+          "accessedDate": "2026-11-29"
         }
       }
     },
     {
       "id": "third-party",
-      "freshCount": 1,
+      "freshCount": 0,
       "leadRow": {
         "title": "CCP outsourcing permissions remain subject to final legislation",
         "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-sop-boes-approach-to-permissions-in-relation-to-ccp-rules",
@@ -77,17 +77,22 @@
       "id": "financial-crime",
       "freshCount": 1,
       "leadRow": {
-        "title": "CFTC alleges a large investment scheme misrepresented trading",
-        "url": "https://www.cftc.gov/PressRoom/PressReleases/9328-26",
-        "source": "Primary / US Commodity Futures Trading Commission / 2026-11-20",
+        "title": "Filing relief creates a bounded reconciliation task",
+        "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+        "source": "Primary / Financial Crimes Enforcement Network / 2026-11-24",
         "evidence": {
-          "sourceTitle": "CFTC Charges 11 Companies and Two Indiana Executives in $550 Million Fraud Scheme",
-          "organisation": "US Commodity Futures Trading Commission",
-          "publishedDate": "2026-11-20",
+          "sourceTitle": "FinCEN Order FIN-2026-R002: temporary limited exceptive relief",
+          "organisation": "Financial Crimes Enforcement Network",
+          "publishedDate": "2026-11-24",
           "sourceType": "regulator",
-          "significance": "The CFTC alleges that a group solicited over $550 million while claiming returns from leveraged foreign-exchange trading. The complaint is an allegation, not a finding of liability.",
-          "sourceUrl": "https://www.cftc.gov/PressRoom/PressReleases/9328-26",
-          "accessedDate": "2026-11-22"
+          "significance": "FinCEN temporarily extended certain filing deadlines after a service disruption. Institutions using SDTM as of 18 November must submit covered reports due through 29 December by 30 December; other AML/CFT obligations continue.",
+          "sourceUrl": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+          "accessedDate": "2026-11-29",
+          "sourceDateVerification": {
+            "status": "manual-verified",
+            "verifiedDate": "2026-11-29",
+            "reason": "FinCEN order FIN-2026-R002 displays its 24 November 2026 issue date on page one. The primary order and its scope were read directly on 29 November."
+          }
         }
       }
     },
@@ -95,17 +100,17 @@
       "id": "cyber",
       "freshCount": 1,
       "leadRow": {
-        "title": "Outage recovery messages can become a phishing lure",
-        "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2",
-        "source": "Primary / Microsoft Security Blog / 2026-11-16",
+        "title": "Microsoft maps the operational traces of ARTEX activity",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
+        "source": "Primary / Microsoft Security Blog / 2026-11-25",
         "evidence": {
-          "sourceTitle": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
+          "sourceTitle": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
           "organisation": "Microsoft Security Blog",
-          "publishedDate": "2026-11-16",
+          "publishedDate": "2026-11-25",
           "sourceType": "company announcement",
-          "significance": "Microsoft reports a high-volume campaign impersonating Microsoft 365 service-health messages. It assesses the activity was likely credential phishing; its evidence did not confirm credential capture or later compromise.",
-          "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2",
-          "accessedDate": "2026-11-22"
+          "significance": "Microsoft Threat Intelligence describes how actors use ARTEX for reconnaissance and other attack stages, and provides hunting guidance. These are Microsoft’s observations, not a sector-wide prevalence estimate.",
+          "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
+          "accessedDate": "2026-11-29"
         }
       }
     },
@@ -136,22 +141,17 @@
       "id": "data",
       "freshCount": 1,
       "leadRow": {
-        "title": "Plaintext passwords exposed a basic control failure",
-        "url": "https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros",
-        "source": "Primary / Commission nationale de l'informatique et des libertés / 2026-11-18",
+        "title": "Consumer-facing AI agents extend data-protection responsibilities",
+        "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities",
+        "source": "Primary / UK Information Commissioner's Office / 2026-11-24",
         "evidence": {
-          "sourceTitle": "Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d’euros",
-          "organisation": "Commission nationale de l'informatique et des libertés",
-          "publishedDate": "2026-11-18",
+          "sourceTitle": "Developers creating agentic AI services for consumers reminded to meet their data protection responsibilities",
+          "organisation": "UK Information Commissioner's Office",
+          "publishedDate": "2026-11-24",
           "sourceType": "regulator",
-          "significance": "France’s CNIL fined an unnamed company €5 million after finding, among other issues, that customer passwords were stored in plaintext. The decision concerns that company, not the state of controls across financial services.",
-          "sourceUrl": "https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros",
-          "accessedDate": "2026-11-22",
-          "sourceDateVerification": {
-            "status": "manual-verified",
-            "verifiedDate": "2026-11-22",
-            "reason": "The CNIL primary page displays 18 novembre 2026 immediately below its headline and describes the sanction and plaintext passwords. The page date and decision were checked directly."
-          }
+          "significance": "The ICO reminds developers that consumer-facing agents can access personal information and take actions for users. The blog describes existing data-protection responsibilities; it does not create a new rule.",
+          "sourceUrl": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities",
+          "accessedDate": "2026-11-29"
         }
       }
     }

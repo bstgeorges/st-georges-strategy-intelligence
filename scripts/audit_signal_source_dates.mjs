@@ -285,9 +285,11 @@ async function auditUrl(item) {
     const response = await fetch(item.url, {
       redirect: "follow",
       headers: { "user-agent": USER_AGENT, accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" },
+      signal: AbortSignal.timeout(15000),
     });
     const contentType = response.headers.get("content-type") || "";
     const html = contentType.includes("text") || contentType.includes("html") || contentType.includes("xml") ? await response.text() : "";
+    if (!html && response.body && !response.bodyUsed) await response.body.cancel();
     const candidates = html ? collectDates(html, response.url) : [];
     const best = chooseBestDate(candidates);
     const classified = item.rows.every((row) => row.section === "stillMaterial")

@@ -1,6 +1,6 @@
 {
-  "edition": "2026-11-22",
-  "generatedAt": "2026-11-22T00:00:00.000Z",
+  "edition": "2026-11-29",
+  "generatedAt": "2026-11-29T00:00:00.000Z",
   "source": "site-bundle-publisher",
   "topics": [
     {
@@ -9,6 +9,20 @@
       "title": "AI, agents, and control evidence.",
       "stillMaterialReviewedAt": "2026-10-04",
       "top5": [
+        {
+          "title": "The Bank sees limits in third-party oversight of frontier AI",
+          "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+          "source": "Primary / Bank of England / 2026-11-26",
+          "evidence": {
+            "sourceTitle": "Financial Stability Report – November 2026",
+            "organisation": "Bank of England",
+            "publishedDate": "2026-11-26",
+            "sourceType": "regulator",
+            "significance": "The Bank of England says shared-provider oversight can address some concentration risks but may not fully mitigate risks from frontier AI capabilities and their use. This is the Bank’s assessment, not a finding about a particular firm.",
+            "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "accessedDate": "2026-11-29"
+          }
+        },
         {
           "title": "Model safeguards can be challenged through coordinated extraction",
           "url": "https://openai.com/index/combatting-adversarial-distillation",
@@ -79,25 +93,6 @@
               "reason": "METR's primary assessment is dated 5 November 2026 and gives the 1.9x estimate, 95% confidence interval, redaction caveat and uncertainty."
             }
           }
-        },
-        {
-          "title": "AI policies are more common than post-deployment controls",
-          "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026",
-          "source": "Primary / Bank of England and Financial Conduct Authority / 2026-10-26",
-          "evidence": {
-            "sourceTitle": "Artificial intelligence in UK financial services - 2026",
-            "organisation": "Bank of England and Financial Conduct Authority",
-            "publishedDate": "2026-10-26",
-            "sourceType": "regulator",
-            "significance": "Among full-survey respondents, 94% reported firm-wide AI policies; ongoing monitoring, leakage testing and periodic review or recertification were each reported by around half. The survey is descriptive, question-level response bases vary, and it does not test control effectiveness. Ask for operating evidence from material workflows, not policy coverage alone.",
-            "sourceUrl": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026",
-            "accessedDate": "2026-11-02",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-02",
-              "reason": "Bank of England report dated 26 October 2026 displays the survey findings used here: 94% firm-wide policies, about half for the three post-deployment controls, and response-basis caveats."
-            }
-          }
         }
       ],
       "stillMaterial": [
@@ -160,6 +155,20 @@
       "title": "Failure paths, fallback evidence, and customer impact.",
       "stillMaterialReviewedAt": "2026-10-04",
       "top5": [
+        {
+          "title": "Insurance stress testing exposed recovery-action dependencies",
+          "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+          "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-11-23",
+          "evidence": {
+            "sourceTitle": "General insurance stress test highlights value of rehearsing crisis response and recovery",
+            "organisation": "Bank of England and Prudential Regulation Authority",
+            "publishedDate": "2026-11-23",
+            "sourceType": "regulator",
+            "significance": "The Bank of England says its severe general insurance exercise involved 25 major insurers and tested proposed responses including group support and reinsurance. The scenario is hypothetical and does not establish actual losses.",
+            "sourceUrl": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+            "accessedDate": "2026-11-29"
+          }
+        },
         {
           "title": "APRA links AI risk with shared provider dependencies",
           "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026",
@@ -225,20 +234,6 @@
             "sourceUrl": "https://www.enisa.europa.eu/news/exploring-the-evolution-of-the-cyber-threat-landscape-how-dependencies-weaken-our-digital-resilience",
             "accessedDate": "2026-09-27"
           }
-        },
-        {
-          "title": "OSFI’s 2027 market-risk standard sets a timetable for model and data evidence",
-          "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/capital-adequacy-requirements-car-2027-chapter-9-market-risk",
-          "source": "Primary / Office of the Superintendent of Financial Institutions / 2026-09-10",
-          "evidence": {
-            "sourceTitle": "Capital Adequacy Requirements (CAR) (2027) – Chapter 9 – Market Risk - Office of the Superintendent of Financial Institutions",
-            "organisation": "Office of the Superintendent of Financial Institutions",
-            "publishedDate": "2026-09-10",
-            "sourceType": "regulator",
-            "significance": "OSFI's 2027 market-risk chapter gives firms an implementation timetable for a detailed capital framework. The decision is whether models, data lineage and capital calculations can produce the evidence required by the new standard before its effective dates, rather than being treated as a late policy-read exercise.",
-            "sourceUrl": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/capital-adequacy-requirements-car-2027-chapter-9-market-risk",
-            "accessedDate": "2026-09-20"
-          }
         }
       ],
       "stillMaterial": [
@@ -260,23 +255,6 @@
               "reviewedDate": "2026-07-21",
               "reason": "Current FCA operational-resilience expectations page retained as a live control baseline; it is not a dated weekly publication."
             }
-          }
-        },
-        {
-          "rank": 7,
-          "title": "HSBC Australia penalty keeps complaint ageing in the resilience narrative",
-          "url": "https://www.ft.com/content/32b5af43-6ceb-452d-ac2f-d4cda3f4938c",
-          "source": "Financial reporting / Financial Times / 2026-06-01",
-          "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant resilience control anchor; no stronger fresh source cleared this week's editorial threshold.",
-          "evidence": {
-            "sourceTitle": "HSBC Australia penalty keeps complaint ageing in the resilience narrative",
-            "organisation": "Financial Times",
-            "publishedDate": "2026-06-01",
-            "sourceType": "financial reporting",
-            "significance": "Supports the signal by linking Financial Times evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.ft.com/content/32b5af43-6ceb-452d-ac2f-d4cda3f4938c",
-            "accessedDate": "2026-07-09"
           }
         },
         {
@@ -624,23 +602,6 @@
           "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant market-structure control anchor; no stronger fresh source cleared this week's editorial threshold."
         },
         {
-          "rank": 8,
-          "title": "ESMA's sixth data-quality report shows measurable effects of transaction-reporting burden reduction across EU market infrastructure",
-          "url": "https://www.esma.europa.eu/press-news/esma-news/esmas-annual-data-report-shows-increased-quality-wider-use-and-digital",
-          "source": "Primary / ESMA / 2026-05-29",
-          "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant market-structure control anchor; no stronger fresh source cleared this week's editorial threshold.",
-          "evidence": {
-            "sourceTitle": "ESMA's sixth data-quality report shows measurable effects of transaction-reporting burden reduction across EU market infrastructure",
-            "organisation": "ESMA",
-            "publishedDate": "2026-05-29",
-            "sourceType": "regulator",
-            "significance": "Supports the signal by linking ESMA evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.esma.europa.eu/press-news/esma-news/esmas-annual-data-report-shows-increased-quality-wider-use-and-digital",
-            "accessedDate": "2026-07-09"
-          }
-        },
-        {
           "rank": 9,
           "title": "ESG ratings regulation changes procurement, methodology, and conflicts evidence",
           "url": "https://eur-lex.europa.eu/eli/reg/2024/3005/oj",
@@ -665,6 +626,25 @@
       "title": "Fraud, scams, sanctions, and control evidence.",
       "stillMaterialReviewedAt": "2026-10-11",
       "top5": [
+        {
+          "title": "Filing relief creates a bounded reconciliation task",
+          "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+          "source": "Primary / Financial Crimes Enforcement Network / 2026-11-24",
+          "evidence": {
+            "sourceTitle": "FinCEN Order FIN-2026-R002: temporary limited exceptive relief",
+            "organisation": "Financial Crimes Enforcement Network",
+            "publishedDate": "2026-11-24",
+            "sourceType": "regulator",
+            "significance": "FinCEN temporarily extended certain filing deadlines after a service disruption. Institutions using SDTM as of 18 November must submit covered reports due through 29 December by 30 December; other AML/CFT obligations continue.",
+            "sourceUrl": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+            "accessedDate": "2026-11-29",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-11-29",
+              "reason": "FinCEN order FIN-2026-R002 displays its 24 November 2026 issue date on page one. The primary order and its scope were read directly on 29 November."
+            }
+          }
+        },
         {
           "title": "CFTC alleges a large investment scheme misrepresented trading",
           "url": "https://www.cftc.gov/PressRoom/PressReleases/9328-26",
@@ -720,20 +700,6 @@
             "sourceUrl": "https://www.nationalcrimeagency.gov.uk/news/people-smuggling-boss-hit-with-scpo-and-told-to-hand-over-290k-proceeds-of-crime-or-face-more-time-in-jail",
             "accessedDate": "2026-10-04"
           }
-        },
-        {
-          "title": "ASIC's misconduct data turns reporting channels into a control-intelligence test",
-          "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-206mr-scams-and-governance-failures-dominate-misconduct-report",
-          "source": "Primary / Australian Securities and Investments Commission / 2026-09-03",
-          "evidence": {
-            "sourceTitle": "26-206MR Scams and governance failures dominate misconduct report | ASIC",
-            "organisation": "Australian Securities and Investments Commission",
-            "publishedDate": "2026-09-03",
-            "sourceType": "regulator",
-            "significance": "ASIC says retail-investor issues and governance matters made up more than four in five misconduct reports in the first half of 2026, with reports helping existing surveillance and investigations. The read-across is whether a firm can connect complaints, whistleblowing and scam intelligence to triage, investigation, accountable action and a record of the outcome.",
-            "sourceUrl": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-206mr-scams-and-governance-failures-dominate-misconduct-report",
-            "accessedDate": "2026-10-18"
-          }
         }
       ],
       "stillMaterial": [
@@ -755,23 +721,6 @@
               "reviewedDate": "2026-07-21",
               "reason": "The FCA Financial Crime Guide is maintained handbook guidance and is retained as a live control baseline."
             }
-          }
-        },
-        {
-          "rank": 9,
-          "title": "JMLSG consults on Part I amendments covering MLRO cross-border oversight and bank-insolvency exceptions",
-          "url": "https://www.jmlsg.org.uk/latest-news/jmlsg-consultation-part-i-2/",
-          "source": "Industry guidance / JMLSG / 2026-06-01",
-          "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant financial-crime control anchor; no stronger fresh source cleared this week's editorial threshold.",
-          "evidence": {
-            "sourceTitle": "JMLSG consults on Part I amendments covering MLRO cross-border oversight and bank-insolvency exceptions",
-            "organisation": "JMLSG",
-            "publishedDate": "2026-06-01",
-            "sourceType": "regulator",
-            "significance": "Supports the signal by linking JMLSG evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.jmlsg.org.uk/latest-news/jmlsg-consultation-part-i-2/",
-            "accessedDate": "2026-07-09"
           }
         },
         {
@@ -841,6 +790,20 @@
       "stillMaterialReviewedAt": "2026-10-04",
       "top5": [
         {
+          "title": "Microsoft maps the operational traces of ARTEX activity",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
+          "source": "Primary / Microsoft Security Blog / 2026-11-25",
+          "evidence": {
+            "sourceTitle": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+            "organisation": "Microsoft Security Blog",
+            "publishedDate": "2026-11-25",
+            "sourceType": "company announcement",
+            "significance": "Microsoft Threat Intelligence describes how actors use ARTEX for reconnaissance and other attack stages, and provides hunting guidance. These are Microsoft’s observations, not a sector-wide prevalence estimate.",
+            "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
+            "accessedDate": "2026-11-29"
+          }
+        },
+        {
           "title": "Outage recovery messages can become a phishing lure",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2",
           "source": "Primary / Microsoft Security Blog / 2026-11-16",
@@ -884,25 +847,6 @@
               "status": "manual-verified",
               "verifiedDate": "2026-11-08",
               "reason": "Microsoft's primary Threat Intelligence article is dated 6 November 2026 and describes Storm-3358's use of ARTEX against financial-sector organisations."
-            }
-          }
-        },
-        {
-          "title": "Historical KeyDrift activity exposes Cisco SD-WAN control-plane compromise paths",
-          "url": "https://blog.talosintelligence.com/uat-11473-keydrift",
-          "source": "Primary / Cisco Talos Intelligence Group / 2026-10-28",
-          "evidence": {
-            "sourceTitle": "Inside KeyDrift: Analyzing historical UAT-11473 activity on Cisco SD-WAN",
-            "organisation": "Cisco Talos Intelligence Group",
-            "publishedDate": "2026-10-28",
-            "sourceType": "company announcement",
-            "significance": "Cisco Talos says UAT-11473 exploited an authentication-bypass flaw in Cisco SD-WAN Catalyst Controller instances and deployed KeyDrift components designed to persist and collect sensitive control-plane keying material. The article analyses historical activity; it does not establish current exploitation. Check affected-device exposure, patch state and control-plane telemetry.",
-            "sourceUrl": "https://blog.talosintelligence.com/uat-11473-keydrift",
-            "accessedDate": "2026-11-02",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-02",
-              "reason": "Cisco Talos’s primary threat advisory is dated 28 October 2026 and describes historical UAT-11473 activity and KeyDrift; no claim of current exploitation is made."
             }
           }
         }
@@ -1171,6 +1115,20 @@
       "stillMaterialReviewedAt": "2026-10-04",
       "top5": [
         {
+          "title": "Consumer-facing AI agents extend data-protection responsibilities",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities",
+          "source": "Primary / UK Information Commissioner's Office / 2026-11-24",
+          "evidence": {
+            "sourceTitle": "Developers creating agentic AI services for consumers reminded to meet their data protection responsibilities",
+            "organisation": "UK Information Commissioner's Office",
+            "publishedDate": "2026-11-24",
+            "sourceType": "regulator",
+            "significance": "The ICO reminds developers that consumer-facing agents can access personal information and take actions for users. The blog describes existing data-protection responsibilities; it does not create a new rule.",
+            "sourceUrl": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities",
+            "accessedDate": "2026-11-29"
+          }
+        },
+        {
           "title": "Plaintext passwords exposed a basic control failure",
           "url": "https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros",
           "source": "Primary / Commission nationale de l'informatique et des libertés / 2026-11-18",
@@ -1240,25 +1198,6 @@
             "sourceUrl": "https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-publishes-final-decision-following-inquiry-childrens-health-ireland-chi",
             "accessedDate": "2026-10-04"
           }
-        },
-        {
-          "title": "CNIL turns e-invoicing platforms into a data-role and retention test",
-          "url": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
-          "source": "Primary / Commission nationale de l'informatique et des libertés / 2026-09-10",
-          "evidence": {
-            "sourceTitle": "Facturation électronique : quels enjeux pour la protection des données personnelles ?",
-            "organisation": "Commission nationale de l'informatique et des libertés",
-            "publishedDate": "2026-09-10",
-            "sourceType": "regulator",
-            "significance": "CNIL's guidance accompanies the live French e-invoicing reform and sets out the practical boundary between controller and processor, the need for appropriate contracts, data minimisation, retention and platform traceability. For affected firms, the implementation question is whether the chosen platform's data use, access controls and audit record match the intended operating role.",
-            "sourceUrl": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
-            "accessedDate": "2026-11-22",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-22",
-              "reason": "The CNIL primary page displays 10 September 2026 beneath the headline. The date and e-invoicing guidance were checked directly on the primary page. Primary page rechecked on 22 November 2026."
-            }
-          }
         }
       ],
       "stillMaterial": [
@@ -1300,21 +1239,24 @@
           }
         },
         {
-          "rank": 10,
-          "title": "ICO sets out 2026/27 workplan for its AI code of practice and dedicated agentic-AI data protection guidance",
-          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/05/ico-response-to-government-on-safe-ai-powered-innovation/",
-          "source": "Primary / ICO / 2026-05-29",
-          "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant data control anchor; no stronger fresh source cleared this week's editorial threshold.",
+          "title": "CNIL turns e-invoicing platforms into a data-role and retention test",
+          "url": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
+          "source": "Primary / Commission nationale de l'informatique et des libertés / 2026-09-10",
           "evidence": {
-            "sourceTitle": "ICO sets out 2026/27 workplan for its AI code of practice and dedicated agentic-AI data protection guidance",
-            "organisation": "ICO",
-            "publishedDate": "2026-05-29",
+            "sourceTitle": "Facturation électronique : quels enjeux pour la protection des données personnelles ?",
+            "organisation": "Commission nationale de l'informatique et des libertés",
+            "publishedDate": "2026-09-10",
             "sourceType": "regulator",
-            "significance": "Supports the signal by linking ICO evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/05/ico-response-to-government-on-safe-ai-powered-innovation/",
-            "accessedDate": "2026-07-09"
-          }
+            "significance": "CNIL's guidance accompanies the live French e-invoicing reform and sets out the practical boundary between controller and processor, the need for appropriate contracts, data minimisation, retention and platform traceability. For affected firms, the implementation question is whether the chosen platform's data use, access controls and audit record match the intended operating role.",
+            "sourceUrl": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
+            "accessedDate": "2026-11-22",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-11-22",
+              "reason": "The CNIL primary page displays 10 September 2026 beneath the headline. The date and e-invoicing guidance were checked directly on the primary page. Primary page rechecked on 22 November 2026."
+            }
+          },
+          "stillMaterialReviewedAt": "2026-11-29"
         }
       ]
     }

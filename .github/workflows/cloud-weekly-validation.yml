@@ -46,6 +46,10 @@ jobs:
           check 'load private inputs' node scripts/load_private_reg_horizon_data.mjs .private-horizon
           check 'Signals data' npm run signals:validate
           check 'candidate data' npm run signals:candidates:validate
+          check 'daily intelligence ledger' npm run daily:intelligence:validate
+          check 'weekly AI risk feed' npm run weekly:ai-risk:validate
+          check 'source registry' npm run signals:sources:validate
+          check 'briefing and release handoff tests' node --test scripts/reconcile_briefing_coverage.test.mjs scripts/assert_release_revision.test.mjs scripts/dispatch_verified_release.test.mjs
           check 'Regulatory Horizon data' npm run reg-horizon:validate
           check 'private deadline register' npm run deadline-register:validate
           check 'Signals health' npm run signals:health:verify

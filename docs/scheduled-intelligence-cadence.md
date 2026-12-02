@@ -1,55 +1,61 @@
-# Project Virtual Officer Scheduled Intelligence Cadence
+# St Georges Strategy — scheduled intelligence cadence
 
-Last consolidated: 1 Jul 2026
+Last reviewed: 2 December 2026. Next review: 2 January 2027, or sooner after any schedule or publishing-control change.
 
-## Ownership and freshness
+## Ownership and sources of truth
 
-- Accountable owner: Ben St Georges, site owner/editor. The owner confirms the cadence, source-universe references and publication gates remain current.
-- Review the cadence monthly and whenever a scheduled workflow or external automation changes. Compare repository schedules with `.github/workflows/*.yml`; check external automation settings separately because they are not defined by this document.
-- Repository workflow schedules are the source of truth for GitHub Actions. This table is an operating summary, not proof that an external task ran.
-- Last checked against the repository workflow files: 11 Oct 2026. External automation settings were not checked. Next full cadence review: 11 Nov 2026.
+The site owner/editor is accountable for cadence, evidence quality and publication controls. ChatGPT task settings govern private briefings; repository workflow YAML governs GitHub Actions. The Sunday editorial task is documented in [Weekly Refresh Workflow](weekly-refresh-workflow.md); its current scheduler and execution environment must be checked separately. A configured schedule is not evidence of execution or delivery.
 
-## Operating Principle
+## Private intelligence collection
 
-Project Virtual Officer scheduled intelligence is now framed for financial services leaders across the sector, not for a single employer. Private delivery can still use Telegram, but public dashboard and newsletter content should be sanitized, source-backed, and read-only.
+| Product | Verified schedule (Europe/London) | Purpose |
+| --- | --- | --- |
+| Daily Intelligence & Risk Radar | Every day, 07:00 | UK/EMEA-first operational risk, supervisory signals and consequential AI/macro context |
+| AI Risk & Frontier Brief | Friday, 12:00 | Frontier AI strategy, agentic governance and operational risk |
 
-## Active Schedule
+ChatGPT task settings were inspected on 2 December 2026. Both tasks were enabled. The separate Daily Intelligence Preparation, former Daily Intelligence Briefing, Daily AI Intelligence and monthly Frontier AI Lab comparison were disabled. The older speech watch, control digest and thought-leadership schedules are not confirmed active and are not operating dependencies. Telegram relay infrastructure was retired in November; do not reintroduce it or its credentials.
 
-| Product | Cadence | Purpose | Public framing |
-| --- | --- | --- | --- |
-| Daily Financial Services Executive Pulse | Mon-Fri 07:15 | Morning orientation across markets, central banks, geopolitics, regulation, and AI | Financial services leadership implications |
-| Financial Services Regulator Speech Watch | Tue and Fri 07:45 | Supervisory speeches, statements, policy remarks, and consultation signals | Sector-wide regulatory signal scan |
-| Financial Services Regulatory Horizon Calendar | Thu 07:30 | Upcoming consultations, deadlines, policy papers, and enforcement dates | Forward calendar for planning |
-| Financial Services Control Lessons Digest | Wed 07:35 | Operational resilience, cyber, third-party, AI, conduct, and financial crime lessons | Practical control-owner questions |
-| Financial Services Content Engine | Mon 18:00 | Ideas for posts, articles, internal notes, client conversations, and speaking points | Useful thought leadership, not employer-specific positioning |
-| Financial Services Thought Leadership Radar | Sat 09:00 | Timely angles and source hooks for the week ahead | Public-facing perspectives for a professional network |
-| Weekly Public Refresh | After the Sunday scan PR is reviewed and merged | Refresh the Intelligence and AI Signals editions, archive the previous live pages, and run QA | Public website refresh using source-backed editorial judgement, ready for Monday LinkedIn distribution |
+Daily research, editorial selection and delivery occur in one run. Register failure does not prevent independently verified research or private handoff. Use the existing canonical incident register, preserve history and corrections, and disclose continuity gaps rather than inventing records.
 
-## Delivery Rules
+## Private publisher handoff
 
-- Keep private Telegram delivery credentials in a local `.env` file outside the published dashboard.
-- Do not reference legacy or unrelated env paths in new prompts, docs, dashboards, or relay scripts.
-- Keep public outputs free of private employer framing, personal chat identifiers, secrets, and workspace-local paths.
-- For public newsletter/dashboard updates, write sanitized content to `dashboard/data/latest.json` or a deployment equivalent.
-- For AI Signals updates, the scheduled task writes `dashboard/data/ai-signals.json`; the public page renders that JSON through `dashboard/ai-signals/app.js`.
-- Use one canonical public source link per signal wherever a source hook is included.
-- Every scheduled task prompt should use `web_fetch` on primary official pages first and use search only to fill defined gaps. Compute dates from the runtime execution date, not a hard-coded year.
-- Prefer primary sources for regulatory, supervisory, legal, capital, enforcement, sanctions, and official deadline claims. Use trade press or general media only when no primary source is available, and avoid tabloid or aggregator sources as the lead citation for public risk-and-compliance pages.
-- Cite the primary document, notice, press release, consultation, enforcement action, sanctions release, or official tracker, not an aggregator.
-- Read the archive copy of the previous public edition before drafting for the website or newsletter, and drop anything already covered unless its status changed.
-- Flag any statistic older than 90 days from the publication date.
-- For incident cards, require two independent sources before publication; start with regulator, authority, company, infrastructure, vendor, or official incident statements before using FT, Reuters, Bloomberg, ORX, or specialist press as corroboration.
-- Public source links must resolve before publication. Run `npm run verify:public-links` after updating the live pages and replace or remove any URL returning `404`, `410`, `5xx`, DNS, or connection errors. Paywalled `401`/`403` links may remain only when the publication and article URL are known to exist.
+- Daily: private handoff directory `briefing-handoff/daily/YYYY-MM-DD.md`.
+- Weekly: private handoff directory `briefing-handoff/weekly/`, dated issue file.
+- Use the authorised private repository only. Never include private briefing contents, personal or employer-specific material, credentials or private execution details in the public repository or its logs.
+- Include issue date, coverage cutoff, exact direct source URLs, publisher/date, confidence, corrections and limitations. Briefs are discovery aids, not primary evidence.
+- Verify repository identity, private visibility, write permission and target branch before writing. Fetch the dated file first; preserve existing records, use version-safe updates and reconcile conflicts without overwriting concurrent changes.
+- Read back the entire file and compare exact intended content. Record path, status and blob SHA; report actual errors. Exception-only records are not verified editions and must not count towards coverage. Recover missing issues only from authentic original content and independently checked sources.
+- Keep briefing delivery independent of handoff failure; disclose failures and unresolved dates. Unattended persistence is not established merely by a successful interactive write.
 
-## Consolidation Notes
+## Weekly editorial and release train
 
-- The two thought-leadership automations are intentionally distinct:
-  - `Financial Services Content Engine` creates richer reusable content ideas.
-  - `Financial Services Thought Leadership Radar` creates a shorter weekly opportunity scan.
-- The regulatory products are complementary:
-  - `Regulator Speech Watch` watches new supervisory signals.
-  - `Regulatory Horizon Calendar` looks forward to deadlines and upcoming milestones using FCA news, the Regulatory Initiatives Grid, BoE/PRA, ECB/SSM press, SSM newsletter, supervisory priorities, EBA, ESMA, EIOPA, BIS/BCBS, IOSCO, FSB, FATF/OFSI, EU AI Act, and NIST AI RMF anchors before generic search.
-- `Control Lessons Digest` starts from enforcement and incident primary sources, including FCA enforcement notices, FinCEN, OFAC, AMF sanctions, ECB sanctions, ESA DORA publications, and official incident statements. ORX, FT, Reuters, Bloomberg, Regulation Tomorrow, Sidley, and A&O Shearman are corroboration or interpretation sources, not lead citations for obligations.
-- `AI Signals` starts from Anthropic, OpenAI, Google DeepMind, Meta AI, Mistral, and xAI for model releases; TechCrunch, The Verge, and Ars Technica AI sections for industry news; Epoch AI, LMArena/Arena, and Stanford HAI AI Index for capability data; EU AI Act tracker and NIST AI RMF for governance overlap; and Import AI/The Batch as weekly curated sweeps that must be traced back to primary sources.
-- The dashboard should remain read-only for external viewers. Editing, publishing, and credential handling should stay in the private workspace or hosting pipeline.
-- The Sunday public refresh workflow lives in `docs/weekly-refresh-workflow.md`; use `docs/weekly-refresh-packet-template.md` for the source packet and `npm run refresh:preflight -- --date YYYY-MM-DD` before deployment.
+GitHub cron times below are UTC (London time is one hour later during BST).
+
+| Stage | Trigger | Output / gate |
+| --- | --- | --- |
+| Signals candidates weekly refresh | Sunday 05:00 UTC; relevant pushes; manual | Validated candidates and pending shortlist, not publication |
+| Reg Horizon weekly private scan | Sunday 06:00 UTC; manual | Private scan for editorial review; verify actual accepted revision and QA |
+| Weekly editorial prep | Sunday 07:30 UTC; manual | Dated editorial artifact, evidence health and candidate review |
+| Sunday editorial review | Sunday 12:00 London, as documented in weekly refresh workflow | Review daily and weekly handoffs, primary sources, archive and shortlist; record reviewer and editorial decisions |
+| Cloud weekly edition validation | Eligible weekly-edition PRs or manual | Cloud validation of private inputs and release checks; not publication |
+| Signals weekly publish draft | Manual | Draft helper; not an approved edition |
+| Site release (Cloudflare) | Relevant main/dev pushes or manual dispatch | Canonical build, validation, deployment and exact revision verification |
+| Record verified production release | Completion of canonical release workflow; eligible main runs | Record verified production status against exact release SHA |
+
+Migration readiness runs on pushes, PRs and manual dispatch. OpenAI credential check and Cloudflare Workers emergency deploy are manual workflows, not recurring editorial stages.
+
+The Sunday editorial task's documented schedule is not independently verified here. Its existing runbook describes a local Codex automation; cloud validation and connector rehearsals do not establish a fully unattended editorial-to-production cycle. Confirm actual execution environment and evidence before claiming Mac independence.
+
+## Evidence and delivery rules
+
+- Prefer primary official documents for regulatory, supervisory, legal, capital, enforcement, sanctions and deadline claims. Use direct item-specific URLs and dates; distinguish proposals, effective rules, reported claims and judgement. Use independent corroboration for incident cards (two independent sources before public promotion). Flag statistics older than 90 days.
+- Retain the source universe in [Regulatory source universe](regulatory-source-universe.md) and the relevant feed registries. Review source health, regional concentration, duplication and coverage gaps without filling quotas with weak items.
+- Review the previous public editions before selecting new signals. Record promotion, hold and rejection decisions. Missing briefings require independent research and explicit coverage limitations, not invented backfill.
+- Follow [Weekly Refresh Workflow](weekly-refresh-workflow.md), [Weekly release contract](weekly-release-contract.md), and [Release automation](release-automation.md). Use the dated refresh packet and approved shortlist; keep current edition, Signals, Brief and Committee Questions consistent.
+- Run the documented release readiness, order, build, verification and source-link gates. Public links must resolve; restricted sources require the controlled verification exceptions described in the weekly workflow. Regulatory Horizon has its own freshness, evidence, coverage and QA gates.
+- Publish only the reviewed public package via the canonical Cloudflare workflow. Do not treat a commit, candidate artifact, draft or green unrelated workflow as publication proof. Confirm the exact deployed revision at Pages and production and the linked production status; preserve dated archive snapshots.
+- Use the verified distribution pack for Monday LinkedIn/newsletter preparation. Private intelligence tasks do not send external messages or publish the site. Public outputs remain read-only and free of private content.
+
+## Review checklist
+
+Monthly and after changes, compare actual enabled task settings, workflow triggers, private handoff receipts, source health, editorial coverage and exact production release evidence. Record discrepancies and owners. Do not create duplicate schedules to compensate for a failed run.

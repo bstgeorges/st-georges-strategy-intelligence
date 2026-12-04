@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Changing the Locks: A Plain-English Guide to Post-Quantum Cryptography | Deep Dive | St Georges Strategy</title>
+    <meta name="description" content="A plain-English guide to quantum risk, post-quantum cryptography and what banks need to do to migrate their cryptographic systems.">
+    <link rel="canonical" href="https://stgeorgesstrategy.com/deep-dives/changing-the-locks-post-quantum-cryptography/archive/2026-12-04/">
+    <meta property="og:type" content="article"><meta property="og:site_name" content="St Georges Strategy">
+    <meta property="og:title" content="Changing the Locks: A Plain-English Guide to Post-Quantum Cryptography">
+    <meta property="og:description" content="The headlines did not mean quantum encryption had been cracked. Here is what the research and the migration challenge mean for banks.">
+    <meta property="og:url" content="https://stgeorgesstrategy.com/deep-dives/changing-the-locks-post-quantum-cryptography/archive/2026-12-04/">
+    <meta property="og:image" content="https://stgeorgesstrategy.com/assets/og-card.png">
+    <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Changing the Locks: A Plain-English Guide to Post-Quantum Cryptography">
+    <meta name="twitter:description" content="A Deep Dive from The Virtual Officer.">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "NewsArticle",
+    "AnalysisNewsArticle"
+  ],
+  "headline": "Changing the Locks: A Plain-English Guide to Post-Quantum Cryptography",
+  "description": "A plain-English guide to quantum risk, post-quantum cryptography and what banks need to do to migrate their cryptographic systems.",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Person",
+    "name": "Ben St Georges"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "St Georges Strategy"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://stgeorgesstrategy.com/deep-dives/changing-the-locks-post-quantum-cryptography/archive/2026-12-04/"
+  },
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Post-quantum cryptography"
+    },
+    {
+      "@type": "Thing",
+      "name": "Cryptographic agility"
+    },
+    {
+      "@type": "Thing",
+      "name": "Cybersecurity"
+    },
+    {
+      "@type": "Thing",
+      "name": "Operational resilience"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": "Organization",
+      "name": "National Cyber Security Centre"
+    },
+    {
+      "@type": "Organization",
+      "name": "National Institute of Standards and Technology"
+    },
+    {
+      "@type": "Organization",
+      "name": "National Security Agency"
+    },
+    {
+      "@type": "Organization",
+      "name": "Prudential Regulation Authority"
+    },
+    {
+      "@type": "Organization",
+      "name": "European Commission"
+    }
+  ]
+}
+    </script>
+    <link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-banner" aria-label="Primary"><div class="site-banner-inner"><a class="site-wordmark" href="/" aria-label="St Georges Strategy home"><span class="site-mark" aria-hidden="true">SGS</span><span>St Georges Strategy</span></a><nav class="site-nav" aria-label="Primary"><a href="/">Home</a><a href="/brief/">Weekly Brief</a><a href="/signals/">Signals</a><a href="/deep-dives/" aria-current="page">Deep Dives</a><a href="/committee-questions/">Committee Questions</a><a href="/archive/">Archive</a><a href="/about/">About</a></nav></div></header>
+    <main class="page deep-dive-page"><article>
+      <header class="masthead deep-dive-masthead"><p class="eyebrow">Deep Dive <span aria-hidden="true">·</span> Cyber risk &amp; operational resilience</p><h1>Changing the Locks: A Plain-English Guide to Post-Quantum Cryptography</h1><p class="dek">This week's headlines said AI had cracked “quantum-proof” encryption. It hasn't. But the week still strengthened the case for acting, and most of what a bank needs to do does not depend on the details still unknown.</p><p class="deep-dive-byline">By Ben St Georges <span aria-hidden="true">·</span> 4 December 2026 <span aria-hidden="true">·</span> 14 min read</p></header>
+      <div class="deep-dive-body">
+        <p class="deep-dive-lead">In three days, Anthropic published a mathematical attack on the new encryption standards meant to withstand quantum computers, the US National Security Agency told national security systems to accelerate their move to post-quantum cryptography, prioritising its CNSA 2.0 suite, and eight US technology companies backed the call. Headlines ran from “AI breaks encryption” to “nothing to see here”. Neither is right.</p>
+        <p>Nobody has publicly shown a break of the encryption that protects banking today, and the research published this week is, by its authors' and independent reviewers' account, far from a practical attack. But the week made two things plain. The date by which today's encryption must be replaced depends on when a powerful enough quantum computer arrives, which nobody can predict. And the replacements will themselves keep being tested, so banks need to be able to swap them.</p>
+        <p>This guide explains, without the maths, how bank encryption works, what a quantum computer would change, why data taken today is already at risk, and what migration involves. It uses analogies throughout, and says where each one breaks.</p>
+        <p class="deep-dive-action"><strong>Regulatory implication.</strong> Several UK, EU and US plans use 2035 as an overall migration horizon, with high-priority systems sooner; their scope and legal force differ. The effective-practices paper published by the PRA, FCA and Bank of England on 19 November describes a cryptographic inventory and a dated migration plan as effective practice, and says the firm “remains accountable” when a supplier provides the service.</p>
+        <nav class="deep-dive-toc" aria-label="On this page"><p class="meta">In this guide</p><ol><li><a href="#this-week">This week</a></li><li><a href="#basics">How today's locks work</a></li><li><a href="#threat">What quantum changes</a></li><li><a href="#urgency">Harvest now, decrypt later</a></li><li><a href="#replacements">The new locks</a></li><li><a href="#migration">What migration involves</a></li><li><a href="#rules">What regulators expect</a></li><li><a href="#immediate-actions">Immediate actions</a></li><li><a href="#committee">Seven questions for the board</a></li><li><a href="#evidence-map">Evidence map</a></li></ol></nav>
+
+        <section class="deep-dive-section" aria-labelledby="this-week"><p class="meta">01 / This week</p><h2 id="this-week">What the headlines say, and what they don't</h2>
+          <p>Two strands ran through the week. One is published research, open to inspection and already assessed by independent experts. The other is a set of private disclosures by AI companies to the US government, whose content has not been made public. It is not clear whether they are connected: Anthropic says it shared its draft findings with the US government, but the agencies have not said whether their warning refers to that work. Reporting describes the disclosures as affecting some cryptography in use today, not only the new standards.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Who</th><th scope="col">What they said</th></tr></thead><tbody>
+            <tr><td>30 Nov</td><td>Anthropic</td><td>Four research papers, produced with its AI models. One describes a quantum method that solves the maths underneath the new standards faster than known methods, but only at sizes far beyond any in use. Anthropic said the results “do not have practical, real-world consequences” for today's systems but “lower our long-term confidence in structured lattices”. The work does not affect RSA (<a href="https://defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/">Defense One</a>).</td></tr>
+            <tr><td>30 Nov–1 Dec</td><td>Cryptography Incident Review Group, 21 independent cryptographers</td><td>“The scale of the new attack is galactic”, but it is reasonable to expect the attack to improve. Keep migrating (<a href="https://cirg.org/statements/1/">CIRG assessment</a>; coverage in <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">MIT Technology Review</a>).</td></tr>
+            <tr><td>1 Dec</td><td>UK National Cyber Security Centre</td><td>“The resources needed to turn this into a practical cryptographic attack are enormous.” Its advice is unchanged: migrate the highest-priority systems by 2031 (<a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research">NCSC</a>).</td></tr>
+            <tr><td>2 Dec</td><td>US National Security Agency</td><td>Told national security systems owners and operators to accelerate the move to post-quantum cryptography immediately, prioritising its CNSA 2.0 algorithm suite. It said private disclosures from frontier AI companies, together with quantum computing concerns, present “a significant threat to cryptographic systems protecting sensitive information” (<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA release</a>).</td></tr>
+            <tr><td>2 Dec</td><td>NSA, CISA and the White House's Office of the National Cyber Director</td><td>A joint statement said recent advances “do not present an immediate and widespread threat to that cryptography”. It did not say what was found, which methods are affected, or which companies made the disclosures (<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">joint statement</a>).</td></tr>
+            <tr><td>2 Dec</td><td>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle</td><td>A joint statement said they “strongly support” the call to adopt US post-quantum standards and move “as soon as possible”. They did not say which of them made disclosures, or what was found (<a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">company statement</a>).</td></tr>
+          </tbody></table></div>
+          <p>The two US statements can look contradictory: accelerate immediately, yet no immediate and widespread threat. One reading is that the danger is less a sudden failure than a long migration started too late. But “not immediate and widespread” also leaves room for a narrower or a later threat, and the agencies have not said which.</p>
+          <p>No one has publicly shown a break of the encryption banks rely on today, and no published result breaks RSA or elliptic-curve cryptography, the methods most banking systems still use. What the AI companies told the government privately is unknown, and this guide treats it as unknown. That uncertainty is a reason to move faster, not to wait.</p>
+        </section>
+
+        <section class="deep-dive-section" aria-labelledby="basics"><p class="meta">02 / The basics</p><h2 id="basics">How today's locks work</h2>
+          <p>Banks use two kinds of encryption, and the quantum question concerns only one of them.</p>
+          <p>The first is <strong>symmetric encryption</strong>: one key both locks and unlocks, like a house key that two people each hold a copy. It is fast and protects the bulk of stored and transmitted data. Its weakness is getting the key to the other person safely in the first place.</p>
+          <p>The second, <strong>public-key encryption</strong>, solves that problem. Think of it as handing out open padlocks. Anyone can take one, snap it shut on a box and send the box to you, but only you hold the key that opens it. A close cousin works in reverse, like a wax seal: only you can make your seal, but anyone can check it is genuine. That is a <strong>digital signature</strong>.</p>
+          <p>Public-key methods do quiet but essential work across a bank. They set up the secure session every time a customer logs into online banking, connect systems to each other and to suppliers, prove that a software update really comes from its vendor, sit inside digital certificates, and help card chips prove they are genuine. In many secure connections, public-key methods set up or protect a symmetric key, which then does the heavy lifting. Digital signatures serve a different purpose: proving who sent something and that it has not been altered.</p>
+          <p>The padlocks are not made of metal. Each rests on a maths problem that is easy to do and practically impossible to undo: multiplying two very large prime numbers takes a computer an instant, but working back from the product to the two primes would take today's computers longer than the age of the universe. The most widely used methods, RSA and elliptic-curve cryptography, rest on problems of this kind.</p>
+          <p class="deep-dive-action"><strong>Where the analogy breaks:</strong> a real padlock can be picked with enough skill. These locks are secure only because nobody knows a fast way to solve the underlying maths problem. Security rests on that assumption holding.</p>
+        </section>
+
+        <section class="deep-dive-section" aria-labelledby="threat"><p class="meta">03 / The threat</p><h2 id="threat">What a quantum computer changes, and what it doesn't</h2>
+          <p>A quantum computer is not simply a faster computer. For most tasks it would be no quicker than the machines we have. Its power lies in a small number of specific problems, and two of them happen to be the maths problems that today's padlocks rest on.</p>
+          <p>The best analogy is not a faster lock-pick but a master key that only fits one design of lock. A method published by mathematician Peter Shor in 1994 shows that a large enough quantum computer could solve those maths problems quickly. Against RSA and elliptic-curve cryptography, it would not just speed up an attack. It would make the lock useless.</p>
+          <p>Symmetric encryption, the house key that does the heavy lifting, fares much better. A quantum computer helps an attacker try keys faster, but only modestly, so the defence is a longer key rather than a new lock.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Method</th><th scope="col">What banks use it for</th><th scope="col">Effect of a large quantum computer</th><th scope="col">What it means</th></tr></thead><tbody>
+            <tr><td>RSA and elliptic-curve cryptography (public-key)</td><td>Setting up secure sessions, digital signatures, certificates, signed software</td><td>Broken</td><td>Must be replaced</td></tr>
+            <tr><td>Symmetric encryption, such as AES</td><td>Protecting bulk data, stored and in transit</td><td>Weakened, not broken</td><td>Broadly adequate; longer keys, such as AES-256, give more margin</td></tr>
+            <tr><td>Hash functions, such as SHA-2</td><td>Checking data has not been altered</td><td>Little effect at current sizes</td><td>No urgent change</td></tr>
+          </tbody></table></div>
+          <p>The machine that matters is what specialists call a <strong>cryptographically relevant quantum computer</strong>: one large and reliable enough to run Shor's method against real keys. None exists. Estimates of when one might are uncertain. The PRA, FCA and Bank of England's effective-practices paper cites a 2025 expert survey suggesting one is likely within 15 years, with a meaningful chance within 10, and advises firms to plan for “a range of plausible timelines, rather than relying on a single forecast”.</p>
+          <p class="deep-dive-action"><strong>Where the analogy breaks:</strong> a master key is a single object that someone either has or doesn't. A quantum computer's ability will arrive by degrees, and the first machine able to break a key may take a long time to break each one. That changes who is at risk first, not whether the locks need replacing.</p>
+        </section>
+
+        <section class="deep-dive-section" aria-labelledby="urgency"><p class="meta">04 / The urgency</p><h2 id="urgency">Harvest now, decrypt later</h2>
+          <p>If no quantum computer can yet break today's locks, why act now? Because for some data the threat has already started.</p>
+          <p>Picture thieves who cannot open a safe today stealing it anyway and storing it until they have the tool that will. Encrypted data can be copied as it crosses networks and kept indefinitely. Once a powerful enough quantum computer exists, data whose keys were agreed using today's public-key methods can be opened. The UK regulators' paper puts it plainly: threat actors “could obtain encrypted data now” and decrypt it later.</p>
+          <p>So the question is not only when a quantum computer arrives. It is also how long your data must stay secret, and how long it will take you to change the locks. A rule of thumb from cryptographer Michele Mosca adds the two together. If the time to migrate plus the years the data must stay secret runs past the arrival of a quantum computer, that data is already at risk.</p>
+          <figure class="deep-dive-timeline" aria-label="Quantum data risk timeline"><div><p class="meta">Today</p><p>Inventory, change and test the locks</p></div><div><p class="meta">Harvest now</p><p>Data sent today may be kept while secrecy is still needed</p></div><div><p class="meta">At risk</p><p>Migration time plus secrecy period outruns the uncertain quantum clock</p></div></figure>
+          <p>This is why the urgency falls first on long-lived data: customer and identity records, account histories, long-term contracts and strategy. The EU's roadmap treats a use as high-risk if exposing its data 10 or more years from now would still cause significant damage. Signatures work differently. A forged signature only becomes possible once a quantum computer exists, but devices and systems signed today may still be in service then.</p>
+          <p class="deep-dive-action"><strong>Where the analogy breaks:</strong> a stolen safe is a visible loss. Recorded network traffic is not. A bank cannot know which of its data has been harvested, so it has to assume that anything sent across a network could have been.</p>
+        </section>
+
+        <section class="deep-dive-section" aria-labelledby="replacements"><p class="meta">05 / The replacements</p><h2 id="replacements">The new locks, and why they are already being tested</h2>
+          <p>The replacements already exist. In August 2024, after an eight-year public competition, NIST published its <a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">first three post-quantum standards</a>. Two of them, ML-KEM for setting up keys and ML-DSA for signatures, rest on a family of maths problems known as lattices. Picture a grid of points stretching in hundreds of directions at once. With the map, finding a particular point is easy. Without it, nobody knows a practical way, even with a quantum computer. The standards use “structured” lattices, which have extra regularity that makes them fast and compact; that regularity is what this week's research exploits.</p>
+          <p>The shortcut only pays off as the underlying grid grows vastly larger in one direction. The standards build their strength differently, by stacking grids rather than stretching them, so deployed ML-KEM and ML-DSA are not compromised by it. <a href="https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/">PQShield</a>, the independent reviewers and the <a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research">NCSC</a> all reach that conclusion. The third standard, SLH-DSA, is a signature method built on hash functions instead, and this week's research does not touch it.</p>
+          <p>This week's research was aimed at those new locks. Think of locksmiths, here researchers using an AI system, finding a technique that in theory opens the new design faster than anyone knew, but only on locks vastly bigger than any ever made. Against the sizes actually in use, an estimate from PQShield, a company that sells post-quantum products, puts the attack at “well over 2<sup>1000</sup> quantum operations”, a number with more than 300 digits. The reviewers' word for it was “galactic”.</p>
+          <p>Why does it matter, then? Because confidence in a lock is earned over decades of people trying to open it. RSA has had nearly fifty years of public scrutiny. Lattice cryptography has been studied for decades too, but the specific standardised schemes have had far less time in wide use and under attack, and AI is now speeding up the search for weaknesses. Cryptanalytic attacks can become more efficient over time, and the reviewers expect this one to improve. Banks should expect the new locks to keep being tested, and possibly to need changing.</p>
+          <p>That points to two defences, both now in UK regulators' guidance:</p>
+          <ul><li><strong>Two locks of different designs on the same door.</strong> A “hybrid” scheme combines a traditional method with a post-quantum one, so an attacker has to defeat both. The catch: against a quantum attacker the traditional lock adds nothing, so the pair is only as strong as its post-quantum half. Its value is as insurance if the new method turns out to be flawed. The PRA, FCA and Bank of England paper describes hybrids as an interim step towards fully post-quantum systems, and some reviewers this week urged firms to spread their bets across post-quantum methods built on different maths.</li>
+          <li><strong>Doors built so the lock can be swapped.</strong> “Crypto-agility” means designing systems so that an algorithm can be replaced without rebuilding everything around it: keeping several options available in configuration, recording which algorithm protects which key or signature, and rehearsing the change. The UK paper calls it “the capability to flexibly adapt and/or replace cryptographic algorithms”; the practical steps here follow PQShield's account.</li></ul>
+          <p>The lattice standards are not the only option. In March 2025 NIST selected a further method, HQC, built on different maths, as a backup for setting up keys.</p>
+          <p class="deep-dive-action"><strong>Where the analogy breaks:</strong> changing a physical lock affects one door. Changing an algorithm affects every system that uses it, inside the bank and at its suppliers, and both ends of a connection must support the new lock before it can be used. That is why agility has to be designed in, not added at the moment of need.</p>
+        </section>
+
+        <section class="deep-dive-section" aria-labelledby="migration"><p class="meta">06 / The work</p><h2 id="migration">What migration involves for a bank</h2>
+          <p>Imagine rekeying every lock in a city while everyone keeps using the doors. Some locks are in buildings the city owns. Many are inside equipment bought from suppliers, and some are on doors nobody has opened in years. That is closer to post-quantum migration than any software upgrade a bank has run.</p>
+          <p>The usual comparison is Y2K. It helps in one way: the work is broad, unglamorous and touches almost every system. It misleads in another: Y2K had a fixed date that forced action, and the quantum threat has none, even if some product deadlines do. The <a href="https://home.treasury.gov/system/files/136/G7-CEG-Quantum-Roadmap.pdf">G7 Cyber Expert Group's financial-sector roadmap</a> (January 2026) sets out six overlapping phases. In plain terms, the work looks like this:</p>
+          <ol><li><strong>Give it an owner and a budget.</strong> The UK paper advises “clearly assigning responsibility for managing quantum-related cyber risk” and keeping the board informed. The NCSC asks that business plans include the investment the transition needs.</li>
+          <li><strong>Count the locks.</strong> You cannot change locks you have not counted. A cryptographic inventory records where encryption and signatures are used across applications, certificates, backups, networks and operational technology such as building and data-centre systems. For most banks this is the hardest and longest step, because much of it sits inside products and services they did not build.</li>
+          <li><strong>Rank them by exposure.</strong> Start with data that must stay secret for many years, systems that will still be running in the 2030s, and anything hard to change, such as hardware and devices in the field.</li>
+          <li><strong>Ask the suppliers.</strong> Cloud providers, payment networks, card schemes and security vendors each hold some of the bank's locks. The G7 roadmap suggests “obtaining detailed vendor roadmaps for specific cloud and cryptographic services”. The UK paper is clear that “the firm remains accountable” when a third party provides the service.</li>
+          <li><strong>Build for swapping.</strong> Use hybrid schemes where they help, and design new systems so their algorithms can be changed without rebuilding them.</li>
+          <li><strong>Change, test and keep checking.</strong> Replace, test that systems still talk to each other, and keep monitoring. The UK paper calls quantum risk management “an ongoing activity, rather than a one-off migration exercise”.</li></ol>
+          <p><strong>Why it takes years and real money.</strong> The new locks are bigger. Post-quantum keys and signatures are many times larger than today's: an ML-DSA signature runs to a few thousand bytes, against well under a hundred for the elliptic-curve signatures in wide use now. Bigger messages can strain older network protocols and devices with little memory. Some payment terminals, smart cards and hardware security modules, the tamper-resistant boxes that guard a bank's most important keys, may need new firmware or physical replacement rather than a software update.</p>
+          <p class="deep-dive-action"><strong>Where the analogy breaks:</strong> a city can rekey one district at a time. In a bank, a change at one end of a connection depends on the other end supporting it, and that end often belongs to a counterparty or supplier with its own timetable. Much of the schedule is not in the bank's own hands.</p>
+        </section>
+
+        <section class="deep-dive-section" aria-labelledby="rules"><p class="meta">07 / The rules</p><h2 id="rules">What regulators expect, and by when</h2>
+          <p>Several plans use 2035 as the overall horizon, with high-priority systems due around 2030–32. Their scope and legal force differ, and none of the dates below is a hard rule for UK or EU banks.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Authority</th><th scope="col">Near term</th><th scope="col">Around 2030–32</th><th scope="col">By 2035</th><th scope="col">Status</th></tr></thead><tbody>
+            <tr><td>UK NCSC (March 2025)</td><td>By 2028: finish discovery, build an initial plan, tell suppliers what you need</td><td>By 2031: highest-priority migration done</td><td>All systems migrated</td><td>Guidance</td></tr>
+            <tr><td>PRA, FCA and Bank of England (November 2026)</td><td>Now: cryptographic inventory and a dated, prioritised migration plan</td><td>Refers firms to NCSC and regulator timelines</td><td>Refers firms to NCSC and regulator timelines</td><td>Effective practices, “not part of the regulators' formal expectations”</td></tr>
+            <tr><td>EU coordinated roadmap (June 2025)</td><td>By end-2026: member states start the transition; planning and pilots for high- and medium-risk uses begin</td><td>By end-2030: high-risk systems migrated</td><td>Medium-risk systems, and as many low-risk ones as feasible</td><td>Recommendations to member states and critical infrastructure</td></tr>
+            <tr><td>G7 Cyber Expert Group (January 2026)</td><td>Six phases, starting with awareness and inventory</td><td>Most critical systems, “for example” in 2030–32</td><td>Overall target</td><td>Non-binding, for the financial sector</td></tr>
+            <tr><td>US federal government (June 2026 executive order and OMB guidance)</td><td>—</td><td>2030: key set-up for high-value systems; 2031: signatures</td><td>Agency migration complete</td><td>Binding on federal agencies</td></tr>
+            <tr><td>US NIST (IR 8547, October 2026)</td><td>—</td><td>After 2030: RSA and elliptic-curve methods deprecated, meaning allowed only during the transition</td><td>After 2035: disallowed</td><td>Supports the US federal migration orders</td></tr>
+          </tbody></table></div>
+          <p>For UK banks, the effective-practices paper sits alongside the PRA and FCA's draft cyber resilience guidance (CP17/26), on which comments close on 26 February 2027.</p>
+          <p>For EU banks, DORA already reaches part of the way. Its technical standard on ICT risk management requires firms' encryption policies to include “provisions for updating or changing, where necessary, the cryptographic technology on the basis of developments in cryptanalysis” (Delegated Regulation 2024/1774, Article 6(4)). Firms should be able to show they have assessed this week's research under that provision.</p>
+          <p>The US dates matter beyond the US. Large technology suppliers build to NIST standards, and when NIST deprecates a method, the products banks buy will follow.</p>
+        </section>
+
+        <section class="deep-dive-section" id="immediate-actions"><p class="meta">Immediate actions</p><h2>What to do before 31 March</h2>
+          <p>Most of this is groundwork that pays off whatever happens next.</p>
+          <ul><li>Name a senior owner, and put quantum-related cyber risk on the risk register with indicators the board can track.</li><li>Get a first view of how much of the cryptographic inventory exists, including systems that suppliers run.</li><li>Record an assessment of this week's research and the US statements. For EU firms, that is what DORA's cryptography provision anticipates.</li><li>Write to critical suppliers asking for dated post-quantum roadmaps.</li><li>EU firms: note the EU roadmap's end-2026 step, by which planning and pilots for high- and medium-risk uses should have begun. The roadmap is addressed to member states and critical infrastructure operators.</li><li>UK firms in scope: consider responding to CP17/26 by 26 February 2027.</li></ul>
+        </section>
+
+        <section class="deep-dive-section" aria-labelledby="committee"><p class="meta">For the committee</p><h2 id="committee">Seven questions for a board or CRO</h2>
+          <p>None of these needs a cryptographer to ask. Each has a clear answer if the work is in hand.</p>
+          <ol><li>Who owns quantum-related cyber risk, and when did the board last see a dated migration plan?</li><li>Do we have a cryptographic inventory, and how much of it covers systems and services our suppliers run for us?</li><li>Which of our data must stay confidential beyond the mid-2030s, and does it travel over connections that someone could record today?</li><li>Could we replace an algorithm without rebuilding the systems that use it? When did we last rehearse that?</li><li>What have our critical suppliers committed to, and by when? Is it in the contracts?</li><li>How do our milestones compare with the NCSC's markers of 2028, 2031 and 2035?</li><li>If a method we rely on were weakened next week, how would we hear about it, and who would decide what we do?</li></ol>
+        </section>
+
+        <section class="deep-dive-section" aria-labelledby="evidence-map"><p class="meta">Evidence map</p><h2 id="evidence-map">What is confirmed, and what isn't</h2>
+          <p>This week's story moved fast and much of it was reported second-hand. This is how each main claim in this guide stands.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Claim</th><th scope="col">Status</th><th scope="col">Basis</th></tr></thead><tbody>
+            <tr><td>Anthropic's lattice research is not a practical attack on systems in use</td><td>Confirmed by independent reviewers and the NCSC</td><td><a href="https://cirg.org/statements/1/">CIRG</a>; <a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research">NCSC</a>; Anthropic's own statement</td></tr>
+            <tr><td>No published result breaks RSA or elliptic-curve cryptography</td><td>Confirmed for the published research</td><td>Anthropic, via Defense One; MIT Technology Review</td></tr>
+            <tr><td>What AI companies disclosed privately to the US government</td><td>Unknown</td><td>Not published. Reported to affect some cryptography in use today; unclear whether linked to Anthropic's papers</td></tr>
+            <tr><td>NSA and joint US agency wording</td><td>Confirmed</td><td>Checked against the NSA release and the joint statement, both dated 2 December 2026</td></tr>
+            <tr><td>The attack would need “well over 2<sup>1000</sup> quantum operations” against today's parameters</td><td>Single estimate, from a vendor</td><td><a href="https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/">PQShield</a>, a company that sells post-quantum products</td></tr>
+            <tr><td>A powerful enough quantum computer is likely within 15 years</td><td>Expert opinion, as cited by UK regulators</td><td>2025 expert survey, cited by the PRA, FCA and Bank of England</td></tr>
+            <tr><td>UK, EU, US and G7 migration dates</td><td>Published guidance, checked against the primary documents</td><td>NCSC, Commission roadmap, NIST IR 8547, US executive order, G7 Cyber Expert Group</td></tr>
+          </tbody></table></div>
+          <h3>Direct evidence</h3><ul class="source-list">
+            <li>Anthropic research and statement: <a href="https://defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/">Defense One / Nextgov</a>, 1 December 2026.</li>
+            <li>Independent review: <a href="https://cirg.org/statements/1/">Cryptography Incident Review Group</a>, 30 November 2026; <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">MIT Technology Review</a>, 1 December 2026; <a href="https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/">PQShield</a>, 1 December 2026.</li>
+            <li><a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research">NCSC statement on recent post-quantum cryptography research</a>, 1 December 2026.</li>
+            <li>US agency statements: <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA release</a> and <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">joint statement</a>, 2 December 2026; <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">company endorsement</a>, 2 December 2026.</li>
+            <li>PRA, FCA and Bank of England, <a href="https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing">Effective practices: cyber risk and resilience management relating to quantum computing</a>, 19 November 2026.</li>
+            <li><a href="https://www.ncsc.gov.uk/guidance/pqc-migration-timelines">NCSC, Timelines for migration to post-quantum cryptography</a>, March 2025.</li>
+            <li><a href="https://home.treasury.gov/system/files/136/G7-CEG-Quantum-Roadmap.pdf">G7 Cyber Expert Group, roadmap for the transition to post-quantum cryptography in the financial sector</a>, January 2026.</li>
+            <li><a href="https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography">EU Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography</a>, version 1.1, June 2025.</li>
+            <li><a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf">NIST IR 8547, Transition to Post-Quantum Cryptography Standards</a>, final, October 2026.</li>
+            <li><a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">NIST, first three post-quantum standards</a>, August 2024; <a href="https://whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf">OMB memorandum M-26-15</a>, June 2026.</li>
+            <li><a href="https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32024R1774">Commission Delegated Regulation (EU) 2024/1774, Article 6</a>, DORA technical standard on ICT risk management.</li>
+          </ul>
+        </section>
+      </div>
+    </article></main>
+    <footer class="footer"><div class="footer-inner"><div class="footer-brand">The Virtual Officer — Deep Dives</div><div class="footer-meta"><p>Written by Ben St Georges, drawing on 25+ years of financial-services risk, regulation, strategy, and transformation experience.</p><p class="footer-contact"><a href="mailto:ben@stgeorgesstrategy.com">ben@stgeorgesstrategy.com</a> · <a href="https://www.linkedin.com/in/benstgeorges/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p><p>Illustrative content based on sector-wide public sources. Not investment, legal, compliance, or regulatory advice.</p></div></div></footer>
+  </body>
+</html>

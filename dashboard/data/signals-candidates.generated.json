@@ -1,6 +1,6 @@
 {
   "version": "2026-08-14",
-  "generatedAt": "2026-11-29T13:56:05.245Z",
+  "generatedAt": "2026-12-06T14:09:10.586Z",
   "windowDays": 14,
   "mode": "live",
   "topics": [
@@ -8,11 +8,11 @@
       "id": "ai",
       "candidates": [
         {
-          "id": "5f4a2610d601bfa7",
+          "id": "cf1eed00b1ee7b21",
           "topicId": "ai",
-          "title": "NVIDIA RTX Spark Compact Desktops Out Now",
-          "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now",
-          "publishedAt": "2026-11-18T14:00:31.000Z",
+          "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+          "publishedAt": "2026-12-03T16:00:33.000Z",
           "dateSource": "feed",
           "sourceRegistryId": "nvidia",
           "sourceName": "NVIDIA Newsroom",
@@ -33,17 +33,171 @@
           ],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 64,
+          "relevanceScore": 80,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from NVIDIA Newsroom via rss ingestion and matched the topic rules."
         },
         {
-          "id": "011b27afc6a841bf",
+          "id": "642c054c7600c4bd",
           "topicId": "ai",
-          "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
-          "url": "https://blogs.nvidia.com/blog/ian-buck-sc26",
-          "publishedAt": "2026-11-17T14:00:10.000Z",
+          "title": "Containing AI agents with honeytokens",
+          "url": "https://www.anthropic.com/research/honeytokens",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "dateSource": "page-published",
+          "sourceRegistryId": "anthropic",
+          "sourceName": "Anthropic",
+          "sourceTier": "primary",
+          "sourceCategory": "ai",
+          "ingestSourceId": "anthropic-news-sitemap",
+          "fetchType": "sitemap",
+          "riskAreas": [
+            "ai-and-models"
+          ],
+          "tags": [
+            "model-releases",
+            "agents",
+            "enterprise-ai",
+            "safety"
+          ],
+          "matchedKeywords": [
+            "ai agent"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 78,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Anthropic via sitemap ingestion and matched the topic rules."
+        },
+        {
+          "id": "8a3a6b050a30c2cc",
+          "topicId": "ai",
+          "title": "Google Antigravity: Agentic Scientific Literature Workflows — Google DeepMind",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+          "publishedAt": "2026-12-01T00:00:00.000Z",
+          "dateSource": "sitemap-lastmod",
+          "sourceRegistryId": "google-deepmind",
+          "sourceName": "Google DeepMind",
+          "sourceTier": "primary",
+          "sourceCategory": "ai",
+          "ingestSourceId": "deepmind-sitemap",
+          "fetchType": "sitemap",
+          "riskAreas": [
+            "ai-and-models"
+          ],
+          "tags": [
+            "research",
+            "multimodal-ai",
+            "robotics",
+            "safety"
+          ],
+          "matchedKeywords": [
+            "agentic"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 74,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Google DeepMind via sitemap ingestion and matched the topic rules."
+        },
+        {
+          "id": "4dc1b7a8c0508de0",
+          "topicId": "ai",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "dateSource": "page-published",
+          "sourceRegistryId": "anthropic",
+          "sourceName": "Anthropic",
+          "sourceTier": "primary",
+          "sourceCategory": "ai",
+          "ingestSourceId": "anthropic-news-sitemap",
+          "fetchType": "sitemap",
+          "riskAreas": [
+            "ai-and-models"
+          ],
+          "tags": [
+            "model-releases",
+            "agents",
+            "enterprise-ai",
+            "safety"
+          ],
+          "matchedKeywords": [],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 67,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Anthropic via sitemap ingestion and matched the topic rules."
+        },
+        {
+          "id": "7dd96501f27b5a89",
+          "topicId": "ai",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "publishedAt": "2026-12-04T16:00:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "openai",
+          "sourceName": "OpenAI",
+          "sourceTier": "primary",
+          "sourceCategory": "ai",
+          "ingestSourceId": "openai-news-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "ai-and-models"
+          ],
+          "tags": [
+            "model-releases",
+            "agents",
+            "enterprise-ai",
+            "safety"
+          ],
+          "matchedKeywords": [],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 67,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from OpenAI via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "a01aee818330be8c",
+          "topicId": "ai",
+          "title": "Measuring model capabilities for pacing the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "dateSource": "page-published",
+          "sourceRegistryId": "anthropic",
+          "sourceName": "Anthropic",
+          "sourceTier": "primary",
+          "sourceCategory": "ai",
+          "ingestSourceId": "anthropic-news-sitemap",
+          "fetchType": "sitemap",
+          "riskAreas": [
+            "ai-and-models"
+          ],
+          "tags": [
+            "model-releases",
+            "agents",
+            "enterprise-ai",
+            "safety"
+          ],
+          "matchedKeywords": [],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 65,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Anthropic via sitemap ingestion and matched the topic rules."
+        },
+        {
+          "id": "36e724c1e0046a5f",
+          "topicId": "ai",
+          "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+          "publishedAt": "2026-12-03T23:53:06.000Z",
           "dateSource": "feed",
           "sourceRegistryId": "nvidia",
           "sourceName": "NVIDIA Newsroom",
@@ -59,22 +213,138 @@
             "ai",
             "infrastructure"
           ],
-          "matchedKeywords": [
-            "ai agent"
-          ],
+          "matchedKeywords": [],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 62,
+          "relevanceScore": 65,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from NVIDIA Newsroom via rss ingestion and matched the topic rules."
         },
         {
-          "id": "69fbec9981f84b43",
+          "id": "8dce7fe41f4d36ee",
           "topicId": "ai",
-          "title": "Migrating our Messages API to Rust",
-          "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-          "publishedAt": "2026-11-25T00:00:00.000Z",
+          "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+          "url": "https://blogs.nvidia.com/blog/grid-data-centers",
+          "publishedAt": "2026-12-03T23:41:53.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "nvidia",
+          "sourceName": "NVIDIA Newsroom",
+          "sourceTier": "primary",
+          "sourceCategory": "ai-infrastructure",
+          "ingestSourceId": "nvidia-news-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "ai-and-models",
+            "digital-resilience"
+          ],
+          "tags": [
+            "ai",
+            "infrastructure"
+          ],
+          "matchedKeywords": [],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 65,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from NVIDIA Newsroom via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "195f91295e29655a",
+          "topicId": "ai",
+          "title": "WeatherNext 3: Increasing resolution and performance of global weather models with raw observations — Google DeepMind",
+          "url": "https://deepmind.google/research/publications/270151",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "dateSource": "sitemap-lastmod",
+          "sourceRegistryId": "google-deepmind",
+          "sourceName": "Google DeepMind",
+          "sourceTier": "primary",
+          "sourceCategory": "ai",
+          "ingestSourceId": "deepmind-sitemap",
+          "fetchType": "sitemap",
+          "riskAreas": [
+            "ai-and-models"
+          ],
+          "tags": [
+            "research",
+            "multimodal-ai",
+            "robotics",
+            "safety"
+          ],
+          "matchedKeywords": [],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 63,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Google DeepMind via sitemap ingestion and matched the topic rules."
+        },
+        {
+          "id": "b29cd02dde08de01",
+          "topicId": "ai",
+          "title": "The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "publishedAt": "2026-12-02T20:00:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "openai",
+          "sourceName": "OpenAI",
+          "sourceTier": "primary",
+          "sourceCategory": "ai",
+          "ingestSourceId": "openai-news-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "ai-and-models"
+          ],
+          "tags": [
+            "model-releases",
+            "agents",
+            "enterprise-ai",
+            "safety"
+          ],
+          "matchedKeywords": [],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 63,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from OpenAI via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "c0c7287ee59eac7c",
+          "topicId": "ai",
+          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+          "publishedAt": "2026-12-02T01:19:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "nvidia",
+          "sourceName": "NVIDIA Newsroom",
+          "sourceTier": "primary",
+          "sourceCategory": "ai-infrastructure",
+          "ingestSourceId": "nvidia-news-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "ai-and-models",
+            "digital-resilience"
+          ],
+          "tags": [
+            "ai",
+            "infrastructure"
+          ],
+          "matchedKeywords": [],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 61,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from NVIDIA Newsroom via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "f059aa0bec0fcff5",
+          "topicId": "ai",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
           "dateSource": "page-published",
           "sourceRegistryId": "anthropic",
           "sourceName": "Anthropic",
@@ -100,85 +370,54 @@
           "whyCandidate": "Pulled from Anthropic via sitemap ingestion and matched the topic rules."
         },
         {
-          "id": "ac2f786b30f6d457",
+          "id": "3fae9eb3c3040db1",
           "topicId": "ai",
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "publishedAt": "2026-11-24T13:00:00.000Z",
+          "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+          "publishedAt": "2026-12-01T23:13:57.000Z",
           "dateSource": "feed",
-          "sourceRegistryId": "openai",
-          "sourceName": "OpenAI",
+          "sourceRegistryId": "nvidia",
+          "sourceName": "NVIDIA Newsroom",
           "sourceTier": "primary",
-          "sourceCategory": "ai",
-          "ingestSourceId": "openai-news-rss",
+          "sourceCategory": "ai-infrastructure",
+          "ingestSourceId": "nvidia-news-rss",
           "fetchType": "rss",
           "riskAreas": [
-            "ai-and-models"
+            "ai-and-models",
+            "digital-resilience"
           ],
           "tags": [
-            "model-releases",
-            "agents",
-            "enterprise-ai",
-            "safety"
+            "ai",
+            "infrastructure"
           ],
           "matchedKeywords": [],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 60,
+          "relevanceScore": 61,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from OpenAI via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from NVIDIA Newsroom via rss ingestion and matched the topic rules."
         },
         {
-          "id": "89a905d5eae9fa3e",
+          "id": "007493965828f0c1",
           "topicId": "ai",
-          "title": "How iFood scales coding agents across 15,000 repositories",
-          "url": "https://openai.com/business/customer-stories/ifood",
-          "publishedAt": "2026-11-24T00:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "openai",
-          "sourceName": "OpenAI",
+          "title": "Video models are in-context learners — Google DeepMind",
+          "url": "https://deepmind.google/research/publications/285811",
+          "publishedAt": "2026-12-01T00:00:00.000Z",
+          "dateSource": "sitemap-lastmod",
+          "sourceRegistryId": "google-deepmind",
+          "sourceName": "Google DeepMind",
           "sourceTier": "primary",
           "sourceCategory": "ai",
-          "ingestSourceId": "openai-news-rss",
-          "fetchType": "rss",
+          "ingestSourceId": "deepmind-sitemap",
+          "fetchType": "sitemap",
           "riskAreas": [
             "ai-and-models"
           ],
           "tags": [
-            "model-releases",
-            "agents",
-            "enterprise-ai",
-            "safety"
-          ],
-          "matchedKeywords": [],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 59,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from OpenAI via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "a3c9028eefd69cfd",
-          "topicId": "ai",
-          "title": "Clay helps sales teams win with Codex and ChatGPT",
-          "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-          "publishedAt": "2026-11-24T00:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "openai",
-          "sourceName": "OpenAI",
-          "sourceTier": "primary",
-          "sourceCategory": "ai",
-          "ingestSourceId": "openai-news-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "ai-and-models"
-          ],
-          "tags": [
-            "model-releases",
-            "agents",
-            "enterprise-ai",
+            "research",
+            "multimodal-ai",
+            "robotics",
             "safety"
           ],
           "matchedKeywords": [],
@@ -187,29 +426,29 @@
           "relevanceScore": 59,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from OpenAI via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from Google DeepMind via sitemap ingestion and matched the topic rules."
         },
         {
-          "id": "1259b534687dd8b3",
+          "id": "47bb3376ffa7931e",
           "topicId": "ai",
-          "title": "Richpanel helps companies automate 50% of support in 30 days",
-          "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-          "publishedAt": "2026-11-23T08:00:00.000Z",
+          "title": "Introducing Mistral Multimodal Embed",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed",
+          "publishedAt": "2026-11-30T12:00:18.000Z",
           "dateSource": "feed",
-          "sourceRegistryId": "openai",
-          "sourceName": "OpenAI",
+          "sourceRegistryId": "mistral-ai",
+          "sourceName": "Mistral AI",
           "sourceTier": "primary",
           "sourceCategory": "ai",
-          "ingestSourceId": "openai-news-rss",
+          "ingestSourceId": "mistral-news-rss",
           "fetchType": "rss",
           "riskAreas": [
             "ai-and-models"
           ],
           "tags": [
             "model-releases",
-            "agents",
             "enterprise-ai",
-            "safety"
+            "ai-safety",
+            "europe"
           ],
           "matchedKeywords": [],
           "titleMatchedKeywords": [],
@@ -217,65 +456,37 @@
           "relevanceScore": 58,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from OpenAI via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from Mistral AI via rss ingestion and matched the topic rules."
         },
         {
-          "id": "88461657b387a0e6",
+          "id": "b223b57277700a87",
           "topicId": "ai",
-          "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-          "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs",
-          "publishedAt": "2026-11-19T20:00:15.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "nvidia",
-          "sourceName": "NVIDIA Newsroom",
+          "title": "Economics",
+          "url": "https://www.anthropic.com/research/team/economics",
+          "publishedAt": "2026-11-23T00:00:00.000Z",
+          "dateSource": "page-published",
+          "sourceRegistryId": "anthropic",
+          "sourceName": "Anthropic",
           "sourceTier": "primary",
-          "sourceCategory": "ai-infrastructure",
-          "ingestSourceId": "nvidia-news-rss",
-          "fetchType": "rss",
+          "sourceCategory": "ai",
+          "ingestSourceId": "anthropic-news-sitemap",
+          "fetchType": "sitemap",
           "riskAreas": [
-            "ai-and-models",
-            "digital-resilience"
+            "ai-and-models"
           ],
           "tags": [
-            "ai",
-            "infrastructure"
+            "model-releases",
+            "agents",
+            "enterprise-ai",
+            "safety"
           ],
           "matchedKeywords": [],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 51,
+          "relevanceScore": 43,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from NVIDIA Newsroom via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "ea30d00d9b46925c",
-          "topicId": "ai",
-          "title": "NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-          "publishedAt": "2026-11-17T22:18:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "nvidia",
-          "sourceName": "NVIDIA Newsroom",
-          "sourceTier": "primary",
-          "sourceCategory": "ai-infrastructure",
-          "ingestSourceId": "nvidia-news-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "ai-and-models",
-            "digital-resilience"
-          ],
-          "tags": [
-            "ai",
-            "infrastructure"
-          ],
-          "matchedKeywords": [],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 47,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from NVIDIA Newsroom via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from Anthropic via sitemap ingestion and matched the topic rules."
         },
         {
           "id": "5bd02a39074589ea",
@@ -373,6 +584,309 @@
       "id": "market-structure",
       "candidates": [
         {
+          "id": "a1f7959db31dcf3f",
+          "topicId": "market-structure",
+          "title": "La CNMV aprueba la Circular que simplifica la normativa de gestoras de fondos y empresas de servicios de inversión",
+          "url": "https://www.cnmv.es/Portal/AlDia/NotasPrensa.aspx?tipo=1",
+          "publishedAt": "2026-12-05T08:22:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "spain-cnmv",
+          "sourceName": "Comisión Nacional del Mercado de Valores",
+          "sourceTier": "primary",
+          "sourceCategory": "markets",
+          "ingestSourceId": "cnmv-news-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "market-plumbing",
+            "crime-and-sanctions",
+            "board-accountability"
+          ],
+          "tags": [
+            "markets",
+            "funds",
+            "market-conduct",
+            "spain"
+          ],
+          "matchedKeywords": [
+            "inversión",
+            "fondos"
+          ],
+          "titleMatchedKeywords": [
+            "inversión",
+            "fondos"
+          ],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 98,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Comisión Nacional del Mercado de Valores via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "cb6bf52139f37545",
+          "topicId": "market-structure",
+          "title": "Les crypto-actifs : un investissement de plus en plus présent dans le portefeuille des Français",
+          "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/les-crypto-actifs-un-investissement-de-plus-en-plus-present-dans-le-portefeuille-des-francais?at_medium=RSS%20feeds&at_campaign=Communiqu%C3%A9s%20de%20presse&type=RSS",
+          "publishedAt": "2026-12-02T08:26:16.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "fr-amf",
+          "sourceName": "Autorité des marchés financiers",
+          "sourceTier": "primary",
+          "sourceCategory": "markets",
+          "ingestSourceId": "amf-regulation-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "market-plumbing",
+            "crime-and-sanctions",
+            "board-accountability"
+          ],
+          "tags": [
+            "rulemaking",
+            "markets",
+            "consultations",
+            "france"
+          ],
+          "matchedKeywords": [
+            "crypto",
+            "investissement"
+          ],
+          "titleMatchedKeywords": [
+            "crypto",
+            "investissement"
+          ],
+          "summaryMatchedKeywords": [
+            "crypto",
+            "investissement"
+          ],
+          "relevanceScore": 92,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Autorité des marchés financiers via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "b4e3c22f52c27c15",
+          "topicId": "market-structure",
+          "title": "L'AMF rend publique la transmission au Parquet national financier d’un rapport d’enquête sur l’information financière et le marché du titre SOLUTIONS 30",
+          "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-rend-publique-la-transmission-au-parquet-national-financier-dun-rapport-denquete-sur?at_medium=RSS%20feeds&at_campaign=Communiqu%C3%A9s%20de%20presse&type=RSS",
+          "publishedAt": "2026-12-04T07:31:40.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "fr-amf",
+          "sourceName": "Autorité des marchés financiers",
+          "sourceTier": "primary",
+          "sourceCategory": "markets",
+          "ingestSourceId": "amf-regulation-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "market-plumbing",
+            "crime-and-sanctions",
+            "board-accountability"
+          ],
+          "tags": [
+            "rulemaking",
+            "markets",
+            "consultations",
+            "france"
+          ],
+          "matchedKeywords": [
+            "marché"
+          ],
+          "titleMatchedKeywords": [
+            "marché"
+          ],
+          "summaryMatchedKeywords": [
+            "marché"
+          ],
+          "relevanceScore": 81,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Autorité des marchés financiers via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "d365c18645c58cf8",
+          "topicId": "market-structure",
+          "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+          "publishedAt": "2026-12-03T13:57:18.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "cftc",
+          "sourceName": "US Commodity Futures Trading Commission",
+          "sourceTier": "primary",
+          "sourceCategory": "markets",
+          "ingestSourceId": "cftc-market-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "market-plumbing",
+            "crime-and-sanctions"
+          ],
+          "tags": [
+            "derivatives",
+            "clearing",
+            "market-conduct",
+            "enforcement",
+            "us"
+          ],
+          "matchedKeywords": [
+            "market"
+          ],
+          "titleMatchedKeywords": [
+            "market"
+          ],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 79,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from US Commodity Futures Trading Commission via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "eac710889536356b",
+          "topicId": "market-structure",
+          "title": "Décision relative à des modifications des règles de négociation du chapitre 4 du Livre I du marché réglementé au comptant opéré par Euronext Paris SA et des systèmes multilatéraux de négociation Euronext Access et Euronext Growth, en vue d'introduire u...",
+          "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-relative-des-modifications-des-regles-de-negociation-du-chapitre-4-du-livre-i-du-marche?at_medium=RSS%20feeds&at_campaign=R%C3%A9glementation&type=RSS",
+          "publishedAt": "2026-12-02T13:11:33.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "fr-amf",
+          "sourceName": "Autorité des marchés financiers",
+          "sourceTier": "primary",
+          "sourceCategory": "markets",
+          "ingestSourceId": "amf-news-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "market-plumbing",
+            "crime-and-sanctions",
+            "board-accountability"
+          ],
+          "tags": [
+            "markets",
+            "asset-management",
+            "enforcement",
+            "france"
+          ],
+          "matchedKeywords": [
+            "marché",
+            "marchés"
+          ],
+          "titleMatchedKeywords": [
+            "marché"
+          ],
+          "summaryMatchedKeywords": [
+            "marché",
+            "marchés"
+          ],
+          "relevanceScore": 79,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Autorité des marchés financiers via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "22cf4cf399158005",
+          "topicId": "market-structure",
+          "title": "Interest rate of fourth interest payment for series of retail infrastructure bonds due 2027",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261203-6",
+          "publishedAt": "2026-12-02T16:00:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "hkma",
+          "sourceName": "Hong Kong Monetary Authority",
+          "sourceTier": "primary",
+          "sourceCategory": "regulation",
+          "ingestSourceId": "hkma-press-releases-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "market-plumbing",
+            "digital-resilience",
+            "crime-and-sanctions"
+          ],
+          "tags": [
+            "banking-supervision",
+            "payments",
+            "operational-resilience",
+            "hong-kong"
+          ],
+          "matchedKeywords": [
+            "payment"
+          ],
+          "titleMatchedKeywords": [
+            "payment"
+          ],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 78,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Hong Kong Monetary Authority via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "e065c4bf5025471b",
+          "topicId": "market-structure",
+          "title": "Ministry of Finance issues Renminbi Sovereign Bonds through Central Moneymarkets Unit of Hong Kong Monetary Authority",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261203-3",
+          "publishedAt": "2026-12-02T16:00:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "hkma",
+          "sourceName": "Hong Kong Monetary Authority",
+          "sourceTier": "primary",
+          "sourceCategory": "regulation",
+          "ingestSourceId": "hkma-press-releases-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "market-plumbing",
+            "digital-resilience",
+            "crime-and-sanctions"
+          ],
+          "tags": [
+            "banking-supervision",
+            "payments",
+            "operational-resilience",
+            "hong-kong"
+          ],
+          "matchedKeywords": [
+            "market"
+          ],
+          "titleMatchedKeywords": [
+            "market"
+          ],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 78,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Hong Kong Monetary Authority via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "d9b715678c4297d1",
+          "topicId": "market-structure",
+          "title": "OTC Derivatives Market Reforms: Implementation progress in 2026",
+          "url": "https://www.fsb.org/2026/11/otc-derivatives-market-reforms-implementation-progress-in-2026",
+          "publishedAt": "2026-11-30T09:37:38.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "fsb",
+          "sourceName": "Financial Stability Board",
+          "sourceTier": "primary",
+          "sourceCategory": "financial-stability",
+          "ingestSourceId": "fsb-feed",
+          "fetchType": "rss",
+          "riskAreas": [
+            "market-plumbing",
+            "balance-sheet",
+            "digital-resilience"
+          ],
+          "tags": [
+            "financial-stability",
+            "nonbank-finance",
+            "operational-resilience",
+            "crypto"
+          ],
+          "matchedKeywords": [
+            "market"
+          ],
+          "titleMatchedKeywords": [
+            "market"
+          ],
+          "summaryMatchedKeywords": [
+            "market"
+          ],
+          "relevanceScore": 73,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Financial Stability Board via rss ingestion and matched the topic rules."
+        },
+        {
           "id": "0a070562210eb71d",
           "topicId": "market-structure",
           "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
@@ -409,245 +923,16 @@
           "summaryMatchedKeywords": [
             "securities"
           ],
-          "relevanceScore": 83,
+          "relevanceScore": 72,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
         },
         {
-          "id": "594e1e0492c0070e",
-          "topicId": "market-structure",
-          "title": "Payments systems Memorandum of Understanding",
-          "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
-          "publishedAt": "2026-11-26T15:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "uk-boe-pra",
-          "sourceName": "Bank of England and Prudential Regulation Authority",
-          "sourceTier": "primary",
-          "sourceCategory": "prudential",
-          "ingestSourceId": "boe-news-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "digital-resilience",
-            "balance-sheet"
-          ],
-          "tags": [
-            "prudential-policy",
-            "payments",
-            "operational-resilience",
-            "uk"
-          ],
-          "matchedKeywords": [
-            "payment"
-          ],
-          "titleMatchedKeywords": [
-            "payment"
-          ],
-          "summaryMatchedKeywords": [
-            "payment"
-          ],
-          "relevanceScore": 80,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "4119b20ed8ef3c09",
-          "topicId": "market-structure",
-          "title": "Correspondence: CMA correspondence in relation to private provision in the dentistry market",
-          "url": "https://www.gov.uk/government/publications/cma-correspondence-in-relation-to-private-provision-in-the-dentistry-market",
-          "publishedAt": "2026-11-26T07:00:26.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "uk-hm-treasury",
-          "sourceName": "HM Treasury",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "hm-treasury-policy-atom",
-          "fetchType": "atom",
-          "riskAreas": [
-            "market-plumbing",
-            "digital-money",
-            "crime-and-sanctions",
-            "board-accountability"
-          ],
-          "tags": [
-            "payments",
-            "financial-services-policy",
-            "sanctions",
-            "reporting",
-            "uk"
-          ],
-          "matchedKeywords": [
-            "market"
-          ],
-          "titleMatchedKeywords": [
-            "market"
-          ],
-          "summaryMatchedKeywords": [
-            "market"
-          ],
-          "relevanceScore": 79,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from HM Treasury via atom ingestion and matched the topic rules."
-        },
-        {
-          "id": "e3a9efd7c623240b",
-          "topicId": "market-structure",
-          "title": "26-295MR ASIC cancels AFS licence of Golden Layout Plus, formerly Primetime Global Markets | ASIC",
-          "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-295mr-asic-cancels-afs-licence-of-golden-layout-plus-formerly-primetime-global-markets",
-          "publishedAt": "2026-11-26T05:35:42.000Z",
-          "dateSource": "sitemap-lastmod",
-          "sourceRegistryId": "asic",
-          "sourceName": "Australian Securities and Investments Commission",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "asic-news-sitemap",
-          "fetchType": "sitemap",
-          "riskAreas": [
-            "market-plumbing",
-            "crime-and-sanctions",
-            "board-accountability"
-          ],
-          "tags": [
-            "enforcement",
-            "markets",
-            "scams",
-            "reporting",
-            "australia"
-          ],
-          "matchedKeywords": [
-            "market"
-          ],
-          "titleMatchedKeywords": [
-            "market"
-          ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 79,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Australian Securities and Investments Commission via sitemap ingestion and matched the topic rules."
-        },
-        {
-          "id": "adcdd51f72e87ec9",
-          "topicId": "market-structure",
-          "title": "£100 Household Energy Payment factsheet",
-          "url": "https://www.gov.uk/government/news/100-household-energy-payment-factsheet",
-          "publishedAt": "2026-11-25T17:26:39.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "uk-hm-treasury",
-          "sourceName": "HM Treasury",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "hm-treasury-policy-atom",
-          "fetchType": "atom",
-          "riskAreas": [
-            "market-plumbing",
-            "digital-money",
-            "crime-and-sanctions",
-            "board-accountability"
-          ],
-          "tags": [
-            "payments",
-            "financial-services-policy",
-            "sanctions",
-            "reporting",
-            "uk"
-          ],
-          "matchedKeywords": [
-            "payment"
-          ],
-          "titleMatchedKeywords": [
-            "payment"
-          ],
-          "summaryMatchedKeywords": [
-            "payment"
-          ],
-          "relevanceScore": 78,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from HM Treasury via atom ingestion and matched the topic rules."
-        },
-        {
-          "id": "febda9ba9babfefd",
-          "topicId": "market-structure",
-          "title": "Planned system enhancement for the Faster Payment System on 29 November 2026",
-          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261123-4",
-          "publishedAt": "2026-11-22T16:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "hkma",
-          "sourceName": "Hong Kong Monetary Authority",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "hkma-press-releases-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "digital-resilience",
-            "crime-and-sanctions"
-          ],
-          "tags": [
-            "banking-supervision",
-            "payments",
-            "operational-resilience",
-            "hong-kong"
-          ],
-          "matchedKeywords": [
-            "payment"
-          ],
-          "titleMatchedKeywords": [
-            "payment"
-          ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 72,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Hong Kong Monetary Authority via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "a1f7959db31dcf3f",
-          "topicId": "market-structure",
-          "title": "La CNMV destaca la fortaleza de los mercados financieros en un entorno de incertidumbre y subidas de tipos de interés",
-          "url": "https://www.cnmv.es/Portal/AlDia/NotasPrensa.aspx?tipo=1",
-          "publishedAt": "2026-11-06T10:40:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "spain-cnmv",
-          "sourceName": "Comisión Nacional del Mercado de Valores",
-          "sourceTier": "primary",
-          "sourceCategory": "markets",
-          "ingestSourceId": "cnmv-news-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "crime-and-sanctions",
-            "board-accountability"
-          ],
-          "tags": [
-            "markets",
-            "funds",
-            "market-conduct",
-            "spain"
-          ],
-          "matchedKeywords": [
-            "mercado",
-            "mercados"
-          ],
-          "titleMatchedKeywords": [
-            "mercado",
-            "mercados"
-          ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 70,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Comisión Nacional del Mercado de Valores via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "70dc3d7541aad839",
+          "id": "7780731d964dad84",
           "topicId": "market-structure",
           "title": "Crypto-actifs : l'Autorité des marchés financiers met en garde le public contre les activités de plusieurs acteurs non autorisés",
-          "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/crypto-actifs-lautorite-des-marches-financiers-met-en-garde-le-public-contre-les-activites-de-8",
+          "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/crypto-actifs-lautorite-des-marches-financiers-met-en-garde-le-public-contre-les-activites-de-8?at_medium=RSS%20feeds&at_campaign=Communiqu%C3%A9s%20de%20presse&type=RSS",
           "publishedAt": "2026-10-19T08:35:08.000Z",
           "dateSource": "feed",
           "sourceRegistryId": "fr-amf",
@@ -685,47 +970,11 @@
           "whyCandidate": "Pulled from Autorité des marchés financiers via rss ingestion and matched the topic rules."
         },
         {
-          "id": "38bc0e8002f26c89",
+          "id": "594e1e0492c0070e",
           "topicId": "market-structure",
-          "title": "When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness",
-          "url": "https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness",
-          "publishedAt": "2026-11-20T14:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "uk-boe-pra",
-          "sourceName": "Bank of England and Prudential Regulation Authority",
-          "sourceTier": "primary",
-          "sourceCategory": "prudential",
-          "ingestSourceId": "boe-publications-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "digital-resilience",
-            "balance-sheet"
-          ],
-          "tags": [
-            "prudential-policy",
-            "supervision",
-            "operational-resilience",
-            "uk"
-          ],
-          "matchedKeywords": [
-            "market"
-          ],
-          "titleMatchedKeywords": [
-            "market"
-          ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 68,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "dd40fc896b27bfd8",
-          "topicId": "market-structure",
-          "title": "Minutes of the Market Participants Group meeting – 18 November 2026",
-          "url": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
-          "publishedAt": "2026-11-19T07:30:00.000Z",
+          "title": "Payments systems Memorandum of Understanding",
+          "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
+          "publishedAt": "2026-11-26T15:00:00.000Z",
           "dateSource": "feed",
           "sourceRegistryId": "uk-boe-pra",
           "sourceName": "Bank of England and Prudential Regulation Authority",
@@ -745,15 +994,15 @@
             "uk"
           ],
           "matchedKeywords": [
-            "market"
+            "payment"
           ],
           "titleMatchedKeywords": [
-            "market"
+            "payment"
           ],
           "summaryMatchedKeywords": [
-            "market"
+            "payment"
           ],
-          "relevanceScore": 65,
+          "relevanceScore": 66,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
@@ -804,49 +1053,6 @@
           "whyCandidate": "Pulled from Central Bank of Ireland via rss ingestion and matched the topic rules."
         },
         {
-          "id": "50914a0b386ea2ce",
-          "topicId": "market-structure",
-          "title": "SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U.S. Repo Transactions",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
-          "publishedAt": "2026-10-30T19:30:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "sec",
-          "sourceName": "US Securities and Exchange Commission",
-          "sourceTier": "primary",
-          "sourceCategory": "markets",
-          "ingestSourceId": "sec-press-releases-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "crime-and-sanctions",
-            "board-accountability"
-          ],
-          "tags": [
-            "markets",
-            "enforcement",
-            "disclosure",
-            "crypto",
-            "us"
-          ],
-          "matchedKeywords": [
-            "market",
-            "securities",
-            "clearing"
-          ],
-          "titleMatchedKeywords": [
-            "clearing"
-          ],
-          "summaryMatchedKeywords": [
-            "market",
-            "securities",
-            "clearing"
-          ],
-          "relevanceScore": 59,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
-        },
-        {
           "id": "021aaf4b449bc97c",
           "topicId": "market-structure",
           "title": "CFTC Files Lawsuit Against Arkansas as the Agency Defends its Federal Jurisdiction Over Prediction Markets",
@@ -883,46 +1089,10 @@
           "whyCandidate": "Pulled from US Commodity Futures Trading Commission via rss ingestion and matched the topic rules."
         },
         {
-          "id": "fc1c6d17fdb49a6e",
-          "topicId": "market-structure",
-          "title": "CFTC and USDA Sign MOU to Protect Integrity of American Agricultural Markets",
-          "url": "https://www.cftc.gov/PressRoom/PressReleases/9321-26",
-          "publishedAt": "2026-11-04T14:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "cftc",
-          "sourceName": "US Commodity Futures Trading Commission",
-          "sourceTier": "primary",
-          "sourceCategory": "markets",
-          "ingestSourceId": "cftc-market-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "crime-and-sanctions"
-          ],
-          "tags": [
-            "derivatives",
-            "clearing",
-            "market-conduct",
-            "enforcement",
-            "us"
-          ],
-          "matchedKeywords": [
-            "market"
-          ],
-          "titleMatchedKeywords": [
-            "market"
-          ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 55,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from US Commodity Futures Trading Commission via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "8fc0624dd9c6ec06",
+          "id": "ca78da14c50fb4f1",
           "topicId": "market-structure",
           "title": "Gestion de la liquidité des fonds monétaires - DOC-2026-07",
-          "url": "https://www.amf-france.org/fr/reglementation/doctrine/doc-2026-07",
+          "url": "https://www.amf-france.org/fr/reglementation/doctrine/doc-2026-07?at_medium=RSS%20feeds&at_campaign=R%C3%A9glementation&type=RSS",
           "publishedAt": "2026-10-29T23:00:00.000Z",
           "dateSource": "feed",
           "sourceRegistryId": "fr-amf",
@@ -962,11 +1132,92 @@
       "id": "third-party",
       "candidates": [
         {
-          "id": "b6e210cf29b1d5ff",
+          "id": "4675c274dfabe6ca",
           "topicId": "third-party",
           "title": "Incident with Actions",
-          "url": "https://www.githubstatus.com/incidents/0fj57jwq889s",
-          "publishedAt": "2026-11-29T03:48:17.000Z",
+          "url": "https://www.githubstatus.com/incidents/v78mpshn6902",
+          "publishedAt": "2026-12-04T02:30:11.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "github-status",
+          "sourceName": "GitHub Status",
+          "sourceTier": "primary",
+          "sourceCategory": "technology",
+          "ingestSourceId": "github-status-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "developer-platform",
+            "provider-incident",
+            "dependency",
+            "service-disruption"
+          ],
+          "matchedKeywords": [
+            "incident",
+            "degraded",
+            "error"
+          ],
+          "titleMatchedKeywords": [
+            "incident"
+          ],
+          "summaryMatchedKeywords": [
+            "incident",
+            "degraded",
+            "error"
+          ],
+          "relevanceScore": 85,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "533d9804e4da502a",
+          "topicId": "third-party",
+          "title": "Disruption with some GitHub services",
+          "url": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
+          "publishedAt": "2026-12-03T11:57:58.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "github-status",
+          "sourceName": "GitHub Status",
+          "sourceTier": "primary",
+          "sourceCategory": "technology",
+          "ingestSourceId": "github-status-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "developer-platform",
+            "provider-incident",
+            "dependency",
+            "service-disruption"
+          ],
+          "matchedKeywords": [
+            "incident",
+            "degraded",
+            "error",
+            "disruption"
+          ],
+          "titleMatchedKeywords": [
+            "disruption"
+          ],
+          "summaryMatchedKeywords": [
+            "incident",
+            "degraded",
+            "error"
+          ],
+          "relevanceScore": 85,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "8afab3b83ccc755f",
+          "topicId": "third-party",
+          "title": "Incident with Webhooks and Actions",
+          "url": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+          "publishedAt": "2026-12-02T20:51:24.000Z",
           "dateSource": "feed",
           "sourceRegistryId": "github-status",
           "sourceName": "GitHub Status",
@@ -994,7 +1245,48 @@
             "incident",
             "degraded"
           ],
-          "relevanceScore": 87,
+          "relevanceScore": 80,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "5ac448d511c14ee0",
+          "topicId": "third-party",
+          "title": "Disruption with Code Completions and Next Edit Suggestions",
+          "url": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",
+          "publishedAt": "2026-11-25T01:15:18.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "github-status",
+          "sourceName": "GitHub Status",
+          "sourceTier": "primary",
+          "sourceCategory": "technology",
+          "ingestSourceId": "github-status-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "developer-platform",
+            "provider-incident",
+            "dependency",
+            "service-disruption"
+          ],
+          "matchedKeywords": [
+            "incident",
+            "degraded",
+            "error",
+            "disruption"
+          ],
+          "titleMatchedKeywords": [
+            "disruption"
+          ],
+          "summaryMatchedKeywords": [
+            "incident",
+            "degraded",
+            "error"
+          ],
+          "relevanceScore": 68,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
@@ -1032,126 +1324,7 @@
             "incident",
             "degraded"
           ],
-          "relevanceScore": 80,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "5ac448d511c14ee0",
-          "topicId": "third-party",
-          "title": "Disruption with Code Completions and Next Edit Suggestions",
-          "url": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",
-          "publishedAt": "2026-11-25T01:15:18.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "github-status",
-          "sourceName": "GitHub Status",
-          "sourceTier": "primary",
-          "sourceCategory": "technology",
-          "ingestSourceId": "github-status-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "developer-platform",
-            "provider-incident",
-            "dependency",
-            "service-disruption"
-          ],
-          "matchedKeywords": [
-            "incident",
-            "disruption"
-          ],
-          "titleMatchedKeywords": [
-            "disruption"
-          ],
-          "summaryMatchedKeywords": [
-            "incident"
-          ],
-          "relevanceScore": 78,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "547076a0bd02d5a6",
-          "topicId": "third-party",
-          "title": "Degraded Availability for MAI Code 2 in Copilot",
-          "url": "https://www.githubstatus.com/incidents/d56dzxzzlw0b",
-          "publishedAt": "2026-11-24T14:14:05.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "github-status",
-          "sourceName": "GitHub Status",
-          "sourceTier": "primary",
-          "sourceCategory": "technology",
-          "ingestSourceId": "github-status-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "developer-platform",
-            "provider-incident",
-            "dependency",
-            "service-disruption"
-          ],
-          "matchedKeywords": [
-            "incident",
-            "degraded"
-          ],
-          "titleMatchedKeywords": [
-            "degraded"
-          ],
-          "summaryMatchedKeywords": [
-            "incident",
-            "degraded"
-          ],
-          "relevanceScore": 78,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "ac230695f2385f8f",
-          "topicId": "third-party",
-          "title": "Degraded availability for GPT-6 Luna in Copilot",
-          "url": "https://www.githubstatus.com/incidents/gp7nhc88bwv9",
-          "publishedAt": "2026-11-19T16:37:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "github-status",
-          "sourceName": "GitHub Status",
-          "sourceTier": "primary",
-          "sourceCategory": "technology",
-          "ingestSourceId": "github-status-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "developer-platform",
-            "provider-incident",
-            "dependency",
-            "service-disruption"
-          ],
-          "matchedKeywords": [
-            "incident",
-            "outage",
-            "degraded",
-            "unavailable",
-            "error"
-          ],
-          "titleMatchedKeywords": [
-            "degraded"
-          ],
-          "summaryMatchedKeywords": [
-            "incident",
-            "outage",
-            "degraded",
-            "unavailable",
-            "error"
-          ],
-          "relevanceScore": 74,
+          "relevanceScore": 66,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
@@ -1191,7 +1364,7 @@
             "unavailable",
             "error"
           ],
-          "relevanceScore": 70,
+          "relevanceScore": 59,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from DigitalOcean Status via rss ingestion and matched the topic rules."
@@ -1201,6 +1374,43 @@
     {
       "id": "resilience",
       "candidates": [
+        {
+          "id": "604f3660e4ef23e6",
+          "topicId": "resilience",
+          "title": "Getting the balance right on financial resilience: credit risk capital | APRA",
+          "url": "https://www.apra.gov.au/news-and-publications/getting-balance-right-financial-resilience-credit-risk-capital",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "dateSource": "page-published",
+          "sourceRegistryId": "apra",
+          "sourceName": "Australian Prudential Regulation Authority",
+          "sourceTier": "primary",
+          "sourceCategory": "prudential",
+          "ingestSourceId": "apra-resilience-data-sitemap",
+          "fetchType": "sitemap",
+          "riskAreas": [
+            "digital-resilience",
+            "board-accountability"
+          ],
+          "tags": [
+            "prudential-supervision",
+            "operational-risk",
+            "reporting",
+            "australia"
+          ],
+          "matchedKeywords": [
+            "resilience",
+            "risk"
+          ],
+          "titleMatchedKeywords": [
+            "resilience",
+            "risk"
+          ],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 91,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Australian Prudential Regulation Authority via sitemap ingestion and matched the topic rules."
+        },
         {
           "id": "258264df5892b3c6",
           "topicId": "resilience",
@@ -1231,7 +1441,7 @@
             "risk"
           ],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 78,
+          "relevanceScore": 64,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Office of the Superintendent of Financial Institutions via sitemap ingestion and matched the topic rules."
@@ -1264,42 +1474,10 @@
             "availability"
           ],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 78,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from AWS Security Blog via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "5d6689d8f7973b3c",
-          "topicId": "resilience",
-          "title": "Transparency and predictability: a foundation for future resilience − speech by Katharine Braddick",
-          "url": "https://www.bankofengland.co.uk/speech/2026/november/katharine-braddick-speech-at-the-uk-finance-annual-dinner",
-          "publishedAt": "2026-11-18T14:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "uk-boe-pra",
-          "sourceName": "Bank of England and Prudential Regulation Authority",
-          "sourceTier": "primary",
-          "sourceCategory": "prudential",
-          "ingestSourceId": "boe-speeches-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience",
-            "board-accountability"
-          ],
-          "tags": [
-            "supervision",
-            "operational-resilience",
-            "uk"
-          ],
-          "matchedKeywords": [
-            "resilience"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
           "relevanceScore": 64,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from AWS Security Blog via rss ingestion and matched the topic rules."
         },
         {
           "id": "8d38e0ea64035cd6",
@@ -1347,6 +1525,73 @@
           "whyCandidate": "Pulled from Central Bank of Ireland via rss ingestion and matched the topic rules."
         },
         {
+          "id": "3d229644877816e9",
+          "topicId": "resilience",
+          "title": "Business Specifications for the Climate-Related Risk Returns for Deposit-Taking Institutions (DTIs) - Office of the Superintendent of Financial Institutions",
+          "url": "https://www.osfi-bsif.gc.ca/en/data-forms/reporting-returns/filing-financial-returns/financial-reporting-instructions/business-specifications-climate-related-risk-returns-deposit-taking-institutions-dtis",
+          "publishedAt": "2026-11-19T00:00:00.000Z",
+          "dateSource": "page-published",
+          "sourceRegistryId": "osfi",
+          "sourceName": "Office of the Superintendent of Financial Institutions",
+          "sourceTier": "primary",
+          "sourceCategory": "prudential",
+          "ingestSourceId": "osfi-resilience-data-sitemap",
+          "fetchType": "sitemap",
+          "riskAreas": [
+            "digital-resilience",
+            "board-accountability"
+          ],
+          "tags": [
+            "prudential-supervision",
+            "operational-risk",
+            "reporting",
+            "canada"
+          ],
+          "matchedKeywords": [
+            "risk"
+          ],
+          "titleMatchedKeywords": [
+            "risk"
+          ],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 55,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Office of the Superintendent of Financial Institutions via sitemap ingestion and matched the topic rules."
+        },
+        {
+          "id": "5d6689d8f7973b3c",
+          "topicId": "resilience",
+          "title": "Transparency and predictability: a foundation for future resilience − speech by Katharine Braddick",
+          "url": "https://www.bankofengland.co.uk/speech/2026/november/katharine-braddick-speech-at-the-uk-finance-annual-dinner",
+          "publishedAt": "2026-11-18T14:00:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "uk-boe-pra",
+          "sourceName": "Bank of England and Prudential Regulation Authority",
+          "sourceTier": "primary",
+          "sourceCategory": "prudential",
+          "ingestSourceId": "boe-speeches-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "digital-resilience",
+            "board-accountability"
+          ],
+          "tags": [
+            "supervision",
+            "operational-resilience",
+            "uk"
+          ],
+          "matchedKeywords": [
+            "resilience"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 55,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
+        },
+        {
           "id": "f982ed1ff194c114",
           "topicId": "resilience",
           "title": "Physical shocks and economic resilience: a central bank perspective − speech by James Talbot",
@@ -1384,36 +1629,79 @@
       "id": "financial-crime",
       "candidates": [
         {
-          "id": "da83c58b48670d40",
+          "id": "2935447037632390",
           "topicId": "financial-crime",
-          "title": "‘Lord of Fraud’ Hugh Rodley sentenced for child sexual abuse offences",
-          "url": "https://www.nationalcrimeagency.gov.uk/news/lord-of-fraud-hugh-rodley-sentenced-for-child-sexual-abuse-offences",
-          "publishedAt": "2026-11-20T14:53:56.000Z",
+          "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+          "publishedAt": "2026-12-04T11:47:02.000Z",
           "dateSource": "feed",
-          "sourceRegistryId": "uk-nca",
-          "sourceName": "National Crime Agency",
+          "sourceRegistryId": "sec",
+          "sourceName": "US Securities and Exchange Commission",
           "sourceTier": "primary",
-          "sourceCategory": "financial-crime",
-          "ingestSourceId": "nca-news-rss",
+          "sourceCategory": "markets",
+          "ingestSourceId": "sec-press-releases-rss",
           "fetchType": "rss",
           "riskAreas": [
-            "crime-and-sanctions"
+            "market-plumbing",
+            "crime-and-sanctions",
+            "board-accountability"
           ],
           "tags": [
-            "fraud",
-            "money-laundering",
-            "sanctions",
-            "organised-crime"
+            "markets",
+            "enforcement",
+            "disclosure",
+            "crypto",
+            "us"
           ],
           "matchedKeywords": [
             "fraud"
           ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 68,
+          "titleMatchedKeywords": [
+            "fraud"
+          ],
+          "summaryMatchedKeywords": [
+            "fraud"
+          ],
+          "relevanceScore": 81,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from National Crime Agency via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "6661acefee9c8d0f",
+          "topicId": "financial-crime",
+          "title": "HKMA, SFC, IA and MPFA Urge Public to Guard Against Scams and Frauds Following Data Breaches",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3",
+          "publishedAt": "2026-12-01T16:00:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "hkma",
+          "sourceName": "Hong Kong Monetary Authority",
+          "sourceTier": "primary",
+          "sourceCategory": "regulation",
+          "ingestSourceId": "hkma-press-releases-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "market-plumbing",
+            "digital-resilience",
+            "crime-and-sanctions"
+          ],
+          "tags": [
+            "banking-supervision",
+            "payments",
+            "operational-resilience",
+            "hong-kong"
+          ],
+          "matchedKeywords": [
+            "fraud"
+          ],
+          "titleMatchedKeywords": [
+            "fraud"
+          ],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 76,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Hong Kong Monetary Authority via rss ingestion and matched the topic rules."
         },
         {
           "id": "956799c4df4ceb19",
@@ -1447,16 +1735,16 @@
             "fraud"
           ],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 68,
+          "relevanceScore": 55,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
         },
         {
-          "id": "18a04fbbf6bcde6a",
+          "id": "78f9eac449feca65",
           "topicId": "financial-crime",
           "title": "Décision de la Commission des sanctions du 18 novembre 2026 à l'égard de la société Auris Gestion et de MM. Marc de Saint Denis et Sébastien Grasset",
-          "url": "https://www.amf-france.org/fr/sanctions-transactions/decisions-de-la-commission-des-sanctions/san-2026-08",
+          "url": "https://www.amf-france.org/fr/sanctions-transactions/decisions-de-la-commission-des-sanctions/san-2026-08?at_medium=RSS%20feeds&at_campaign=D%C3%A9cisions%20de%20sanctions%20et%20transactions&type=RSS",
           "publishedAt": "2026-11-20T08:02:03.000Z",
           "dateSource": "feed",
           "sourceRegistryId": "fr-amf",
@@ -1484,72 +1772,10 @@
           "summaryMatchedKeywords": [
             "sanction"
           ],
-          "relevanceScore": 67,
+          "relevanceScore": 55,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Autorité des marchés financiers via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "9f304a77ee966689",
-          "topicId": "financial-crime",
-          "title": "Eight charged as part of investigation into fraudulent Covid 19 vaccination records",
-          "url": "https://www.nationalcrimeagency.gov.uk/news/eight-charged-as-part-of-investigation-into-fraudulent-covid-19-vaccination-records",
-          "publishedAt": "2026-11-18T10:45:55.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "uk-nca",
-          "sourceName": "National Crime Agency",
-          "sourceTier": "primary",
-          "sourceCategory": "financial-crime",
-          "ingestSourceId": "nca-news-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "crime-and-sanctions"
-          ],
-          "tags": [
-            "fraud",
-            "money-laundering",
-            "sanctions",
-            "organised-crime"
-          ],
-          "matchedKeywords": [
-            "fraud"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 63,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from National Crime Agency via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "5e5d1b05d99ec237",
-          "topicId": "financial-crime",
-          "title": "Guidance: OFSI General Licence INT/2026/11404204",
-          "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611404204",
-          "publishedAt": "2026-11-24T11:27:53.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "ofsi",
-          "sourceName": "UK Office of Financial Sanctions Implementation",
-          "sourceTier": "primary",
-          "sourceCategory": "financial-crime",
-          "ingestSourceId": "ofsi-updates-atom",
-          "fetchType": "atom",
-          "riskAreas": [
-            "crime-and-sanctions"
-          ],
-          "tags": [
-            "sanctions",
-            "enforcement",
-            "licences",
-            "uk"
-          ],
-          "matchedKeywords": [],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 60,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from UK Office of Financial Sanctions Implementation via atom ingestion and matched the topic rules."
         },
         {
           "id": "469358f5f4eda973",
@@ -1621,80 +1847,34 @@
           "whyCandidate": "Pulled from US Commodity Futures Trading Commission via rss ingestion and matched the topic rules."
         },
         {
-          "id": "fcdf492dcc44ac8a",
+          "id": "5e5d1b05d99ec237",
           "topicId": "financial-crime",
-          "title": "Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-110-two-entities-charged-130-million-fraud-scheme-used-false-sec-filings-boost-investor-confidence",
-          "publishedAt": "2026-10-29T16:42:37.000Z",
+          "title": "Guidance: OFSI General Licence INT/2026/11404204",
+          "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611404204",
+          "publishedAt": "2026-11-24T11:27:53.000Z",
           "dateSource": "feed",
-          "sourceRegistryId": "sec",
-          "sourceName": "US Securities and Exchange Commission",
+          "sourceRegistryId": "ofsi",
+          "sourceName": "UK Office of Financial Sanctions Implementation",
           "sourceTier": "primary",
-          "sourceCategory": "markets",
-          "ingestSourceId": "sec-press-releases-rss",
-          "fetchType": "rss",
+          "sourceCategory": "financial-crime",
+          "ingestSourceId": "ofsi-updates-atom",
+          "fetchType": "atom",
           "riskAreas": [
-            "market-plumbing",
-            "crime-and-sanctions",
-            "board-accountability"
+            "crime-and-sanctions"
           ],
           "tags": [
-            "markets",
+            "sanctions",
             "enforcement",
-            "disclosure",
-            "crypto",
-            "us"
+            "licences",
+            "uk"
           ],
-          "matchedKeywords": [
-            "fraud"
-          ],
-          "titleMatchedKeywords": [
-            "fraud"
-          ],
-          "summaryMatchedKeywords": [
-            "fraud"
-          ],
-          "relevanceScore": 55,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "81573eaa7c3b0f56",
-          "topicId": "financial-crime",
-          "title": "CFTC Secures Court Order Directing Louisiana Man and His Companies to Pay Over $9 Million in Forex Fraud",
-          "url": "https://www.cftc.gov/PressRoom/PressReleases/9313-26",
-          "publishedAt": "2026-10-21T13:25:04.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "cftc",
-          "sourceName": "US Commodity Futures Trading Commission",
-          "sourceTier": "primary",
-          "sourceCategory": "markets",
-          "ingestSourceId": "cftc-enforcement-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "crime-and-sanctions",
-            "board-accountability"
-          ],
-          "tags": [
-            "derivatives",
-            "market-conduct",
-            "enforcement",
-            "recordkeeping",
-            "us"
-          ],
-          "matchedKeywords": [
-            "fraud"
-          ],
-          "titleMatchedKeywords": [
-            "fraud"
-          ],
+          "matchedKeywords": [],
+          "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 55,
+          "relevanceScore": 46,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from US Commodity Futures Trading Commission via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from UK Office of Financial Sanctions Implementation via atom ingestion and matched the topic rules."
         }
       ]
     },
@@ -1702,11 +1882,11 @@
       "id": "cyber",
       "candidates": [
         {
-          "id": "a939823268298b23",
+          "id": "b9e90edbbeed782f",
           "topicId": "cyber",
           "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-11-27T12:00:00.000Z",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-04T12:00:00.000Z",
           "dateSource": "feed",
           "sourceRegistryId": "cisa",
           "sourceName": "US Cybersecurity and Infrastructure Security Agency",
@@ -1737,6 +1917,462 @@
           "whyCandidate": "Pulled from US Cybersecurity and Infrastructure Security Agency via rss ingestion and matched the topic rules."
         },
         {
+          "id": "174fd8cfd9318cf3",
+          "topicId": "cyber",
+          "title": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",
+          "url": "https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar",
+          "publishedAt": "2026-12-03T15:23:40.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "rapid7",
+          "sourceName": "Rapid7 Research",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "rapid7-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "vulnerability-management"
+          ],
+          "matchedKeywords": [
+            "cyber",
+            "vulnerability",
+            "threat"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 95,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "d76a77e192dd094a",
+          "topicId": "cyber",
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "publishedAt": "2026-12-03T12:00:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "cisa",
+          "sourceName": "US Cybersecurity and Infrastructure Security Agency",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "cisa-advisories-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "vulnerabilities",
+            "ransomware",
+            "critical-infrastructure"
+          ],
+          "matchedKeywords": [
+            "cyber",
+            "vulnerability",
+            "exploit",
+            "threat"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 94,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from US Cybersecurity and Infrastructure Security Agency via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "eb167ba5c7011be3",
+          "topicId": "cyber",
+          "title": "Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+          "url": "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
+          "publishedAt": "2026-12-02T14:31:13.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "rapid7",
+          "sourceName": "Rapid7 Research",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "rapid7-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "vulnerability-management"
+          ],
+          "matchedKeywords": [
+            "vulnerability",
+            "threat"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 93,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "3af12eb6768d876c",
+          "topicId": "cyber",
+          "title": "A Fake Adobe Update Can Give Attackers a Genuine Remote Connection",
+          "url": "https://blog.checkpoint.com/security/a-fake-adobe-update-can-give-attackers-a-genuine-remote-connection",
+          "publishedAt": "2026-12-02T13:00:43.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "checkpoint",
+          "sourceName": "Check Point Research",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "checkpoint-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "threat-intelligence"
+          ],
+          "matchedKeywords": [
+            "malware",
+            "phishing"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 92,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Check Point Research via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "c1b1527886567fc5",
+          "topicId": "cyber",
+          "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+          "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+          "publishedAt": "2026-12-02T10:18:44.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "rapid7",
+          "sourceName": "Rapid7 Research",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "rapid7-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "vulnerability-management"
+          ],
+          "matchedKeywords": [
+            "vulnerability",
+            "exploit"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 92,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "e3f5cd8e94318d8a",
+          "topicId": "cyber",
+          "title": "Threat actors use AI-assisted framework to target Linux systems",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
+          "publishedAt": "2026-12-01T22:34:57.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "microsoft-security",
+          "sourceName": "Microsoft Security Blog",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "microsoft-security-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "threat-intelligence"
+          ],
+          "matchedKeywords": [
+            "cyber",
+            "threat"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 91,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Microsoft Security Blog via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "59a299c8e806820e",
+          "topicId": "cyber",
+          "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+          "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks",
+          "publishedAt": "2026-11-30T22:00:04.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "paloalto-unit42",
+          "sourceName": "Palo Alto Networks Unit 42",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "paloalto-unit42-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "threat-intelligence"
+          ],
+          "matchedKeywords": [
+            "cyber",
+            "threat"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 89,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Palo Alto Networks Unit 42 via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "b3543c9673c99389",
+          "topicId": "cyber",
+          "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+          "url": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
+          "publishedAt": "2026-11-30T14:00:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "rapid7",
+          "sourceName": "Rapid7 Research",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "rapid7-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "vulnerability-management"
+          ],
+          "matchedKeywords": [
+            "vulnerability",
+            "exploit"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 88,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "1a4a41cfd9dea6d0",
+          "topicId": "cyber",
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-11-30T12:00:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "cisa",
+          "sourceName": "US Cybersecurity and Infrastructure Security Agency",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "cisa-advisories-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "vulnerabilities",
+            "ransomware",
+            "critical-infrastructure"
+          ],
+          "matchedKeywords": [
+            "cyber",
+            "vulnerability",
+            "exploit",
+            "threat"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 88,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from US Cybersecurity and Infrastructure Security Agency via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "5ab1133d25b23f9a",
+          "topicId": "cyber",
+          "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+          "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview",
+          "publishedAt": "2026-12-04T18:03:27.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "aws-security",
+          "sourceName": "AWS Security Blog",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "aws-security-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "cloud-security"
+          ],
+          "matchedKeywords": [
+            "security",
+            "identity"
+          ],
+          "titleMatchedKeywords": [
+            "identity"
+          ],
+          "summaryMatchedKeywords": [
+            "security",
+            "identity"
+          ],
+          "relevanceScore": 84,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from AWS Security Blog via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "7b15700a3f35b0ad",
+          "topicId": "cyber",
+          "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",
+          "url": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8",
+          "publishedAt": "2026-12-04T18:30:09.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "sentinelone",
+          "sourceName": "SentinelOne Labs",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "sentinelone-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "threat-intelligence"
+          ],
+          "matchedKeywords": [
+            "cyber"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 82,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from SentinelOne Labs via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "4d73d35083eaf995",
+          "topicId": "cyber",
+          "title": "Check Point Named a Leader in the 2026 Gartner® Magic Quadrant&#x2122; for Email Security",
+          "url": "https://blog.checkpoint.com/security/check-point-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security",
+          "publishedAt": "2026-12-03T14:32:32.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "checkpoint",
+          "sourceName": "Check Point Research",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "checkpoint-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "threat-intelligence"
+          ],
+          "matchedKeywords": [
+            "threat"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 80,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Check Point Research via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "015300aa9e6ea969",
+          "topicId": "cyber",
+          "title": "SnowSoul Brings Multiple Ransomware Lockers Under a New Extortion Brand",
+          "url": "https://blog.checkpoint.com/security/snowsoul-brings-multiple-ransomware-lockers-under-a-new-extortion-brand",
+          "publishedAt": "2026-12-03T13:00:39.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "checkpoint",
+          "sourceName": "Check Point Research",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "checkpoint-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "threat-intelligence"
+          ],
+          "matchedKeywords": [
+            "ransomware"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 79,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Check Point Research via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "6d786545d983cac1",
+          "topicId": "cyber",
+          "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+          "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain",
+          "publishedAt": "2026-12-03T11:00:00.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "cisco-talos",
+          "sourceName": "Cisco Talos Intelligence Group",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "cisco-talos-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "threat-intelligence"
+          ],
+          "matchedKeywords": [
+            "exploit"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 79,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Cisco Talos Intelligence Group via rss ingestion and matched the topic rules."
+        },
+        {
           "id": "5ba1d27eb956a3f0",
           "topicId": "cyber",
           "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
@@ -1763,42 +2399,10 @@
           ],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 93,
+          "relevanceScore": 79,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Cisco Talos Intelligence Group via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "eb167ba5c7011be3",
-          "topicId": "cyber",
-          "title": "Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-          "url": "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
-          "publishedAt": "2026-11-25T18:34:43.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "rapid7",
-          "sourceName": "Rapid7 Research",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "rapid7-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "vulnerability-management"
-          ],
-          "matchedKeywords": [
-            "vulnerability",
-            "threat"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 93,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
         },
         {
           "id": "a91b47f6b68f80ba",
@@ -1827,23 +2431,23 @@
           ],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 93,
+          "relevanceScore": 79,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Palo Alto Networks Unit 42 via rss ingestion and matched the topic rules."
         },
         {
-          "id": "4d73d35083eaf995",
+          "id": "371c542360ad6d79",
           "topicId": "cyber",
-          "title": "Check Point Named a Leader in the 2026 Gartner® Magic Quadrant&#x2122; for Email Security",
-          "url": "https://blog.checkpoint.com/security/check-point-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security",
-          "publishedAt": "2026-11-25T14:32:32.000Z",
+          "title": "Perspectives on the Cryptographic Threat Horizon",
+          "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon",
+          "publishedAt": "2026-12-02T23:00:38.000Z",
           "dateSource": "feed",
-          "sourceRegistryId": "checkpoint",
-          "sourceName": "Check Point Research",
+          "sourceRegistryId": "paloalto-unit42",
+          "sourceName": "Palo Alto Networks Unit 42",
           "sourceTier": "primary",
           "sourceCategory": "cyber",
-          "ingestSourceId": "checkpoint-rss",
+          "ingestSourceId": "paloalto-unit42-rss",
           "fetchType": "rss",
           "riskAreas": [
             "cyber-security",
@@ -1854,16 +2458,45 @@
             "threat-intelligence"
           ],
           "matchedKeywords": [
-            "ransomware",
-            "phishing",
             "threat"
           ],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 93,
+          "relevanceScore": 78,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Check Point Research via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from Palo Alto Networks Unit 42 via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "386ec2bad40b724d",
+          "topicId": "cyber",
+          "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+          "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat",
+          "publishedAt": "2026-12-02T15:00:42.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "paloalto-unit42",
+          "sourceName": "Palo Alto Networks Unit 42",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "ingestSourceId": "paloalto-unit42-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "threat-intelligence"
+          ],
+          "matchedKeywords": [
+            "ransomware"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 78,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Palo Alto Networks Unit 42 via rss ingestion and matched the topic rules."
         },
         {
           "id": "deac99d838f8d2c2",
@@ -1895,477 +2528,10 @@
           ],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 92,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "09e91f27f34a8dc9",
-          "topicId": "cyber",
-          "title": "CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter",
-          "url": "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
-          "publishedAt": "2026-11-25T12:19:20.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "rapid7",
-          "sourceName": "Rapid7 Research",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "rapid7-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "vulnerability-management"
-          ],
-          "matchedKeywords": [
-            "vulnerability",
-            "exploit"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 92,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "c0fdeca5bfd2c130",
-          "topicId": "cyber",
-          "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-11-25T12:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "cisa",
-          "sourceName": "US Cybersecurity and Infrastructure Security Agency",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "cisa-advisories-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "vulnerabilities",
-            "ransomware",
-            "critical-infrastructure"
-          ],
-          "matchedKeywords": [
-            "cyber",
-            "vulnerability",
-            "exploit",
-            "threat"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 92,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from US Cybersecurity and Infrastructure Security Agency via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "b85cc8d3d396355f",
-          "topicId": "cyber",
-          "title": "Rapid7 Analysis: VMware vCenter SRP Authentication Bypass to Root (CVE-2026-123890)",
-          "url": "https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890",
-          "publishedAt": "2026-11-24T13:01:25.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "rapid7",
-          "sourceName": "Rapid7 Research",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "rapid7-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "vulnerability-management"
-          ],
-          "matchedKeywords": [
-            "vulnerability",
-            "exploit"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 90,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "5913c40b2e4279ac",
-          "topicId": "cyber",
-          "title": "Volant Manticore: New Iranian Threat Group Expands Cyber Espionage Across Europe and the Middle East",
-          "url": "https://blog.checkpoint.com/security/volant-manticore-new-iranian-threat-group-expands-cyber-espionage-across-europe-and-the-middle-east",
-          "publishedAt": "2026-11-24T13:00:07.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "checkpoint",
-          "sourceName": "Check Point Research",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "checkpoint-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "threat-intelligence"
-          ],
-          "matchedKeywords": [
-            "cyber",
-            "threat"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 90,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Check Point Research via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "5d4b7756ff34b084",
-          "topicId": "cyber",
-          "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-          "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
-          "publishedAt": "2026-11-24T12:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "uk-ncsc",
-          "sourceName": "UK National Cyber Security Centre",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "ncsc-advisories-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "advisory",
-            "threat-intelligence"
-          ],
-          "matchedKeywords": [
-            "cyber",
-            "exploit"
-          ],
-          "titleMatchedKeywords": [
-            "cyber",
-            "exploit"
-          ],
-          "summaryMatchedKeywords": [
-            "cyber"
-          ],
-          "relevanceScore": 90,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from UK National Cyber Security Centre via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "165729c3cbfbb2e3",
-          "topicId": "cyber",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-11-24T12:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "cisa",
-          "sourceName": "US Cybersecurity and Infrastructure Security Agency",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "cisa-advisories-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "vulnerabilities",
-            "ransomware",
-            "critical-infrastructure"
-          ],
-          "matchedKeywords": [
-            "cyber",
-            "vulnerability",
-            "exploit",
-            "threat"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 90,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from US Cybersecurity and Infrastructure Security Agency via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "75ea09ea3e752e02",
-          "topicId": "cyber",
-          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-11-23T12:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "cisa",
-          "sourceName": "US Cybersecurity and Infrastructure Security Agency",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "cisa-advisories-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "vulnerabilities",
-            "ransomware",
-            "critical-infrastructure"
-          ],
-          "matchedKeywords": [
-            "cyber",
-            "vulnerability",
-            "exploit",
-            "threat"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 88,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from US Cybersecurity and Infrastructure Security Agency via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "b22eec5809ce5c9c",
-          "topicId": "cyber",
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-11-20T12:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "cisa",
-          "sourceName": "US Cybersecurity and Infrastructure Security Agency",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "cisa-advisories-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "vulnerabilities",
-            "ransomware",
-            "critical-infrastructure"
-          ],
-          "matchedKeywords": [
-            "cyber",
-            "vulnerability",
-            "exploit",
-            "threat"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 82,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from US Cybersecurity and Infrastructure Security Agency via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "13f70c40072aac4d",
-          "topicId": "cyber",
-          "title": "Metasploit Wrap Up: Breaking Zimbra's Identity Boundaries",
-          "url": "https://www.rapid7.com/blog/post/pt-metasploit-wrap-up-breaking-zimbra-s-identity-boundaries",
-          "publishedAt": "2026-11-20T10:30:36.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "rapid7",
-          "sourceName": "Rapid7 Research",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "rapid7-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "vulnerability-management"
-          ],
-          "matchedKeywords": [
-            "vulnerability",
-            "exploit",
-            "malware"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 82,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "1a8270d7e7fdbef2",
-          "topicId": "cyber",
-          "title": "ICYMI: October 2026 @AWS Security",
-          "url": "https://aws.amazon.com/blogs/security/icymi-october-2026-aws-security",
-          "publishedAt": "2026-11-25T23:04:26.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "aws-security",
-          "sourceName": "AWS Security Blog",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "aws-security-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "cloud-security"
-          ],
-          "matchedKeywords": [
-            "security"
-          ],
-          "titleMatchedKeywords": [
-            "security"
-          ],
-          "summaryMatchedKeywords": [
-            "security"
-          ],
           "relevanceScore": 78,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from AWS Security Blog via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "3ed518a9c9a62e20",
-          "topicId": "cyber",
-          "title": "Ransomware Reaches Record Highs in Q3 2026 as the Threat Landscape Fragments",
-          "url": "https://blog.checkpoint.com/security/ransomware-reaches-record-highs-in-q3-2026-as-the-threat-landscape-fragments",
-          "publishedAt": "2026-11-18T13:00:18.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "checkpoint",
-          "sourceName": "Check Point Research",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "checkpoint-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "threat-intelligence"
-          ],
-          "matchedKeywords": [
-            "ransomware",
-            "threat"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 78,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Check Point Research via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "57673388996f806d",
-          "topicId": "cyber",
-          "title": "Security for the agentic era, powered by Microsoft Perception",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
-          "publishedAt": "2026-11-17T18:14:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "microsoft-security",
-          "sourceName": "Microsoft Security Blog",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "microsoft-security-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "threat-intelligence"
-          ],
-          "matchedKeywords": [
-            "cyber",
-            "threat"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 77,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Microsoft Security Blog via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "e0ab97020567c10d",
-          "topicId": "cyber",
-          "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
-          "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability",
-          "publishedAt": "2026-11-24T23:00:14.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "paloalto-unit42",
-          "sourceName": "Palo Alto Networks Unit 42",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "paloalto-unit42-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "threat-intelligence"
-          ],
-          "matchedKeywords": [
-            "vulnerability"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 76,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Palo Alto Networks Unit 42 via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "54a59e192c6c4265",
-          "topicId": "cyber",
-          "title": "Recent Trends and Tactics of Agentic AI Attacks",
-          "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns",
-          "publishedAt": "2026-11-24T15:00:19.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "paloalto-unit42",
-          "sourceName": "Palo Alto Networks Unit 42",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "ingestSourceId": "paloalto-unit42-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "threat-intelligence"
-          ],
-          "matchedKeywords": [
-            "threat"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 76,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Palo Alto Networks Unit 42 via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -2373,11 +2539,92 @@
       "id": "technology-failure",
       "candidates": [
         {
-          "id": "b6e210cf29b1d5ff",
+          "id": "4675c274dfabe6ca",
           "topicId": "technology-failure",
           "title": "Incident with Actions",
-          "url": "https://www.githubstatus.com/incidents/0fj57jwq889s",
-          "publishedAt": "2026-11-29T03:48:17.000Z",
+          "url": "https://www.githubstatus.com/incidents/v78mpshn6902",
+          "publishedAt": "2026-12-04T02:30:11.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "github-status",
+          "sourceName": "GitHub Status",
+          "sourceTier": "primary",
+          "sourceCategory": "technology",
+          "ingestSourceId": "github-status-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "developer-platform",
+            "provider-incident",
+            "dependency",
+            "service-disruption"
+          ],
+          "matchedKeywords": [
+            "incident",
+            "degraded",
+            "error"
+          ],
+          "titleMatchedKeywords": [
+            "incident"
+          ],
+          "summaryMatchedKeywords": [
+            "incident",
+            "degraded",
+            "error"
+          ],
+          "relevanceScore": 85,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "533d9804e4da502a",
+          "topicId": "technology-failure",
+          "title": "Disruption with some GitHub services",
+          "url": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
+          "publishedAt": "2026-12-03T11:57:58.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "github-status",
+          "sourceName": "GitHub Status",
+          "sourceTier": "primary",
+          "sourceCategory": "technology",
+          "ingestSourceId": "github-status-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "developer-platform",
+            "provider-incident",
+            "dependency",
+            "service-disruption"
+          ],
+          "matchedKeywords": [
+            "incident",
+            "degraded",
+            "error",
+            "disruption"
+          ],
+          "titleMatchedKeywords": [
+            "disruption"
+          ],
+          "summaryMatchedKeywords": [
+            "incident",
+            "degraded",
+            "error"
+          ],
+          "relevanceScore": 85,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "8afab3b83ccc755f",
+          "topicId": "technology-failure",
+          "title": "Incident with Webhooks and Actions",
+          "url": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+          "publishedAt": "2026-12-02T20:51:24.000Z",
           "dateSource": "feed",
           "sourceRegistryId": "github-status",
           "sourceName": "GitHub Status",
@@ -2405,7 +2652,48 @@
             "incident",
             "degraded"
           ],
-          "relevanceScore": 87,
+          "relevanceScore": 80,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "5ac448d511c14ee0",
+          "topicId": "technology-failure",
+          "title": "Disruption with Code Completions and Next Edit Suggestions",
+          "url": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",
+          "publishedAt": "2026-11-25T01:15:18.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "github-status",
+          "sourceName": "GitHub Status",
+          "sourceTier": "primary",
+          "sourceCategory": "technology",
+          "ingestSourceId": "github-status-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "developer-platform",
+            "provider-incident",
+            "dependency",
+            "service-disruption"
+          ],
+          "matchedKeywords": [
+            "incident",
+            "degraded",
+            "error",
+            "disruption"
+          ],
+          "titleMatchedKeywords": [
+            "disruption"
+          ],
+          "summaryMatchedKeywords": [
+            "incident",
+            "degraded",
+            "error"
+          ],
+          "relevanceScore": 68,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
@@ -2443,7 +2731,7 @@
           "summaryMatchedKeywords": [
             "system"
           ],
-          "relevanceScore": 80,
+          "relevanceScore": 66,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
@@ -2481,165 +2769,10 @@
             "incident",
             "degraded"
           ],
-          "relevanceScore": 80,
+          "relevanceScore": 66,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "5ac448d511c14ee0",
-          "topicId": "technology-failure",
-          "title": "Disruption with Code Completions and Next Edit Suggestions",
-          "url": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",
-          "publishedAt": "2026-11-25T01:15:18.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "github-status",
-          "sourceName": "GitHub Status",
-          "sourceTier": "primary",
-          "sourceCategory": "technology",
-          "ingestSourceId": "github-status-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "developer-platform",
-            "provider-incident",
-            "dependency",
-            "service-disruption"
-          ],
-          "matchedKeywords": [
-            "incident",
-            "disruption"
-          ],
-          "titleMatchedKeywords": [
-            "disruption"
-          ],
-          "summaryMatchedKeywords": [
-            "incident"
-          ],
-          "relevanceScore": 78,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "547076a0bd02d5a6",
-          "topicId": "technology-failure",
-          "title": "Degraded Availability for MAI Code 2 in Copilot",
-          "url": "https://www.githubstatus.com/incidents/d56dzxzzlw0b",
-          "publishedAt": "2026-11-24T14:14:05.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "github-status",
-          "sourceName": "GitHub Status",
-          "sourceTier": "primary",
-          "sourceCategory": "technology",
-          "ingestSourceId": "github-status-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "developer-platform",
-            "provider-incident",
-            "dependency",
-            "service-disruption"
-          ],
-          "matchedKeywords": [
-            "incident",
-            "degraded"
-          ],
-          "titleMatchedKeywords": [
-            "degraded"
-          ],
-          "summaryMatchedKeywords": [
-            "incident",
-            "degraded"
-          ],
-          "relevanceScore": 78,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "ac230695f2385f8f",
-          "topicId": "technology-failure",
-          "title": "Degraded availability for GPT-6 Luna in Copilot",
-          "url": "https://www.githubstatus.com/incidents/gp7nhc88bwv9",
-          "publishedAt": "2026-11-19T16:37:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "github-status",
-          "sourceName": "GitHub Status",
-          "sourceTier": "primary",
-          "sourceCategory": "technology",
-          "ingestSourceId": "github-status-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "developer-platform",
-            "provider-incident",
-            "dependency",
-            "service-disruption"
-          ],
-          "matchedKeywords": [
-            "incident",
-            "outage",
-            "degraded",
-            "unavailable",
-            "error"
-          ],
-          "titleMatchedKeywords": [
-            "degraded"
-          ],
-          "summaryMatchedKeywords": [
-            "incident",
-            "outage",
-            "degraded",
-            "unavailable",
-            "error"
-          ],
-          "relevanceScore": 74,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "febda9ba9babfefd",
-          "topicId": "technology-failure",
-          "title": "Planned system enhancement for the Faster Payment System on 29 November 2026",
-          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261123-4",
-          "publishedAt": "2026-11-22T16:00:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "hkma",
-          "sourceName": "Hong Kong Monetary Authority",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "hkma-press-releases-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "digital-resilience",
-            "crime-and-sanctions"
-          ],
-          "tags": [
-            "banking-supervision",
-            "payments",
-            "operational-resilience",
-            "hong-kong"
-          ],
-          "matchedKeywords": [
-            "system"
-          ],
-          "titleMatchedKeywords": [
-            "system"
-          ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 72,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Hong Kong Monetary Authority via rss ingestion and matched the topic rules."
         },
         {
           "id": "d51aee73841c22d0",
@@ -2676,48 +2809,10 @@
             "unavailable",
             "error"
           ],
-          "relevanceScore": 70,
+          "relevanceScore": 59,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from DigitalOcean Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "id": "09915dca96e5856d",
-          "topicId": "technology-failure",
-          "title": "Supervisory Technology for Digital Assets:  Measuring the Haystack, Scanning for the Needle",
-          "url": "https://www.finma.ch/en/documentation/finma-publications/addresses-and-specialist-articles/referate-folder/20261118-rede-marlene-amstad-singaporefintechfestival",
-          "publishedAt": "2026-11-18T08:13:00.000Z",
-          "dateSource": "feed",
-          "sourceRegistryId": "finma",
-          "sourceName": "Swiss Financial Market Supervisory Authority",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "finma-news-rss",
-          "fetchType": "rss",
-          "riskAreas": [
-            "market-plumbing",
-            "digital-resilience",
-            "crime-and-sanctions",
-            "board-accountability"
-          ],
-          "tags": [
-            "supervision",
-            "operational-risk",
-            "sanctions",
-            "technology",
-            "switzerland"
-          ],
-          "matchedKeywords": [
-            "technology"
-          ],
-          "titleMatchedKeywords": [
-            "technology"
-          ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 63,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Swiss Financial Market Supervisory Authority via rss ingestion and matched the topic rules."
         },
         {
           "id": "a7e413b7d5a2c10b",
@@ -2768,11 +2863,11 @@
       "id": "data",
       "candidates": [
         {
-          "id": "06f24909c5a66fc7",
+          "id": "7c19fb424ecb3fcc",
           "topicId": "data",
-          "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
-          "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
-          "publishedAt": "2026-11-27T00:00:00.000Z",
+          "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+          "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
           "dateSource": "page-published",
           "sourceRegistryId": "fr-cnil",
           "sourceName": "Commission nationale de l'informatique et des libertés",
@@ -2791,58 +2886,95 @@
             "france"
           ],
           "matchedKeywords": [
-            "données"
+            "données",
+            "protection",
+            "rgpd"
           ],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 80,
+          "relevanceScore": 95,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Commission nationale de l'informatique et des libertés via sitemap ingestion and matched the topic rules."
         },
         {
-          "id": "9cac76bb44c7cc3e",
+          "id": "f2124a8e40713c72",
           "topicId": "data",
-          "title": "26-194MR McPherson&#x2019;s liable for continuous disclosure failure and misleading investors, former CEO breached directors&#x2019; duties | ASIC",
-          "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-194mr-mcpherson-s-liable-for-continuous-disclosure-failure-and-misleading-investors-former-ceo-breached-directors-duties",
-          "publishedAt": "2026-11-26T02:16:44.000Z",
-          "dateSource": "sitemap-lastmod",
-          "sourceRegistryId": "asic",
-          "sourceName": "Australian Securities and Investments Commission",
+          "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
+          "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "dateSource": "page-published",
+          "sourceRegistryId": "fr-cnil",
+          "sourceName": "Commission nationale de l'informatique et des libertés",
           "sourceTier": "primary",
           "sourceCategory": "regulation",
-          "ingestSourceId": "asic-news-sitemap",
+          "ingestSourceId": "cnil-data-sitemap",
           "fetchType": "sitemap",
+          "riskAreas": [
+            "board-accountability",
+            "ai-and-models"
+          ],
+          "tags": [
+            "privacy",
+            "data-protection",
+            "enforcement",
+            "france"
+          ],
+          "matchedKeywords": [
+            "données",
+            "rgpd"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 93,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Commission nationale de l'informatique et des libertés via sitemap ingestion and matched the topic rules."
+        },
+        {
+          "id": "b4e3c22f52c27c15",
+          "topicId": "data",
+          "title": "L'AMF rend publique la transmission au Parquet national financier d’un rapport d’enquête sur l’information financière et le marché du titre SOLUTIONS 30",
+          "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-rend-publique-la-transmission-au-parquet-national-financier-dun-rapport-denquete-sur?at_medium=RSS%20feeds&at_campaign=Communiqu%C3%A9s%20de%20presse&type=RSS",
+          "publishedAt": "2026-12-04T07:31:40.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "fr-amf",
+          "sourceName": "Autorité des marchés financiers",
+          "sourceTier": "primary",
+          "sourceCategory": "markets",
+          "ingestSourceId": "amf-regulation-rss",
+          "fetchType": "rss",
           "riskAreas": [
             "market-plumbing",
             "crime-and-sanctions",
             "board-accountability"
           ],
           "tags": [
-            "enforcement",
+            "rulemaking",
             "markets",
-            "scams",
-            "reporting",
-            "australia"
+            "consultations",
+            "france"
           ],
           "matchedKeywords": [
-            "disclosure"
+            "information"
           ],
           "titleMatchedKeywords": [
-            "disclosure"
+            "information"
           ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 79,
+          "summaryMatchedKeywords": [
+            "information"
+          ],
+          "relevanceScore": 81,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Australian Securities and Investments Commission via sitemap ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from Autorité des marchés financiers via rss ingestion and matched the topic rules."
         },
         {
-          "id": "0ca37189a0789529",
+          "id": "a0c80aa7d7317972",
           "topicId": "data",
-          "title": "ICO and DCMS announce launch of independent review into regulator&#x2019;s culture, accountability and governance following former Commissioner resignation",
-          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/ico-and-dcms-announce-launch-of-independent-review-following-former-commissioner-resignation",
-          "publishedAt": "2026-11-26T00:00:00.000Z",
+          "title": "Reddit withdraws appeal and accepts &#xA3;14.47m fine for children&#x27;s privacy failures",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
           "dateSource": "page-published",
           "sourceRegistryId": "ico",
           "sourceName": "UK Information Commissioner's Office",
@@ -2861,124 +2993,21 @@
             "ai-data"
           ],
           "matchedKeywords": [
-            "governance"
+            "privacy"
           ],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 78,
+          "relevanceScore": 80,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from UK Information Commissioner's Office via sitemap ingestion and matched the topic rules."
         },
         {
-          "id": "a11fcec8dc17d008",
+          "id": "a55621c7e4e42c5a",
           "topicId": "data",
-          "title": "Ordre du jour de la séance plénière du 26 novembre 2026",
-          "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
-          "publishedAt": "2026-11-26T00:00:00.000Z",
-          "dateSource": "page-published",
-          "sourceRegistryId": "fr-cnil",
-          "sourceName": "Commission nationale de l'informatique et des libertés",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "cnil-data-sitemap",
-          "fetchType": "sitemap",
-          "riskAreas": [
-            "board-accountability",
-            "ai-and-models"
-          ],
-          "tags": [
-            "privacy",
-            "data-protection",
-            "enforcement",
-            "france"
-          ],
-          "matchedKeywords": [
-            "données"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 78,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Commission nationale de l'informatique et des libertés via sitemap ingestion and matched the topic rules."
-        },
-        {
-          "id": "4d8c2cf3fb9404c0",
-          "topicId": "data",
-          "title": "CEG Report on the Use of Data in the Insurance Sector",
-          "url": "https://www.eiopa.europa.eu/publications/ceg-report-use-data-insurance-sector_en",
-          "publishedAt": "2026-11-24T00:00:00.000Z",
-          "dateSource": "page-published",
-          "sourceRegistryId": "eiopa",
-          "sourceName": "European Insurance and Occupational Pensions Authority",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "eiopa-resilience-data-sitemap",
-          "fetchType": "sitemap",
-          "riskAreas": [
-            "digital-resilience",
-            "board-accountability"
-          ],
-          "tags": [
-            "insurance-supervision",
-            "dora",
-            "reporting",
-            "eu"
-          ],
-          "matchedKeywords": [
-            "data"
-          ],
-          "titleMatchedKeywords": [
-            "data"
-          ],
-          "summaryMatchedKeywords": [
-            "data"
-          ],
-          "relevanceScore": 74,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from European Insurance and Occupational Pensions Authority via sitemap ingestion and matched the topic rules."
-        },
-        {
-          "id": "2fbe2b7dde351456",
-          "topicId": "data",
-          "title": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
-          "url": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
-          "publishedAt": "2026-11-24T00:00:00.000Z",
-          "dateSource": "page-published",
-          "sourceRegistryId": "fr-cnil",
-          "sourceName": "Commission nationale de l'informatique et des libertés",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "cnil-data-sitemap",
-          "fetchType": "sitemap",
-          "riskAreas": [
-            "board-accountability",
-            "ai-and-models"
-          ],
-          "tags": [
-            "privacy",
-            "data-protection",
-            "enforcement",
-            "france"
-          ],
-          "matchedKeywords": [
-            "rgpd"
-          ],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 74,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Commission nationale de l'informatique et des libertés via sitemap ingestion and matched the topic rules."
-        },
-        {
-          "id": "4a9f38683e7962da",
-          "topicId": "data",
-          "title": "Confidentiality of data collected under SRS 604.0 RSE Licensee Profile | APRA",
-          "url": "https://www.apra.gov.au/news-and-publications/confidentiality-data-collected-under-srs-6040-rse-licensee-profile",
-          "publishedAt": "2026-11-23T00:00:00.000Z",
+          "title": "Consultation on a new reporting standard to streamline the collection of information on material service provider and critical operations | APRA",
+          "url": "https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information",
+          "publishedAt": "2026-12-03T00:00:00.000Z",
           "dateSource": "page-published",
           "sourceRegistryId": "apra",
           "sourceName": "Australian Prudential Regulation Authority",
@@ -2997,23 +3026,60 @@
             "australia"
           ],
           "matchedKeywords": [
-            "data"
+            "reporting"
           ],
           "titleMatchedKeywords": [
-            "data"
+            "reporting"
           ],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 72,
+          "relevanceScore": 78,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Australian Prudential Regulation Authority via sitemap ingestion and matched the topic rules."
         },
         {
-          "id": "375d50a0c636207c",
+          "id": "417d850b7ce15755",
           "topicId": "data",
-          "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
-          "url": "https://www.cnil.fr/fr/trophees-des-classes-2027",
-          "publishedAt": "2026-11-23T00:00:00.000Z",
+          "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+          "publishedAt": "2026-12-01T21:00:52.000Z",
+          "dateSource": "feed",
+          "sourceRegistryId": "sec",
+          "sourceName": "US Securities and Exchange Commission",
+          "sourceTier": "primary",
+          "sourceCategory": "markets",
+          "ingestSourceId": "sec-press-releases-rss",
+          "fetchType": "rss",
+          "riskAreas": [
+            "market-plumbing",
+            "crime-and-sanctions",
+            "board-accountability"
+          ],
+          "tags": [
+            "markets",
+            "enforcement",
+            "disclosure",
+            "crypto",
+            "us"
+          ],
+          "matchedKeywords": [
+            "reporting"
+          ],
+          "titleMatchedKeywords": [
+            "reporting"
+          ],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 76,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
+        },
+        {
+          "id": "0322eed9ffd6c289",
+          "topicId": "data",
+          "title": "IA et éducation : une résolution mondiale pour la protection des données",
+          "url": "https://www.cnil.fr/fr/gpa-ia-education",
+          "publishedAt": "2026-11-20T00:00:00.000Z",
           "dateSource": "page-published",
           "sourceRegistryId": "fr-cnil",
           "sourceName": "Commission nationale de l'informatique et des libertés",
@@ -3032,11 +3098,48 @@
             "france"
           ],
           "matchedKeywords": [
-            "données"
+            "données",
+            "protection",
+            "privacy"
           ],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 72,
+          "relevanceScore": 70,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Commission nationale de l'informatique et des libertés via sitemap ingestion and matched the topic rules."
+        },
+        {
+          "id": "d870493d91dfaf91",
+          "topicId": "data",
+          "title": "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
+          "url": "https://www.cnil.fr/fr/48e-gpa",
+          "publishedAt": "2026-11-20T00:00:00.000Z",
+          "dateSource": "page-published",
+          "sourceRegistryId": "fr-cnil",
+          "sourceName": "Commission nationale de l'informatique et des libertés",
+          "sourceTier": "primary",
+          "sourceCategory": "regulation",
+          "ingestSourceId": "cnil-data-sitemap",
+          "fetchType": "sitemap",
+          "riskAreas": [
+            "board-accountability",
+            "ai-and-models"
+          ],
+          "tags": [
+            "privacy",
+            "data-protection",
+            "enforcement",
+            "france"
+          ],
+          "matchedKeywords": [
+            "données",
+            "protection",
+            "privacy"
+          ],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 70,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Commission nationale de l'informatique et des libertés via sitemap ingestion and matched the topic rules."
@@ -3076,40 +3179,103 @@
           "whyCandidate": "Pulled from Data Protection Commission Ireland via sitemap ingestion and matched the topic rules."
         },
         {
-          "id": "c8f46e5ff1ac1686",
+          "id": "0ca37189a0789529",
           "topicId": "data",
-          "title": "Journée RGPD à Poitiers : cybersécurité, IA et conformité au cœur des enjeux de protection des données",
-          "url": "https://www.cnil.fr/fr/journee-rgpd-2026-poitiers",
-          "publishedAt": "2026-10-20T00:00:00.000Z",
+          "title": "ICO and DCMS announce launch of independent review into regulator&#x2019;s culture, accountability and governance following former Commissioner resignation",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/ico-and-dcms-announce-launch-of-independent-review-following-former-commissioner-resignation",
+          "publishedAt": "2026-11-26T00:00:00.000Z",
           "dateSource": "page-published",
-          "sourceRegistryId": "fr-cnil",
-          "sourceName": "Commission nationale de l'informatique et des libertés",
+          "sourceRegistryId": "ico",
+          "sourceName": "UK Information Commissioner's Office",
           "sourceTier": "primary",
           "sourceCategory": "regulation",
-          "ingestSourceId": "cnil-data-sitemap",
+          "ingestSourceId": "ico-news-sitemap",
           "fetchType": "sitemap",
           "riskAreas": [
             "board-accountability",
             "ai-and-models"
           ],
           "tags": [
-            "privacy",
             "data-protection",
-            "enforcement",
-            "france"
+            "privacy",
+            "governance",
+            "ai-data"
           ],
           "matchedKeywords": [
-            "données",
-            "protection",
-            "rgpd",
-            "contrôle"
+            "governance"
           ],
           "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 70,
+          "relevanceScore": 64,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Commission nationale de l'informatique et des libertés via sitemap ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from UK Information Commissioner's Office via sitemap ingestion and matched the topic rules."
+        },
+        {
+          "id": "2d1cb016a229f777",
+          "topicId": "data",
+          "title": "Statement on UK launch of OpenAI Dots",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/statement-on-uk-launch-of-openai-dots",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "dateSource": "page-published",
+          "sourceRegistryId": "ico",
+          "sourceName": "UK Information Commissioner's Office",
+          "sourceTier": "primary",
+          "sourceCategory": "regulation",
+          "ingestSourceId": "ico-news-sitemap",
+          "fetchType": "sitemap",
+          "riskAreas": [
+            "board-accountability",
+            "ai-and-models"
+          ],
+          "tags": [
+            "data-protection",
+            "privacy",
+            "governance",
+            "ai-data"
+          ],
+          "matchedKeywords": [],
+          "titleMatchedKeywords": [],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 61,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from UK Information Commissioner's Office via sitemap ingestion and matched the topic rules."
+        },
+        {
+          "id": "4a9f38683e7962da",
+          "topicId": "data",
+          "title": "Confidentiality of data collected under SRS 604.0 RSE Licensee Profile | APRA",
+          "url": "https://www.apra.gov.au/news-and-publications/confidentiality-data-collected-under-srs-6040-rse-licensee-profile",
+          "publishedAt": "2026-11-23T00:00:00.000Z",
+          "dateSource": "page-published",
+          "sourceRegistryId": "apra",
+          "sourceName": "Australian Prudential Regulation Authority",
+          "sourceTier": "primary",
+          "sourceCategory": "prudential",
+          "ingestSourceId": "apra-resilience-data-sitemap",
+          "fetchType": "sitemap",
+          "riskAreas": [
+            "digital-resilience",
+            "board-accountability"
+          ],
+          "tags": [
+            "prudential-supervision",
+            "operational-risk",
+            "reporting",
+            "australia"
+          ],
+          "matchedKeywords": [
+            "data"
+          ],
+          "titleMatchedKeywords": [
+            "data"
+          ],
+          "summaryMatchedKeywords": [],
+          "relevanceScore": 58,
+          "reviewStatus": "candidate",
+          "sourceType": "feed-ingestion",
+          "whyCandidate": "Pulled from Australian Prudential Regulation Authority via sitemap ingestion and matched the topic rules."
         },
         {
           "id": "c368b0c0305fa28e",
@@ -3141,41 +3307,10 @@
             "reporting"
           ],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 64,
+          "relevanceScore": 55,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Australian Prudential Regulation Authority via sitemap ingestion and matched the topic rules."
-        },
-        {
-          "id": "1bc3b31454f719b4",
-          "topicId": "data",
-          "title": "Home Office reprimanded after personal information failings at UK border",
-          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/home-office-reprimanded-after-personal-information-failings-at-uk-border",
-          "publishedAt": "2026-11-25T00:00:00.000Z",
-          "dateSource": "page-published",
-          "sourceRegistryId": "ico",
-          "sourceName": "UK Information Commissioner's Office",
-          "sourceTier": "primary",
-          "sourceCategory": "regulation",
-          "ingestSourceId": "ico-news-sitemap",
-          "fetchType": "sitemap",
-          "riskAreas": [
-            "board-accountability",
-            "ai-and-models"
-          ],
-          "tags": [
-            "data-protection",
-            "privacy",
-            "governance",
-            "ai-data"
-          ],
-          "matchedKeywords": [],
-          "titleMatchedKeywords": [],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 61,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from UK Information Commissioner's Office via sitemap ingestion and matched the topic rules."
         },
         {
           "id": "84cae050dd523a49",
@@ -3207,7 +3342,7 @@
             "reporting"
           ],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 60,
+          "relevanceScore": 55,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
           "whyCandidate": "Pulled from Australian Prudential Regulation Authority via sitemap ingestion and matched the topic rules."
@@ -3252,74 +3387,35 @@
           "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
         },
         {
-          "id": "c8ff8eb554429ade",
+          "id": "1bc3b31454f719b4",
           "topicId": "data",
-          "title": "Response to consultation on updates to superannuation reporting standards | APRA",
-          "url": "https://www.apra.gov.au/news-and-publications/response-consultation-updates-superannuation-reporting-standards",
-          "publishedAt": "2026-10-27T00:00:00.000Z",
+          "title": "Home Office reprimanded after personal information failings at UK border",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/home-office-reprimanded-after-personal-information-failings-at-uk-border",
+          "publishedAt": "2026-11-25T00:00:00.000Z",
           "dateSource": "page-published",
-          "sourceRegistryId": "apra",
-          "sourceName": "Australian Prudential Regulation Authority",
+          "sourceRegistryId": "ico",
+          "sourceName": "UK Information Commissioner's Office",
           "sourceTier": "primary",
-          "sourceCategory": "prudential",
-          "ingestSourceId": "apra-resilience-data-sitemap",
+          "sourceCategory": "regulation",
+          "ingestSourceId": "ico-news-sitemap",
           "fetchType": "sitemap",
           "riskAreas": [
-            "digital-resilience",
-            "board-accountability"
+            "board-accountability",
+            "ai-and-models"
           ],
           "tags": [
-            "prudential-supervision",
-            "operational-risk",
-            "reporting",
-            "australia"
+            "data-protection",
+            "privacy",
+            "governance",
+            "ai-data"
           ],
-          "matchedKeywords": [
-            "reporting"
-          ],
-          "titleMatchedKeywords": [
-            "reporting"
-          ],
+          "matchedKeywords": [],
+          "titleMatchedKeywords": [],
           "summaryMatchedKeywords": [],
-          "relevanceScore": 55,
+          "relevanceScore": 47,
           "reviewStatus": "candidate",
           "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Australian Prudential Regulation Authority via sitemap ingestion and matched the topic rules."
-        },
-        {
-          "id": "72b1fc8bb6da4771",
-          "topicId": "data",
-          "title": "Consultation on confidentiality of data collected under SRS 604.0 | APRA",
-          "url": "https://www.apra.gov.au/news-and-publications/consultation-confidentiality-data-collected-under-srs-6040",
-          "publishedAt": "2026-10-23T00:00:00.000Z",
-          "dateSource": "page-published",
-          "sourceRegistryId": "apra",
-          "sourceName": "Australian Prudential Regulation Authority",
-          "sourceTier": "primary",
-          "sourceCategory": "prudential",
-          "ingestSourceId": "apra-resilience-data-sitemap",
-          "fetchType": "sitemap",
-          "riskAreas": [
-            "digital-resilience",
-            "board-accountability"
-          ],
-          "tags": [
-            "prudential-supervision",
-            "operational-risk",
-            "reporting",
-            "australia"
-          ],
-          "matchedKeywords": [
-            "data"
-          ],
-          "titleMatchedKeywords": [
-            "data"
-          ],
-          "summaryMatchedKeywords": [],
-          "relevanceScore": 55,
-          "reviewStatus": "candidate",
-          "sourceType": "feed-ingestion",
-          "whyCandidate": "Pulled from Australian Prudential Regulation Authority via sitemap ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from UK Information Commissioner's Office via sitemap ingestion and matched the topic rules."
         }
       ]
     }
@@ -3331,7 +3427,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 8,
-      "acceptedCandidates": 4,
+      "acceptedCandidates": 2,
       "reason": "",
       "error": ""
     },
@@ -3341,7 +3437,7 @@
       "fetchType": "sitemap",
       "status": "ok",
       "fetchedEntries": 8,
-      "acceptedCandidates": 1,
+      "acceptedCandidates": 5,
       "reason": "",
       "error": ""
     },
@@ -3351,7 +3447,7 @@
       "fetchType": "sitemap",
       "status": "ok",
       "fetchedEntries": 8,
-      "acceptedCandidates": 0,
+      "acceptedCandidates": 3,
       "reason": "",
       "error": ""
     },
@@ -3391,7 +3487,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 8,
-      "acceptedCandidates": 2,
+      "acceptedCandidates": 3,
       "reason": "",
       "error": ""
     },
@@ -3401,7 +3497,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 8,
-      "acceptedCandidates": 2,
+      "acceptedCandidates": 0,
       "reason": "",
       "error": ""
     },
@@ -3421,7 +3517,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 6,
-      "acceptedCandidates": 0,
+      "acceptedCandidates": 1,
       "reason": "",
       "error": ""
     },
@@ -3501,7 +3597,7 @@
       "fetchType": "atom",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 2,
+      "acceptedCandidates": 0,
       "reason": "",
       "error": ""
     },
@@ -3511,7 +3607,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 3,
+      "acceptedCandidates": 2,
       "reason": "",
       "error": ""
     },
@@ -3521,7 +3617,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 1,
+      "acceptedCandidates": 0,
       "reason": "",
       "error": ""
     },
@@ -3551,7 +3647,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 2,
+      "acceptedCandidates": 1,
       "reason": "",
       "error": ""
     },
@@ -3581,7 +3677,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 2,
+      "acceptedCandidates": 3,
       "reason": "",
       "error": ""
     },
@@ -3601,7 +3697,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 12,
-      "acceptedCandidates": 1,
+      "acceptedCandidates": 2,
       "reason": "",
       "error": ""
     },
@@ -3611,7 +3707,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 12,
-      "acceptedCandidates": 1,
+      "acceptedCandidates": 4,
       "reason": "",
       "error": ""
     },
@@ -3671,7 +3767,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 12,
-      "acceptedCandidates": 3,
+      "acceptedCandidates": 4,
       "reason": "",
       "error": ""
     },
@@ -3711,7 +3807,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 8,
-      "acceptedCandidates": 5,
+      "acceptedCandidates": 4,
       "reason": "",
       "error": ""
     },
@@ -3740,7 +3836,7 @@
       "sourceRegistryId": "bis",
       "fetchType": "rss",
       "status": "ok",
-      "fetchedEntries": 3,
+      "fetchedEntries": 4,
       "acceptedCandidates": 0,
       "reason": "",
       "error": ""
@@ -3751,7 +3847,7 @@
       "fetchType": "sitemap",
       "status": "ok",
       "fetchedEntries": 8,
-      "acceptedCandidates": 2,
+      "acceptedCandidates": 4,
       "reason": "",
       "error": ""
     },
@@ -3790,7 +3886,7 @@
       "sourceRegistryId": "cloudflare-status",
       "fetchType": "rss",
       "status": "ok",
-      "fetchedEntries": 17,
+      "fetchedEntries": 20,
       "acceptedCandidates": 0,
       "reason": "",
       "error": ""
@@ -3800,8 +3896,8 @@
       "sourceRegistryId": "github-status",
       "fetchType": "rss",
       "status": "ok",
-      "fetchedEntries": 19,
-      "acceptedCandidates": 32,
+      "fetchedEntries": 15,
+      "acceptedCandidates": 20,
       "reason": "",
       "error": ""
     },
@@ -3861,7 +3957,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 6,
-      "acceptedCandidates": 2,
+      "acceptedCandidates": 3,
       "reason": "",
       "error": ""
     },
@@ -3891,7 +3987,7 @@
       "fetchType": "sitemap",
       "status": "ok",
       "fetchedEntries": 8,
-      "acceptedCandidates": 2,
+      "acceptedCandidates": 0,
       "reason": "",
       "error": ""
     },
@@ -3920,7 +4016,7 @@
       "sourceRegistryId": "twilio-status",
       "fetchType": "rss",
       "status": "ok",
-      "fetchedEntries": 8,
+      "fetchedEntries": 7,
       "acceptedCandidates": 0,
       "reason": "",
       "error": ""
@@ -3970,7 +4066,7 @@
       "sourceRegistryId": "sentry-status",
       "fetchType": "rss",
       "status": "ok",
-      "fetchedEntries": 11,
+      "fetchedEntries": 9,
       "acceptedCandidates": 0,
       "reason": "",
       "error": ""
@@ -4000,7 +4096,7 @@
       "sourceRegistryId": "dropbox-status",
       "fetchType": "rss",
       "status": "ok",
-      "fetchedEntries": 7,
+      "fetchedEntries": 8,
       "acceptedCandidates": 0,
       "reason": "",
       "error": ""
@@ -4010,7 +4106,7 @@
       "sourceRegistryId": "mongodb-status",
       "fetchType": "rss",
       "status": "ok",
-      "fetchedEntries": 12,
+      "fetchedEntries": 11,
       "acceptedCandidates": 0,
       "reason": "",
       "error": ""
@@ -4071,7 +4167,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 9,
+      "acceptedCandidates": 8,
       "reason": "",
       "error": ""
     },
@@ -4091,7 +4187,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 1,
+      "acceptedCandidates": 0,
       "reason": "",
       "error": ""
     },
@@ -4101,7 +4197,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 3,
+      "acceptedCandidates": 2,
       "reason": "",
       "error": ""
     },
@@ -4120,8 +4216,8 @@
       "sourceRegistryId": "eiopa",
       "fetchType": "sitemap",
       "status": "ok",
-      "fetchedEntries": 17,
-      "acceptedCandidates": 1,
+      "fetchedEntries": 4,
+      "acceptedCandidates": 0,
       "reason": "",
       "error": ""
     },
@@ -4141,7 +4237,7 @@
       "fetchType": "sitemap",
       "status": "ok",
       "fetchedEntries": 12,
-      "acceptedCandidates": 1,
+      "acceptedCandidates": 2,
       "reason": "",
       "error": ""
     },
@@ -4161,7 +4257,7 @@
       "fetchType": "sitemap",
       "status": "ok",
       "fetchedEntries": 12,
-      "acceptedCandidates": 5,
+      "acceptedCandidates": 4,
       "reason": "",
       "error": ""
     },
@@ -4171,7 +4267,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 4,
+      "acceptedCandidates": 6,
       "reason": "",
       "error": ""
     },
@@ -4181,7 +4277,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 2,
+      "acceptedCandidates": 3,
       "reason": "",
       "error": ""
     },
@@ -4191,7 +4287,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 7,
+      "acceptedCandidates": 9,
       "reason": "",
       "error": ""
     },
@@ -4201,7 +4297,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 1,
+      "acceptedCandidates": 0,
       "reason": "",
       "error": ""
     },
@@ -4211,7 +4307,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 3,
+      "acceptedCandidates": 5,
       "reason": "",
       "error": ""
     },
@@ -4241,7 +4337,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 6,
+      "acceptedCandidates": 5,
       "reason": "",
       "error": ""
     },
@@ -4251,7 +4347,7 @@
       "fetchType": "rss",
       "status": "ok",
       "fetchedEntries": 10,
-      "acceptedCandidates": 6,
+      "acceptedCandidates": 4,
       "reason": "",
       "error": ""
     },
@@ -4286,12 +4382,14 @@
     "Source reg-horizon-data-bridge skipped: horizon-withheld.",
     "Source arxiv-ai-rss returned no parseable entries; check its feed format or availability.",
     "Dropped unregistered citation host candidate: https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261119~4cb883c88e.en.html",
-    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547",
-    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606",
-    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604",
-    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603",
-    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607",
-    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605",
+    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050",
+    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645",
+    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643",
+    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646",
+    "Dropped unregistered citation host candidate: https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644",
+    "Dropped unregistered citation host candidate: https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+    "Dropped unregistered citation host candidate: https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+    "Dropped unregistered citation host candidate: https://blog.github.com/news-insights/company-news/github-availability-report-october-2026",
     "2026-09-23-detection-remediation-capacity: held for exact-source review.",
     "2026-09-24-agent-authority-envelope: held for exact-source review.",
     "2026-09-25-approval-execution-integrity: held for exact-source review.",

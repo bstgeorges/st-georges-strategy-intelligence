@@ -2445,11 +2445,15 @@ a.tag:hover {
 
 .brief-index li {
   display: grid;
-  grid-template-columns: 58px minmax(0, 1fr) auto;
+  grid-template-columns: 58px minmax(0, 1.2fr) minmax(0, 1fr);
   gap: 18px;
   align-items: baseline;
   padding: 18px 0;
   border-bottom: 1px solid var(--rule);
+}
+
+.brief-index .meta {
+  overflow-wrap: anywhere;
 }
 
 .brief-index a:hover h3,

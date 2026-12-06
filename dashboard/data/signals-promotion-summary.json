@@ -3,23 +3,23 @@
   "topics": [
     {
       "id": "ai",
-      "freshCount": 1,
+      "freshCount": 2,
       "leadRow": {
-        "title": "AI containment research separates interruption from proof",
-        "url": "https://www.anthropic.com/research/honeytokens",
-        "source": "Primary / Anthropic / 2026-12-03",
+        "title": "AI labs accelerate the move to post-quantum cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "Primary / Anthropic and OpenAI / 2026-12-05",
         "evidence": {
-          "sourceTitle": "Containing AI agents with honeytokens",
-          "organisation": "Anthropic",
-          "publishedDate": "2026-12-03",
-          "sourceType": "research",
-          "significance": "Anthropic replayed recorded sandbox-escape sessions with honeytokens and inference hooks; about 93% of observed escapes would have triggered interception in deliberately weakened environments. It was a retrospective experiment, not a live production prevention rate.",
-          "sourceUrl": "https://www.anthropic.com/research/honeytokens",
+          "sourceTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "organisation": "Anthropic and OpenAI",
+          "publishedDate": "2026-12-05",
+          "sourceType": "company announcement",
+          "significance": "The companies report separately finding weaknesses in some existing internet cryptography, say these do not affect NIST post-quantum standards or pose an immediate public threat, and plan to bring their own migration forward to the first half of 2027. Their methods and discovery timelines are not public.",
+          "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
           "accessedDate": "2026-12-06",
           "sourceDateVerification": {
             "status": "manual-verified",
             "verifiedDate": "2026-12-06",
-            "reason": "The linked original publication and its date were checked for the stated claim on 6 December 2026."
+            "reason": "The joint statement and publication date were checked against the original company statements on 6 December."
           }
         }
       }
@@ -28,17 +28,22 @@
       "id": "resilience",
       "freshCount": 0,
       "leadRow": {
-        "title": "Insurance stress testing exposed recovery-action dependencies",
-        "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-        "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-11-23",
+        "title": "DWP recovery shows why restoring access is only part of resilience",
+        "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+        "source": "Primary / Department for Work and Pensions / 2026-11-27",
         "evidence": {
-          "sourceTitle": "General insurance stress test highlights value of rehearsing crisis response and recovery",
-          "organisation": "Bank of England and Prudential Regulation Authority",
-          "publishedDate": "2026-11-23",
-          "sourceType": "regulator",
-          "significance": "The Bank of England says its severe general insurance exercise involved 25 major insurers and tested proposed responses including group support and reinsurance. The scenario is hypothetical and does not establish actual losses.",
-          "sourceUrl": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-          "accessedDate": "2026-11-29"
+          "sourceTitle": "Temporary disruption to some DWP online services",
+          "organisation": "Department for Work and Pensions",
+          "publishedDate": "2026-11-27",
+          "sourceType": "public authority",
+          "significance": "On 4 December the department reported phased restoration after an AI-enabled cyberattack and said some backend credentials were accessed. This is a public-sector incident; its recovery sequence offers a control comparison rather than evidence of an attack on a bank.",
+          "sourceUrl": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+          "accessedDate": "2026-12-06",
+          "sourceDateVerification": {
+            "status": "manual-verified",
+            "verifiedDate": "2026-12-06",
+            "reason": "The government page gives the original 27 November publication date and a 4 December recovery update."
+          }
         }
       }
     },

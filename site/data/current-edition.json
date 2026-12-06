@@ -1,18 +1,18 @@
 {
   "editionNumber": "Edition 25",
-  "title": "Stopping an agent after it sees the secret is too late.",
+  "title": "Resilience means recovering services and replacing vulnerable cryptography.",
   "weekOf": "2026-11-30",
   "publicationDate": "2026-12-06",
   "canonicalUrl": "https://stgeorgesstrategy.com/brief/",
   "status": "current",
   "signalsRanked": 5,
   "streamsScanned": 8,
-  "mainJudgement": "Stopping an agent after it sees the secret is too late.",
+  "mainJudgement": "Resilience means recovering services and replacing vulnerable cryptography.",
   "committeeQuestion": {
-    "domain": "Agent containment",
-    "question": "Can we show that a consequential AI agent is stopped before it can expose a secret or execute an unauthorised action?",
-    "why": "Anthropic’s replay found that some escapes would trigger an interruption only after the model had already seen a secret; the test was not a live production evaluation.",
-    "evidence": "A prospective test record showing the first unauthorised access attempt, interruption point and whether any protected information reached the model.",
+    "domain": "Cryptographic migration",
+    "question": "Where does critical business activity depend on cryptography we cannot readily replace?",
+    "why": "OpenAI and Anthropic report weaknesses in some existing cryptography and are accelerating their own post-quantum migration.",
+    "evidence": "A critical-service cryptography inventory, supplier dependencies and a prioritised migration decision.",
     "links": [
       "brief",
       "ai",
@@ -21,14 +21,25 @@
   },
   "committeeQuestions": [
     {
-      "domain": "Agent containment",
-      "question": "Can we show that a consequential AI agent is stopped before it can expose a secret or execute an unauthorised action?",
-      "why": "Anthropic’s replay found that some escapes would trigger an interruption only after the model had already seen a secret; the test was not a live production evaluation.",
-      "evidence": "A prospective test record showing the first unauthorised access attempt, interruption point and whether any protected information reached the model.",
+      "domain": "Cryptographic migration",
+      "question": "Where does critical business activity depend on cryptography we cannot readily replace?",
+      "why": "OpenAI and Anthropic report weaknesses in some existing cryptography and are accelerating their own post-quantum migration.",
+      "evidence": "A critical-service cryptography inventory, supplier dependencies and a prioritised migration decision.",
       "links": [
         "brief",
         "ai",
         "cyber"
+      ]
+    },
+    {
+      "domain": "Operational recovery",
+      "question": "Can we continue a critical service and restore it safely after a cyber disruption?",
+      "why": "DWP reports a phased return of online services after a cyberattack; this public-sector case is a comparison, not evidence of a bank breach.",
+      "evidence": "A recent recovery exercise showing minimum service, restoration conditions and unresolved dependencies.",
+      "links": [
+        "brief",
+        "resilience",
+        "technology-failure"
       ]
     },
     {
@@ -41,44 +52,40 @@
         "technology-failure",
         "third-party"
       ]
-    },
-    {
-      "domain": "Provider reporting",
-      "question": "Which material service-provider records would need to change under APRA’s proposed reporting standard?",
-      "why": "APRA is consulting on a standard for material service providers and critical operations; its commencement and first-submission dates are proposed.",
-      "evidence": "A gap assessment against the proposed reporting fields and current register for one regulated entity.",
-      "links": [
-        "brief",
-        "data",
-        "third-party"
-      ]
     }
   ],
   "judgement": {
-    "title": "Stopping an agent after it sees the secret is too late.",
-    "editorialAngle": "Use the timing of interception in Anthropic’s controlled replay to ask whether a production safeguard acts before protected data reaches an agent.",
-    "distinctFromPrevious": "Edition 24 asked whether delayed regulatory filings were reconciled after a channel recovered. This edition asks whether an agent can be interrupted before a protected secret enters its context.",
-    "observation": "Anthropic replayed 1,753 sessions involving deliberately weakened sandboxes. Of 1,294 recorded escapes, its honeytoken mechanism would have interrupted 1,209; in 11 of those, the model had already seen the secret. The safeguard was replayed after the sessions, not tested live.",
-    "executiveJudgement": "An interruption count alone can therefore overstate the protection a firm receives. If a secret reaches the model before the hook stops a response, the control has detected the boundary crossing without preventing that exposure. The study does not establish a production success rate; actual timing will depend on the agent, its permissions and the placement of decoys.",
-    "implication": "Ask the AI control owner to run one prospective test against a representative agent using a synthetic secret. Record whether the secret reaches the model before interruption, and use the result to decide whether the workflow can proceed or needs a stronger access boundary.",
-    "archiveCorrection": ""
+    "title": "Resilience means recovering services and replacing vulnerable cryptography.",
+    "editorialAngle": "Treat the cryptographic migration and recovery of essential services as two distinct resilience decisions requiring action now.",
+    "distinctFromPrevious": "The previous edition focused on reconciling delayed regulatory filings. This correction leads with cryptographic migration and the staged recovery of essential services after disruption.",
+    "observation": "On 5 December, OpenAI and Anthropic reported weaknesses in some existing internet cryptography and said they were accelerating their own post-quantum migrations. They say the findings do not affect NIST post-quantum standards and are not an immediate public threat. Separately, the UK Department for Work and Pensions reported phased restoration of online services following a cyberattack.",
+    "executiveJudgement": "Neither announcement proves a financial institution has been compromised. Together they bring two practical questions forward: whether a firm knows which cryptography protects its critical services, and whether it can keep those services operating and restore them safely during disruption. The DWP case is a public-sector comparison, not a banking incident.",
+    "implication": "Ask the technology and resilience leads to select one critical service: identify the cryptography and suppliers it depends on, then show its migration decision and the evidence required before that service can safely return after an outage.",
+    "archiveCorrection": "Updated 6 December 2026 to give greater prominence to cryptographic migration and operational resilience after the original publication."
   },
   "weeklyReadout": {
-    "heading": "Can the control stop exposure before the model sees the secret?",
+    "heading": "Can critical services recover safely as cryptographic risk changes?",
     "steps": [
-      "Choose one representative agent and a synthetic secret.",
-      "Record the first attempted boundary crossing.",
-      "Identify when the interruption occurs.",
-      "Decide whether the existing access boundary is sufficient."
+      "Choose one critical service and its supporting suppliers.",
+      "Identify its cryptography and migration decision.",
+      "Set the conditions for safe restoration after disruption.",
+      "Record the remaining gaps and accountable decisions."
     ]
   },
   "topSignals": [
     {
       "topic": "ai",
-      "title": "AI containment research separates interruption from proof",
-      "label": "Anthropic · Containing AI agents with honeytokens",
-      "why": "Anthropic replayed recorded sandbox-escape sessions with honeytokens and inference hooks; about 93% of observed escapes would have triggered interception in deliberately weakened environments. It was a retrospective experiment, not a live production prevention rate.",
-      "source": "Primary / Anthropic / 2026-12-03"
+      "title": "AI labs accelerate the move to post-quantum cryptography",
+      "label": "Anthropic and OpenAI · Joint statement · 5 Dec 2026",
+      "why": "The companies report separately finding weaknesses in some existing internet cryptography, say these do not affect NIST post-quantum standards or pose an immediate public threat, and plan to bring their own migration forward to the first half of 2027. Their methods and discovery timelines are not public.",
+      "source": "Primary / Anthropic and OpenAI / 2026-12-05"
+    },
+    {
+      "topic": "resilience",
+      "title": "DWP recovery shows why restoring access is only part of resilience",
+      "label": "DWP · Recovery update · 4 Dec 2026",
+      "why": "On 4 December the department reported phased restoration after an AI-enabled cyberattack and said some backend credentials were accessed. This is a public-sector incident; its recovery sequence offers a control comparison rather than evidence of an attack on a bank.",
+      "source": "Primary / Department for Work and Pensions / 2026-11-27"
     },
     {
       "topic": "technology-failure",
@@ -100,13 +107,6 @@
       "label": "APRA · Proposed reporting standard · 3 Dec 2026",
       "why": "APRA proposes a cross-industry reporting standard for material service providers and critical operations, with comments due 26 February 2027. The proposed commencement and first submission dates are not yet final requirements.",
       "source": "Primary / Australian Prudential Regulation Authority / 2026-12-03"
-    },
-    {
-      "topic": "financial-crime",
-      "title": "SEC alleges brokerage statements masked unexecuted trades",
-      "label": "US Securities and Exchange Commission · SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-      "why": "The SEC alleges Freedom Holding and its CEO misled investors about customers’ access to US securities and recorded nonexistent securities on statements. These are allegations in a filed complaint, not findings of liability.",
-      "source": "Primary / US Securities and Exchange Commission / 2026-12-04"
     }
   ]
 }

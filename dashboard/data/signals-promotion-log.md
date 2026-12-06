@@ -14,3 +14,8 @@
     + "Incident with Webhooks and Actions" — Primary / GitHub Status / 2026-12-02 — https://www.githubstatus.com/incidents/121bhnw0ptrb
 - data: promoted 1 fresh candidate(s), kept 4 existing row(s)
     + "Consultation on a new reporting standard to streamline the collection of information on material service provider and critical operations | APRA" — Primary / Australian Prudential Regulation Authority / 2026-12-03 — https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information
+
+## Editorial correction — 6 December 2026
+
+- AI lead changed to the 5 December Anthropic–OpenAI joint cryptography statement, already present in the reviewed candidate feed. The honeytoken research remains in the AI register.
+- Resilience lead changed to the 4 December update to the 27 November DWP source, independently checked as a public-sector recovery comparison. It was not a new item in the candidate feed.

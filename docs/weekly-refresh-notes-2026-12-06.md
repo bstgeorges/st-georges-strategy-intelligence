@@ -17,3 +17,7 @@ The DWP's 4 December restoration update is retained as a public-sector compariso
 ## Regulatory Horizon
 
 The private 6 December scanner initially failed strict validation because BaFin timed out and the South African Reserve Bank source returned no parseable publication rows while exception records did not match those observed statuses. The subsequent private source review records both conditions without treating them as evidence of no publications. The current private snapshot passed strict validation with nine maintained milestones, seven contributing authorities and no correctness errors; the failed sources remain honestly labelled. This is a source-health review, not evidence that every publication was found.
+
+## Editorial correction — 6 December
+
+After publication, the edition was corrected to give priority to the 5 December Anthropic–OpenAI joint cryptography statement, already present in the candidate feed, and DWP’s 4 December recovery update. The first is a provider statement, separate from the earlier theoretical lattice research; it does not claim NIST post-quantum standards are broken. The second is a public-sector comparison, not a bank incident; the underlying page was published on 27 November and updated on 4 December. The prior agent-containment research and SEC allegations remain in the topic registers.

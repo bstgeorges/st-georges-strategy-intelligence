@@ -92,7 +92,7 @@ export function renderCurrentEditionSurfaces({
         <!-- home-current:end -->`;
     renderedHome = renderedHome
       .replace(/<h1>[\s\S]*?<\/h1>/, "<h1>What should a leadership team get ahead of this week?</h1>")
-      .replace(/<p class="hero-copy">[\s\S]*?<\/p>/, "<p class=\"hero-copy\">A quick read from the public record to the decision that needs an owner, and the evidence that will stand up when someone asks.</p>")
+      .replace(/<p class="hero-copy">[\s\S]*?<\/p>/, "<p class=\"hero-copy\">A weekly publication for financial-services leaders: from the public record to the decision that needs an owner, and the evidence that will stand up when someone asks.</p>")
       .replace(/<!-- home-current:start -->[\s\S]*?<!-- home-current:end -->/, bridge);
   }
 

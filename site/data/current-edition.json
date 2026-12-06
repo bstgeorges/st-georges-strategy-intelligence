@@ -1,13 +1,13 @@
 {
   "editionNumber": "Edition 25",
-  "title": "Resilience means recovering services and replacing vulnerable cryptography.",
+  "title": "Recover the service. Then check what it runs on.",
   "weekOf": "2026-11-30",
   "publicationDate": "2026-12-06",
   "canonicalUrl": "https://stgeorgesstrategy.com/brief/",
   "status": "current",
   "signalsRanked": 5,
   "streamsScanned": 8,
-  "mainJudgement": "Resilience means recovering services and replacing vulnerable cryptography.",
+  "mainJudgement": "Recover the service. Then check what it runs on.",
   "committeeQuestion": {
     "domain": "Cryptographic migration",
     "question": "Where does critical business activity depend on cryptography we cannot readily replace?",
@@ -55,12 +55,12 @@
     }
   ],
   "judgement": {
-    "title": "Resilience means recovering services and replacing vulnerable cryptography.",
+    "title": "Recover the service. Then check what it runs on.",
     "editorialAngle": "Treat the cryptographic migration and recovery of essential services as two distinct resilience decisions requiring action now.",
     "distinctFromPrevious": "The previous edition focused on reconciling delayed regulatory filings. This correction leads with cryptographic migration and the staged recovery of essential services after disruption.",
-    "observation": "On 5 December, OpenAI and Anthropic reported weaknesses in some existing internet cryptography and said they were accelerating their own post-quantum migrations. They say the findings do not affect NIST post-quantum standards and are not an immediate public threat. Separately, the UK Department for Work and Pensions reported phased restoration of online services following a cyberattack.",
+    "observation": "On 5 December, OpenAI and Anthropic reported weaknesses in some existing internet cryptography and said they were accelerating their own post-quantum migrations. They say the findings do not affect NIST post-quantum standards and are not an immediate public threat. On 4 December, the UK Department for Work and Pensions reported the phased restoration of online services following a cyberattack.",
     "executiveJudgement": "Neither announcement proves a financial institution has been compromised. Together they bring two practical questions forward: whether a firm knows which cryptography protects its critical services, and whether it can keep those services operating and restore them safely during disruption. The DWP case is a public-sector comparison, not a banking incident.",
-    "implication": "Ask the technology and resilience leads to select one critical service: identify the cryptography and suppliers it depends on, then show its migration decision and the evidence required before that service can safely return after an outage.",
+    "implication": "Pick one critical service. Ask the technology and resilience leads to show which cryptography and suppliers it depends on, what the migration decision is, and what evidence would be needed before the service could safely return after an outage.",
     "archiveCorrection": "Updated 6 December 2026 to give greater prominence to cryptographic migration and operational resilience after the original publication."
   },
   "weeklyReadout": {

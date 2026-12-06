@@ -1,112 +1,112 @@
 {
-  "editionNumber": "Edition 24",
-  "title": "Restoring the channel is not the same as clearing the backlog.",
-  "weekOf": "2026-11-23",
-  "publicationDate": "2026-11-29",
+  "editionNumber": "Edition 25",
+  "title": "Stopping an agent after it sees the secret is too late.",
+  "weekOf": "2026-11-30",
+  "publicationDate": "2026-12-06",
   "canonicalUrl": "https://stgeorgesstrategy.com/brief/",
   "status": "current",
   "signalsRanked": 5,
   "streamsScanned": 8,
-  "mainJudgement": "Restoring the channel is not the same as clearing the backlog.",
+  "mainJudgement": "Stopping an agent after it sees the secret is too late.",
   "committeeQuestion": {
-    "domain": "Reporting recovery",
-    "question": "Can we identify every delayed regulatory filing and prove it was accepted after the reporting channel returns?",
-    "why": "FinCEN’s limited relief applies to specified filers and submissions; the interruption does not remove other AML/CFT duties.",
-    "evidence": "A reconciliation of expected reports, eligibility, due dates, submission acknowledgements and unresolved items for one affected channel.",
+    "domain": "Agent containment",
+    "question": "Can we show that a consequential AI agent is stopped before it can expose a secret or execute an unauthorised action?",
+    "why": "Anthropic’s replay found that some escapes would trigger an interruption only after the model had already seen a secret; the test was not a live production evaluation.",
+    "evidence": "A prospective test record showing the first unauthorised access attempt, interruption point and whether any protected information reached the model.",
     "links": [
       "brief",
-      "financial-crime",
-      "technology-failure"
+      "ai",
+      "cyber"
     ]
   },
   "committeeQuestions": [
     {
-      "domain": "Reporting recovery",
-      "question": "Can we identify every delayed regulatory filing and prove it was accepted after the reporting channel returns?",
-      "why": "FinCEN’s limited relief applies to specified filers and submissions; the interruption does not remove other AML/CFT duties.",
-      "evidence": "A reconciliation of expected reports, eligibility, due dates, submission acknowledgements and unresolved items for one affected channel.",
-      "links": [
-        "brief",
-        "financial-crime",
-        "technology-failure"
-      ]
-    },
-    {
-      "domain": "Shared AI dependencies",
-      "question": "Which important services share an AI provider, and which risks remain if the provider itself stays available?",
-      "why": "The Bank of England distinguishes common-service resilience from risks arising from frontier AI capabilities and use.",
-      "evidence": "One service dependency map with a failure scenario involving unsafe model behaviour as well as provider outage.",
+      "domain": "Agent containment",
+      "question": "Can we show that a consequential AI agent is stopped before it can expose a secret or execute an unauthorised action?",
+      "why": "Anthropic’s replay found that some escapes would trigger an interruption only after the model had already seen a secret; the test was not a live production evaluation.",
+      "evidence": "A prospective test record showing the first unauthorised access attempt, interruption point and whether any protected information reached the model.",
       "links": [
         "brief",
         "ai",
+        "cyber"
+      ]
+    },
+    {
+      "domain": "Release integrity",
+      "question": "How do we detect and recover workflow events that a development platform did not process during an outage?",
+      "why": "GitHub reported that some workflow-triggering events during its 2 December disruption were not automatically replayed.",
+      "evidence": "A reconciliation of expected and completed release events for one critical pipeline during an outage exercise.",
+      "links": [
+        "brief",
+        "technology-failure",
         "third-party"
       ]
     },
     {
-      "domain": "Recovery actions under stress",
-      "question": "Which recovery actions would still be deliverable if several insurers and their reinsurers faced the same shock?",
-      "why": "The Bank’s general insurance exercise examined firms’ proposed actions under a severe combined scenario.",
-      "evidence": "A scenario-specific assessment of access, timing and dependencies for a selected group-support or reinsurance action.",
+      "domain": "Provider reporting",
+      "question": "Which material service-provider records would need to change under APRA’s proposed reporting standard?",
+      "why": "APRA is consulting on a standard for material service providers and critical operations; its commencement and first-submission dates are proposed.",
+      "evidence": "A gap assessment against the proposed reporting fields and current register for one regulated entity.",
       "links": [
         "brief",
-        "resilience",
-        "market-structure"
+        "data",
+        "third-party"
       ]
     }
   ],
   "judgement": {
-    "title": "Restoring the channel is not the same as clearing the backlog.",
-    "editorialAngle": "Use FinCEN’s limited filing relief to distinguish restoration of a reporting channel from reconciliation of submissions delayed during the outage.",
-    "distinctFromPrevious": "Edition 23 asked staff to authenticate recovery messages during an outage. Edition 24 asks whether delayed regulatory filings can be identified, submitted and independently reconciled after the channel returns.",
-    "observation": "FinCEN issued temporary, limited relief after a service disruption. For institutions using Secure Data Transfer Mode on 18 November, covered reports due through 29 December must be submitted by 30 December. Other AML and counter-financial-crime obligations continue.",
-    "executiveJudgement": "The relief has a defined population and reporting window; it is not a general suspension of financial-crime controls. A channel showing as available does not establish which reports were delayed, accepted or duplicated. The management question is whether a firm can reconstruct its own queue and demonstrate the outcome, rather than infer completion from a technical recovery notice.",
-    "implication": "Ask the reporting owner to reconcile one affected filing queue against source records and acknowledgements. Record eligibility under the order, the number of reports expected, accepted and unresolved, and the action for each gap. Use the result to decide when backlog clearance can be signed off.",
+    "title": "Stopping an agent after it sees the secret is too late.",
+    "editorialAngle": "Use the timing of interception in Anthropic’s controlled replay to ask whether a production safeguard acts before protected data reaches an agent.",
+    "distinctFromPrevious": "Edition 24 asked whether delayed regulatory filings were reconciled after a channel recovered. This edition asks whether an agent can be interrupted before a protected secret enters its context.",
+    "observation": "Anthropic replayed 1,753 sessions involving deliberately weakened sandboxes. Of 1,294 recorded escapes, its honeytoken mechanism would have interrupted 1,209; in 11 of those, the model had already seen the secret. The safeguard was replayed after the sessions, not tested live.",
+    "executiveJudgement": "An interruption count alone can therefore overstate the protection a firm receives. If a secret reaches the model before the hook stops a response, the control has detected the boundary crossing without preventing that exposure. The study does not establish a production success rate; actual timing will depend on the agent, its permissions and the placement of decoys.",
+    "implication": "Ask the AI control owner to run one prospective test against a representative agent using a synthetic secret. Record whether the secret reaches the model before interruption, and use the result to decide whether the workflow can proceed or needs a stronger access boundary.",
     "archiveCorrection": ""
   },
   "weeklyReadout": {
-    "heading": "Can we prove that the delayed filing queue is clear?",
+    "heading": "Can the control stop exposure before the model sees the secret?",
     "steps": [
-      "Identify the affected filing channel and the relief’s eligible population.",
-      "Reconstruct reports expected during the disruption.",
-      "Match each report to an acceptance acknowledgement.",
-      "Resolve exceptions before signing off backlog clearance."
+      "Choose one representative agent and a synthetic secret.",
+      "Record the first attempted boundary crossing.",
+      "Identify when the interruption occurs.",
+      "Decide whether the existing access boundary is sufficient."
     ]
   },
   "topSignals": [
     {
-      "topic": "financial-crime",
-      "title": "Filing relief creates a bounded reconciliation task",
-      "label": "FinCEN · temporary filing relief",
-      "why": "FinCEN temporarily extended certain filing deadlines after a service disruption. Institutions using SDTM as of 18 November must submit covered reports due through 29 December by 30 December; other AML/CFT obligations continue.",
-      "source": "Primary / Financial Crimes Enforcement Network / 2026-11-24"
-    },
-    {
       "topic": "ai",
-      "title": "The Bank sees limits in third-party oversight of frontier AI",
-      "label": "Bank of England · financial stability assessment",
-      "why": "The Bank of England says shared-provider oversight can address some concentration risks but may not fully mitigate risks from frontier AI capabilities and their use. This is the Bank’s assessment, not a finding about a particular firm.",
-      "source": "Primary / Bank of England / 2026-11-26"
+      "title": "AI containment research separates interruption from proof",
+      "label": "Anthropic · Containing AI agents with honeytokens",
+      "why": "Anthropic replayed recorded sandbox-escape sessions with honeytokens and inference hooks; about 93% of observed escapes would have triggered interception in deliberately weakened environments. It was a retrospective experiment, not a live production prevention rate.",
+      "source": "Primary / Anthropic / 2026-12-03"
     },
     {
-      "topic": "resilience",
-      "title": "Insurance stress testing exposed recovery-action dependencies",
-      "label": "Bank of England · insurance stress exercise",
-      "why": "The Bank of England says its severe general insurance exercise involved 25 major insurers and tested proposed responses including group support and reinsurance. The scenario is hypothetical and does not establish actual losses.",
-      "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-11-23"
-    },
-    {
-      "topic": "data",
-      "title": "Consumer-facing AI agents extend data-protection responsibilities",
-      "label": "ICO · consumer-facing AI guidance",
-      "why": "The ICO reminds developers that consumer-facing agents can access personal information and take actions for users. The blog describes existing data-protection responsibilities; it does not create a new rule.",
-      "source": "Primary / UK Information Commissioner's Office / 2026-11-24"
+      "topic": "technology-failure",
+      "title": "GitHub disruption left some workflow events unreplayed",
+      "label": "GitHub Status · Incident with Webhooks and Actions",
+      "why": "GitHub reported a disruption affecting Actions, webhooks and other services on 2 December. It says some workflow-triggering events were not processed and could require users to repeat the action; restoration alone did not replay every event.",
+      "source": "Primary / GitHub Status / 2026-12-02"
     },
     {
       "topic": "cyber",
-      "title": "Microsoft maps the operational traces of ARTEX activity",
-      "label": "Microsoft Threat Intelligence · observed activity",
-      "why": "Microsoft Threat Intelligence describes how actors use ARTEX for reconnaissance and other attack stages, and provides hunting guidance. These are Microsoft’s observations, not a sector-wide prevalence estimate.",
-      "source": "Primary / Microsoft Security Blog / 2026-11-25"
+      "title": "Microsoft traces AI-assisted intrusion across Linux systems",
+      "label": "Microsoft Security Blog · Threat actors use AI-assisted framework to target Linux systems",
+      "why": "Microsoft reports an intrusion at an internet service provider and assesses that AI assisted parts of the operation; its evidence does not establish complete autonomy. The account supports testing application-origin shell detection and credential containment.",
+      "source": "Primary / Microsoft Security Blog / 2026-12-01"
+    },
+    {
+      "topic": "data",
+      "title": "APRA proposes a formal register for material providers",
+      "label": "Australian Prudential Regulation Authority · Consultation on a new reporting standard to streamline the collection of information on material service provider and critical operations | APRA",
+      "why": "APRA proposes a cross-industry reporting standard for material service providers and critical operations, with comments due 26 February 2027. The proposed commencement and first submission dates are not yet final requirements.",
+      "source": "Primary / Australian Prudential Regulation Authority / 2026-12-03"
+    },
+    {
+      "topic": "financial-crime",
+      "title": "SEC alleges brokerage statements masked unexecuted trades",
+      "label": "US Securities and Exchange Commission · SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "why": "The SEC alleges Freedom Holding and its CEO misled investors about customers’ access to US securities and recorded nonexistent securities on statements. These are allegations in a filed complaint, not findings of liability.",
+      "source": "Primary / US Securities and Exchange Commission / 2026-12-04"
     }
   ]
 }

@@ -1,15 +1,16 @@
-# Signals promotion log — 2026-11-29
+# Signals promotion log — 2026-12-06
 
 - ai: promoted 1 fresh candidate(s), kept 4 existing row(s)
-    + "Financial Stability Report – November 2026" — Primary / Bank of England / 2026-11-26 — https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026
-- resilience: promoted 1 fresh candidate(s), kept 4 existing row(s)
-    + "General insurance stress test highlights value of rehearsing crisis response and recovery" — Primary / Bank of England and Prudential Regulation Authority / 2026-11-23 — https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery
+    + "Containing AI agents with honeytokens" — Primary / Anthropic / 2026-12-03 — https://www.anthropic.com/research/honeytokens
+- resilience: promoted 0 fresh candidate(s), kept 5 existing row(s)
 - third-party: promoted 0 fresh candidate(s), kept 5 existing row(s)
-- market-structure: promoted 0 fresh candidate(s), kept 5 existing row(s)
+- market-structure: promoted 1 fresh candidate(s), kept 4 existing row(s)
+    + "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants" — Primary / US Commodity Futures Trading Commission / 2026-12-03 — https://www.cftc.gov/PressRoom/PressReleases/9333-26
 - financial-crime: promoted 1 fresh candidate(s), kept 4 existing row(s)
-    + "FinCEN Order FIN-2026-R002: temporary limited exceptive relief" — Primary / Financial Crimes Enforcement Network / 2026-11-24 — https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf
+    + "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud" — Primary / US Securities and Exchange Commission / 2026-12-04 — https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud
 - cyber: promoted 1 fresh candidate(s), kept 3 existing row(s)
-    + "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse" — Primary / Microsoft Security Blog / 2026-11-25 — https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse
-- technology-failure: promoted 0 fresh candidate(s), kept 4 existing row(s)
+    + "Threat actors use AI-assisted framework to target Linux systems" — Primary / Microsoft Security Blog / 2026-12-01 — https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike
+- technology-failure: promoted 1 fresh candidate(s), kept 3 existing row(s)
+    + "Incident with Webhooks and Actions" — Primary / GitHub Status / 2026-12-02 — https://www.githubstatus.com/incidents/121bhnw0ptrb
 - data: promoted 1 fresh candidate(s), kept 4 existing row(s)
-    + "Developers creating agentic AI services for consumers reminded to meet their data protection responsibilities" — Primary / UK Information Commissioner's Office / 2026-11-24 — https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities
+    + "Consultation on a new reporting standard to streamline the collection of information on material service provider and critical operations | APRA" — Primary / Australian Prudential Regulation Authority / 2026-12-03 — https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information

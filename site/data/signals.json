@@ -1,14 +1,33 @@
 {
-  "edition": "2026-11-29",
-  "generatedAt": "2026-11-29T00:00:00.000Z",
+  "edition": "2026-12-06",
+  "generatedAt": "2026-12-06T00:00:00.000Z",
   "source": "site-bundle-publisher",
   "topics": [
     {
       "id": "ai",
       "route": "/signals/ai/",
       "title": "AI, agents, and control evidence.",
-      "stillMaterialReviewedAt": "2026-10-04",
+      "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "AI containment research separates interruption from proof",
+          "url": "https://www.anthropic.com/research/honeytokens",
+          "source": "Primary / Anthropic / 2026-12-03",
+          "evidence": {
+            "sourceTitle": "Containing AI agents with honeytokens",
+            "organisation": "Anthropic",
+            "publishedDate": "2026-12-03",
+            "sourceType": "research",
+            "significance": "Anthropic replayed recorded sandbox-escape sessions with honeytokens and inference hooks; about 93% of observed escapes would have triggered interception in deliberately weakened environments. It was a retrospective experiment, not a live production prevention rate.",
+            "sourceUrl": "https://www.anthropic.com/research/honeytokens",
+            "accessedDate": "2026-12-06",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-06",
+              "reason": "The linked original publication and its date were checked for the stated claim on 6 December 2026."
+            }
+          }
+        },
         {
           "title": "The Bank sees limits in third-party oversight of frontier AI",
           "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
@@ -74,25 +93,6 @@
               "reason": "OpenAI's primary 5 November announcement states 81 novel Firefox vulnerabilities, 948 Linux kernel exploits, Mozilla fixes, limited access and its own Critical classification."
             }
           }
-        },
-        {
-          "title": "METR assesses AI R&D acceleration at Anthropic",
-          "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
-          "source": "Primary / METR / 2026-11-05",
-          "evidence": {
-            "sourceTitle": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
-            "organisation": "METR",
-            "publishedDate": "2026-11-05",
-            "sourceType": "research",
-            "significance": "METR's 11-week high-access assessment estimates Anthropic's capability progress on well-specified tasks at about 1.9 times its previous rate (95% CI 1.5–2.8). Researchers attribute much of the acceleration to AI assistance with R&D, but state substantial uncertainty; Anthropic redacted much of the evidence METR found most informative. The assessment does not establish that fully autonomous contributions are driving progress or prove recursive self-improvement.",
-            "sourceUrl": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
-            "accessedDate": "2026-11-08",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-08",
-              "reason": "METR's primary assessment is dated 5 November 2026 and gives the 1.9x estimate, 95% confidence interval, redaction caveat and uncertainty."
-            }
-          }
         }
       ],
       "stillMaterial": [
@@ -153,7 +153,7 @@
       "id": "resilience",
       "route": "/signals/resilience/",
       "title": "Failure paths, fallback evidence, and customer impact.",
-      "stillMaterialReviewedAt": "2026-10-04",
+      "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
         {
           "title": "Insurance stress testing exposed recovery-action dependencies",
@@ -213,11 +213,11 @@
             "sourceType": "company announcement",
             "significance": "OpenAI says it hardened its internal training and evaluation environments, including no live internet access for frontier training, and used high-compute red-teaming to find weaknesses. This is the provider’s account of its research environment, not independent assurance or evidence about customer deployments.",
             "sourceUrl": "https://openai.com/index/securing-our-frontier-model-training-environment/",
-            "accessedDate": "2026-11-02",
+            "accessedDate": "2026-12-06",
             "sourceDateVerification": {
               "status": "manual-verified",
-              "verifiedDate": "2026-11-02",
-              "reason": "OpenAI’s primary post is dated 23 October 2026 and expressly describes its own model training and evaluation environments, not customer deployments."
+              "verifiedDate": "2026-12-06",
+              "reason": "OpenAI’s primary post is dated 23 October 2026 and expressly describes its own model training and evaluation environments, not customer deployments. Rechecked the linked primary publication on 6 December 2026."
             }
           }
         },
@@ -237,26 +237,6 @@
         }
       ],
       "stillMaterial": [
-        {
-          "rank": 6,
-          "title": "Important business services still need third-party evidence packs",
-          "url": "https://www.fca.org.uk/firms/operational-resilience",
-          "source": "Official expectations / FCA operational resilience",
-          "evidence": {
-            "sourceTitle": "Important business services still need third-party evidence packs",
-            "organisation": "FCA",
-            "publishedDate": "2026-03-31",
-            "sourceType": "regulator",
-            "significance": "Supports the signal by linking FCA evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.fca.org.uk/firms/operational-resilience",
-            "accessedDate": "2026-07-09",
-            "sourceDateVerification": {
-              "status": "evergreen",
-              "reviewedDate": "2026-07-21",
-              "reason": "Current FCA operational-resilience expectations page retained as a live control baseline; it is not a dated weekly publication."
-            }
-          }
-        },
         {
           "rank": 8,
           "title": "Agent guardrails need operational recovery and incident communications",
@@ -314,7 +294,7 @@
       "id": "third-party",
       "route": "/signals/third-party/",
       "title": "Dependencies that look internal when they fail.",
-      "stillMaterialReviewedAt": "2026-10-04",
+      "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
         {
           "title": "CCP outsourcing permissions remain subject to final legislation",
@@ -355,11 +335,11 @@
             "sourceType": "company announcement",
             "significance": "Microsoft reports the compromised 1.107.0 release added Python startup files that could run when an affected environment launched Python, even without importing LiteLLM. Its analysis says removing the package alone may leave malicious startup components or exposed credentials. Identify affected environments without running Python or pip in a suspect environment, then investigate and rotate reachable secrets.",
             "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/10/23/inside-the-litellm-1-107-0-supply-chain-compromise-credential-theft-through-python-startup-hooks/",
-            "accessedDate": "2026-11-02",
+            "accessedDate": "2026-12-06",
             "sourceDateVerification": {
               "status": "manual-verified",
-              "verifiedDate": "2026-11-02",
-              "reason": "Microsoft Security Research’s primary analysis is dated 23 October 2026 and documents the LiteLLM 1.107.0 startup-hook behavior and remediation cautions."
+              "verifiedDate": "2026-12-06",
+              "reason": "Microsoft Security Research’s primary analysis is dated 23 October 2026 and documents the LiteLLM 1.107.0 startup-hook behavior and remediation cautions. Rechecked the linked primary publication on 6 December 2026."
             }
           }
         },
@@ -411,46 +391,6 @@
           }
         },
         {
-          "rank": 8,
-          "title": "ICT risk governance should connect supplier access, monitoring, and continuity",
-          "url": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-ict-and-security-risk-management",
-          "source": "Official guidance / EBA",
-          "evidence": {
-            "sourceTitle": "ICT risk governance should connect supplier access, monitoring, and continuity",
-            "organisation": "EBA",
-            "publishedDate": "2025-02-11",
-            "sourceType": "regulator",
-            "significance": "Supports the signal by linking EBA evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-ict-and-security-risk-management",
-            "accessedDate": "2026-09-27",
-            "sourceDateVerification": {
-              "status": "evergreen",
-              "reviewedDate": "2026-09-27",
-              "reason": "The guidelines were amended on 11 February 2025 and applied from 20 May 2025. They are retained as a durable control baseline, not as a current-edition development."
-            }
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Material outsourcing still needs audit, subcontracting, and exit evidence",
-          "url": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-outsourcing-arrangements",
-          "source": "Primary / EBA outsourcing guidelines",
-          "evidence": {
-            "sourceTitle": "Material outsourcing still needs audit, subcontracting, and exit evidence",
-            "organisation": "FCA",
-            "publishedDate": "2026-03-31",
-            "sourceType": "regulator",
-            "significance": "Supports the signal by linking FCA evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-outsourcing-arrangements",
-            "accessedDate": "2026-07-09",
-            "sourceDateVerification": {
-              "status": "evergreen",
-              "reviewedDate": "2026-07-21",
-              "reason": "EBA outsourcing guidelines remain a live control baseline; the historical publication date is not used as a current-edition date."
-            }
-          }
-        },
-        {
           "rank": 10,
           "title": "FSB consults on sound practices for AI adoption, including third-party and vendor concentration risk oversight",
           "url": "https://www.fsb.org/2026/06/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-consultation-report/",
@@ -466,6 +406,21 @@
             "sourceUrl": "https://www.fsb.org/2026/06/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-consultation-report/",
             "accessedDate": "2026-07-09"
           }
+        },
+        {
+          "title": "The Bank sees limits in third-party oversight of frontier AI",
+          "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+          "source": "Primary / Bank of England / 2026-11-26",
+          "evidence": {
+            "sourceTitle": "Financial Stability Report – November 2026",
+            "organisation": "Bank of England",
+            "publishedDate": "2026-11-26",
+            "sourceType": "regulator",
+            "significance": "The Bank of England says shared-provider oversight can address some concentration risks but may not fully mitigate risks from frontier AI capabilities and their use. This is the Bank’s assessment, not a finding about a particular firm.",
+            "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "accessedDate": "2026-11-29"
+          },
+          "stillMaterialReviewedAt": "2026-12-06"
         }
       ]
     },
@@ -473,8 +428,27 @@
       "id": "market-structure",
       "route": "/signals/market-structure/",
       "title": "Capital, liquidity, infrastructure, and concentration risk.",
-      "stillMaterialReviewedAt": "2026-10-04",
+      "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "CFTC proposes protections for direct retail clearing",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+          "source": "Primary / US Commodity Futures Trading Commission / 2026-12-03",
+          "evidence": {
+            "sourceTitle": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
+            "organisation": "US Commodity Futures Trading Commission",
+            "publishedDate": "2026-12-03",
+            "sourceType": "regulator",
+            "significance": "The CFTC proposes requirements for derivatives clearing organisations that admit non-intermediated participants, along with retail marketing and incentive safeguards. The measures are proposals for comment, not final rules.",
+            "sourceUrl": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+            "accessedDate": "2026-12-06",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-06",
+              "reason": "The linked original publication and its date were checked for the stated claim on 6 December 2026."
+            }
+          }
+        },
         {
           "title": "FSB calls for stronger stablecoin oversight in Türkiye",
           "url": "https://www.fsb.org/2026/11/fsb-recommends-turkiye-further-strengthens-its-regulatory-framework-for-crypto-assets-and-stablecoins",
@@ -517,13 +491,13 @@
             "organisation": "Anthropic, PBC / U.S. Securities and Exchange Commission",
             "publishedDate": "2026-10-26",
             "sourceType": "regulator",
-            "significance": "The preliminary S-1 discloses the proposed Nasdaq listing and provider financial and infrastructure commitments. Offering price and share quantities remain blank, and the registration statement is not effective. Use it as primary evidence on provider economics and compute dependence, not as a completed offering or forecast of failure.",
+            "significance": "Anthropic’s initial 26 October registration statement discloses provider financial and infrastructure commitments. Its offering terms were incomplete at that filing date; later SEC records say the amended registration became effective on 18 November, so the initial filing should not be treated as the current offering status.",
             "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
-            "accessedDate": "2026-11-02",
+            "accessedDate": "2026-12-06",
             "sourceDateVerification": {
               "status": "manual-verified",
-              "verifiedDate": "2026-11-02",
-              "reason": "The SEC-hosted Form S-1 states it was filed on 26 October 2026 and shows the proposed offering terms are incomplete and subject to effectiveness."
+              "verifiedDate": "2026-12-06",
+              "reason": "The SEC-hosted Form S-1 states it was filed on 26 October 2026 and shows the proposed offering terms are incomplete and subject to effectiveness. Rechecked the linked primary publication on 6 December 2026. The SEC notice of effectiveness was also checked and records 18 November 2026."
             }
           }
         },
@@ -543,25 +517,6 @@
               "status": "manual-verified",
               "verifiedDate": "2026-11-22",
               "reason": "FCA primary review page displays 23 October 2026 and describes its findings and requested firm action. Primary page rechecked on 22 November 2026."
-            }
-          }
-        },
-        {
-          "title": "SEC Proposes Expanding Securities Eligible for Cross Trading by Registered Funds",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-104-sec-proposes-expanding-securities-eligible-cross-trading-registered-funds",
-          "source": "Primary / US Securities and Exchange Commission / 2026-10-09",
-          "evidence": {
-            "sourceTitle": "SEC Proposes Expanding Securities Eligible for Cross Trading by Registered Funds",
-            "organisation": "US Securities and Exchange Commission",
-            "publishedDate": "2026-10-09",
-            "sourceType": "regulator",
-            "significance": "The SEC proposes restoring cross-trading in most fixed-income securities while updating pricing and oversight conditions and requiring aggregated reporting. This is a proposal, not current law; the comment period runs for 60 days after Federal Register publication. Funds can assess how pricing can be verified, conflicts reviewed and activity reported before any rule takes effect.",
-            "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-104-sec-proposes-expanding-securities-eligible-cross-trading-registered-funds",
-            "accessedDate": "2026-10-11",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-15",
-              "reason": "The SEC press release displays 9 October 2026 beneath its title. The generic page-date extractor returned a site-wide metadata date, so the release date was checked against the primary page. Rechecked against the linked primary source on 15 November 2026."
             }
           }
         }
@@ -624,8 +579,27 @@
       "id": "financial-crime",
       "route": "/signals/financial-crime/",
       "title": "Fraud, scams, sanctions, and control evidence.",
-      "stillMaterialReviewedAt": "2026-10-11",
+      "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "SEC alleges brokerage statements masked unexecuted trades",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+          "source": "Primary / US Securities and Exchange Commission / 2026-12-04",
+          "evidence": {
+            "sourceTitle": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+            "organisation": "US Securities and Exchange Commission",
+            "publishedDate": "2026-12-04",
+            "sourceType": "regulator",
+            "significance": "The SEC alleges Freedom Holding and its CEO misled investors about customers’ access to US securities and recorded nonexistent securities on statements. These are allegations in a filed complaint, not findings of liability.",
+            "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+            "accessedDate": "2026-12-06",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-06",
+              "reason": "The linked original publication and its date were checked for the stated claim on 6 December 2026."
+            }
+          }
+        },
         {
           "title": "Filing relief creates a bounded reconciliation task",
           "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
@@ -685,20 +659,6 @@
             "significance": "OFSI's licence permits defined persons and relevant UK institutions to wind down or divest from transactions involving Zarubezhneft JSC or its subsidiaries. It runs from 8 October to 21 November 2026 and requires complete, readable records for six years. Firms should confirm entity ownership, transaction scope and licence conditions before relying on the permission.",
             "sourceUrl": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611080040",
             "accessedDate": "2026-10-11"
-          }
-        },
-        {
-          "title": "UK NCA secures a £290,000 confiscation order after a people-smuggling conviction",
-          "url": "https://www.nationalcrimeagency.gov.uk/news/people-smuggling-boss-hit-with-scpo-and-told-to-hand-over-290k-proceeds-of-crime-or-face-more-time-in-jail",
-          "source": "Primary / National Crime Agency / 2026-10-02",
-          "evidence": {
-            "sourceTitle": "People smuggling boss hit with SCPO and told to hand over £290k proceeds of crime or face more time in jail",
-            "organisation": "National Crime Agency",
-            "publishedDate": "2026-10-02",
-            "sourceType": "regulator",
-            "significance": "The NCA reports a £290,000 court confiscation order and a five-year Serious Crime Prevention Order restricting this individual’s access to bank accounts and communication devices. It is a case-specific example of post-conviction asset recovery and financial controls, not evidence of a wider trend.",
-            "sourceUrl": "https://www.nationalcrimeagency.gov.uk/news/people-smuggling-boss-hit-with-scpo-and-told-to-hand-over-290k-proceeds-of-crime-or-face-more-time-in-jail",
-            "accessedDate": "2026-10-04"
           }
         }
       ],
@@ -787,8 +747,27 @@
       "id": "cyber",
       "route": "/signals/cyber/",
       "title": "Threats, vulnerabilities, identity, and response.",
-      "stillMaterialReviewedAt": "2026-10-04",
+      "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "Microsoft traces AI-assisted intrusion across Linux systems",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
+          "source": "Primary / Microsoft Security Blog / 2026-12-01",
+          "evidence": {
+            "sourceTitle": "Threat actors use AI-assisted framework to target Linux systems",
+            "organisation": "Microsoft Security Blog",
+            "publishedDate": "2026-12-01",
+            "sourceType": "company announcement",
+            "significance": "Microsoft reports an intrusion at an internet service provider and assesses that AI assisted parts of the operation; its evidence does not establish complete autonomy. The account supports testing application-origin shell detection and credential containment.",
+            "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
+            "accessedDate": "2026-12-06",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-06",
+              "reason": "The linked original publication and its date were checked for the stated claim on 6 December 2026."
+            }
+          }
+        },
         {
           "title": "Microsoft maps the operational traces of ARTEX activity",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
@@ -830,48 +809,9 @@
             "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2",
             "accessedDate": "2026-11-15"
           }
-        },
-        {
-          "title": "ARTEX abuse expands as cybercriminals target financial sector",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector",
-          "source": "Primary / Microsoft Threat Intelligence / 2026-11-06",
-          "evidence": {
-            "sourceTitle": "ARTEX abuse expands as cybercriminals target financial sector",
-            "organisation": "Microsoft Threat Intelligence",
-            "publishedDate": "2026-11-06",
-            "sourceType": "company announcement",
-            "significance": "Microsoft Threat Intelligence says Storm-3358 used the agentic framework ARTEX alongside conventional tools to scan public-facing systems, exploit web-application flaws and use compromised credentials and cloud identities for persistence and data exfiltration. This is Microsoft's observed activity account, not a prevalence estimate. Test internet-facing exposure, identity controls, lateral-movement detection and containment.",
-            "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector",
-            "accessedDate": "2026-11-08",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-08",
-              "reason": "Microsoft's primary Threat Intelligence article is dated 6 November 2026 and describes Storm-3358's use of ARTEX against financial-sector organisations."
-            }
-          }
         }
       ],
       "stillMaterial": [
-        {
-          "rank": 6,
-          "title": "A small set of measurable controls is more useful than a long cyber-control catalogue",
-          "url": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
-          "source": "Official guidance / CISA Cross-Sector Cybersecurity Performance Goals",
-          "evidence": {
-            "sourceTitle": "Cross-Sector Cybersecurity Performance Goals",
-            "organisation": "CISA",
-            "publishedDate": "2022-12-08",
-            "sourceType": "regulator",
-            "significance": "CISA's cross-sector goals provide a maintained, prioritised baseline for testing whether a cyber-control programme can show measurable risk reduction.",
-            "sourceUrl": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
-            "accessedDate": "2026-09-07",
-            "sourceDateVerification": {
-              "status": "evergreen",
-              "reviewedDate": "2026-09-07",
-              "reason": "CISA maintains the Cross-Sector Cybersecurity Performance Goals as a prioritised control baseline; it is retained for operating practice rather than weekly news recency."
-            }
-          }
-        },
         {
           "rank": 7,
           "title": "Identity and access management should be treated as a board-visible cyber control",
@@ -928,26 +868,6 @@
             "sourceUrl": "https://www.nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update",
             "accessedDate": "2026-09-07"
           }
-        },
-        {
-          "rank": 10,
-          "title": "Incident response must be built into risk management, not left to a technical playbook",
-          "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
-          "source": "Official guidance / NIST SP 800-61 Rev. 3",
-          "evidence": {
-            "sourceTitle": "NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations for Cybersecurity Risk Management",
-            "organisation": "NIST",
-            "publishedDate": "2025-04-03",
-            "sourceType": "regulator",
-            "significance": "NIST connects preparation, detection, response and recovery to the wider risk-management system, making the operating decision path—not only the technical playbook—the retained control test.",
-            "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
-            "accessedDate": "2026-09-07",
-            "sourceDateVerification": {
-              "status": "evergreen",
-              "reviewedDate": "2026-09-07",
-              "reason": "NIST SP 800-61 Rev. 3 is current incident-response guidance, retained as a durable control baseline rather than a weekly news item."
-            }
-          }
         }
       ],
       "shortlistCount": 4,
@@ -959,8 +879,27 @@
       "title": "Outages, change failure, data integrity, and recovery.",
       "shortlistCount": 4,
       "shortlistRationale": "No additional technology-failure candidate cleared the editorial materiality threshold for this edition.",
-      "stillMaterialReviewedAt": "2026-10-04",
+      "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "GitHub disruption left some workflow events unreplayed",
+          "url": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+          "source": "Primary / GitHub Status / 2026-12-02",
+          "evidence": {
+            "sourceTitle": "Incident with Webhooks and Actions",
+            "organisation": "GitHub Status",
+            "publishedDate": "2026-12-02",
+            "sourceType": "company announcement",
+            "significance": "GitHub reported a disruption affecting Actions, webhooks and other services on 2 December. It says some workflow-triggering events were not processed and could require users to repeat the action; restoration alone did not replay every event.",
+            "sourceUrl": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+            "accessedDate": "2026-12-06",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-06",
+              "reason": "The linked original publication and its date were checked for the stated claim on 6 December 2026."
+            }
+          }
+        },
         {
           "title": "Google Cloud’s London region outage exposes cross-zone recovery limits",
           "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj",
@@ -1017,20 +956,6 @@
               "reason": "GitHub Status timestamps this second incident on 7 October 2026; the report identifies a recurrence between 16:52 and 17:01 UTC. The primary incident record was checked directly. Rechecked against the linked primary source on 15 November 2026."
             }
           }
-        },
-        {
-          "title": "Cloudflare R2 errors expose a regional storage-dependency test",
-          "url": "https://www.cloudflarestatus.com/incidents/ftvf8c3m4mv5",
-          "source": "Primary / Cloudflare Status / 2026-09-05",
-          "evidence": {
-            "sourceTitle": "Elevated number of R2 503 errors in Eastern North America region",
-            "organisation": "Cloudflare Status",
-            "publishedDate": "2026-09-05",
-            "sourceType": "company announcement",
-            "significance": "Cloudflare reported elevated R2 storage errors in Eastern North America. Treat a regional storage disruption as a practical test of dependency mapping, customer-impact detection, routing or fallback options, and the record of who decided the service was safe to resume.",
-            "sourceUrl": "https://www.cloudflarestatus.com/incidents/ftvf8c3m4mv5",
-            "accessedDate": "2026-09-06"
-          }
         }
       ],
       "stillMaterial": [
@@ -1055,55 +980,40 @@
           }
         },
         {
-          "rank": 8,
-          "title": "DORA makes ICT third-party exit, audit and data-return evidence one control question",
-          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554",
-          "source": "Official regulation / EU Digital Operational Resilience Act",
+          "title": "Cloudflare R2 errors expose a regional storage-dependency test",
+          "url": "https://www.cloudflarestatus.com/incidents/ftvf8c3m4mv5",
+          "source": "Primary / Cloudflare Status / 2026-09-05",
           "evidence": {
-            "sourceTitle": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector",
-            "organisation": "European Union",
-            "publishedDate": "2022-12-27",
-            "sourceType": "regulator",
-            "significance": "DORA connects ICT third-party arrangements, access and audit rights, data return, exit and continuity into one operational-resilience control set.",
-            "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554",
-            "accessedDate": "2026-09-07",
-            "sourceDateVerification": {
-              "status": "evergreen",
-              "reviewedDate": "2026-09-07",
-              "reason": "DORA is binding, durable primary law and is retained as the cross-border ICT third-party control baseline."
-            }
-          }
-        },
-        {
-          "rank": 9,
-          "title": "ESAs' first DORA incident report finds a third of major ICT incidents have cross-border impact",
-          "url": "https://www.esma.europa.eu/press-news/esma-news/esas-publish-first-report-dora-major-ict-related-incidents",
-          "source": "Primary / ESAs (EBA, EIOPA, ESMA) / 2026-06-03",
+            "sourceTitle": "Elevated number of R2 503 errors in Eastern North America region",
+            "organisation": "Cloudflare Status",
+            "publishedDate": "2026-09-05",
+            "sourceType": "company announcement",
+            "significance": "Cloudflare reported elevated R2 storage errors in Eastern North America. Treat a regional storage disruption as a practical test of dependency mapping, customer-impact detection, routing or fallback options, and the record of who decided the service was safe to resume.",
+            "sourceUrl": "https://www.cloudflarestatus.com/incidents/ftvf8c3m4mv5",
+            "accessedDate": "2026-09-06"
+          },
           "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant technology-failure control anchor; no stronger fresh source cleared this week's editorial threshold.",
-          "evidence": {
-            "sourceTitle": "ESAs' first DORA incident report finds a third of major ICT incidents have cross-border impact",
-            "organisation": "ESMA",
-            "publishedDate": "2026-06-03",
-            "sourceType": "regulator",
-            "significance": "Supports the signal by linking ESMA evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.esma.europa.eu/press-news/esma-news/esas-publish-first-report-dora-major-ict-related-incidents",
-            "accessedDate": "2026-07-09"
-          }
+          "retentionReason": "Retained as a recent regional storage recovery example; its source was rechecked on 6 December 2026.",
+          "stillMaterialReviewedAt": "2026-12-06"
         },
         {
-          "rank": 10,
-          "title": "Critical third-party policy turns technology concentration into a systemic resilience question",
-          "url": "https://www.fca.org.uk/publications/policy-statements/ps24-16-operational-resilience-critical-third-parties-uk-financial-sector",
-          "source": "Official source / FCA critical third parties",
+          "title": "DWP recovery underlines the difference between restoring a service and securing it",
+          "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+          "source": "Primary / Department for Work and Pensions / 2026-11-27",
+          "stillMaterialReviewedAt": "2026-12-06",
           "evidence": {
-            "sourceTitle": "Critical third-party policy turns technology concentration into a systemic resilience question",
-            "organisation": "FCA",
-            "publishedDate": "2024-11-12",
+            "sourceTitle": "Temporary disruption to some DWP online services",
+            "organisation": "Department for Work and Pensions",
+            "publishedDate": "2026-11-27",
             "sourceType": "regulator",
-            "significance": "Supports the signal by linking FCA evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.fca.org.uk/publications/policy-statements/ps24-16-operational-resilience-critical-third-parties-uk-financial-sector",
-            "accessedDate": "2026-07-09"
+            "significance": "On 4 December the department reported phased restoration after an AI-enabled cyberattack and said some backend credentials were accessed. This is a public-sector incident; its recovery sequence offers a control comparison rather than evidence of an attack on a bank.",
+            "sourceUrl": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+            "accessedDate": "2026-12-06",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-06",
+              "reason": "The government page gives the original 27 November publication date and a 4 December recovery update."
+            }
           }
         }
       ]
@@ -1112,8 +1022,27 @@
       "id": "data",
       "route": "/signals/data/",
       "title": "Lineage, reporting, privacy, and evidence integrity.",
-      "stillMaterialReviewedAt": "2026-10-04",
+      "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "APRA proposes a formal register for material providers",
+          "url": "https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information",
+          "source": "Primary / Australian Prudential Regulation Authority / 2026-12-03",
+          "evidence": {
+            "sourceTitle": "Consultation on a new reporting standard to streamline the collection of information on material service provider and critical operations | APRA",
+            "organisation": "Australian Prudential Regulation Authority",
+            "publishedDate": "2026-12-03",
+            "sourceType": "regulator",
+            "significance": "APRA proposes a cross-industry reporting standard for material service providers and critical operations, with comments due 26 February 2027. The proposed commencement and first submission dates are not yet final requirements.",
+            "sourceUrl": "https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information",
+            "accessedDate": "2026-12-06",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-06",
+              "reason": "The linked original publication and its date were checked for the stated claim on 6 December 2026."
+            }
+          }
+        },
         {
           "title": "Consumer-facing AI agents extend data-protection responsibilities",
           "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities",
@@ -1184,40 +1113,9 @@
               "reason": "CNIL's primary page displays 8 October 2026 beneath the title. Its page date was checked directly. Rechecked against the linked primary source on 15 November 2026."
             }
           }
-        },
-        {
-          "title": "Irish DPC orders DPIAs and controls after children’s paper-record failings",
-          "url": "https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-publishes-final-decision-following-inquiry-childrens-health-ireland-chi",
-          "source": "Primary / Data Protection Commission Ireland / 2026-10-01",
-          "evidence": {
-            "sourceTitle": "Data Protection Commission Publishes Final Decision Following Inquiry into the Children’s Health Ireland (‘CHI’)",
-            "organisation": "Data Protection Commission Ireland",
-            "publishedDate": "2026-10-01",
-            "sourceType": "regulator",
-            "significance": "The DPC published notice of its final decision on 1 October; the decision was notified to CHI on 10 September. It reprimanded CHI at Tallaght, ordered two DPIAs finalised and sent within four weeks, and required implementation of their identified measures. The full written decision will follow.",
-            "sourceUrl": "https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-publishes-final-decision-following-inquiry-childrens-health-ireland-chi",
-            "accessedDate": "2026-10-04"
-          }
         }
       ],
       "stillMaterial": [
-        {
-          "rank": 7,
-          "title": "Bank of England's Statistics Taxonomy v1.3.1 update retires the Statistical Utility tool firms relied on for XBRL filings",
-          "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-05",
-          "source": "Primary / Bank of England / 2026-06-03",
-          "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant data control anchor; no stronger fresh source cleared this week's editorial threshold.",
-          "evidence": {
-            "sourceTitle": "Bank of England's Statistics Taxonomy v1.3.1 update retires the Statistical Utility tool firms relied on for XBRL filings",
-            "organisation": "Bank of England",
-            "publishedDate": "2026-06-03",
-            "sourceType": "regulator",
-            "significance": "Supports the signal by linking Bank of England evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-05",
-            "accessedDate": "2026-07-09"
-          }
-        },
         {
           "rank": 9,
           "title": "Surveillance data needs completeness and explainability before alerts can be trusted",
@@ -1257,6 +1155,21 @@
             }
           },
           "stillMaterialReviewedAt": "2026-11-29"
+        },
+        {
+          "title": "Irish DPC orders DPIAs and controls after children’s paper-record failings",
+          "url": "https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-publishes-final-decision-following-inquiry-childrens-health-ireland-chi",
+          "source": "Primary / Data Protection Commission Ireland / 2026-10-01",
+          "evidence": {
+            "sourceTitle": "Data Protection Commission Publishes Final Decision Following Inquiry into the Children’s Health Ireland (‘CHI’)",
+            "organisation": "Data Protection Commission Ireland",
+            "publishedDate": "2026-10-01",
+            "sourceType": "regulator",
+            "significance": "The DPC published notice of its final decision on 1 October; the decision was notified to CHI on 10 September. It reprimanded CHI at Tallaght, ordered two DPIAs finalised and sent within four weeks, and required implementation of their identified measures. The full written decision will follow.",
+            "sourceUrl": "https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-publishes-final-decision-following-inquiry-childrens-health-ireland-chi",
+            "accessedDate": "2026-10-04"
+          },
+          "stillMaterialReviewedAt": "2026-12-06"
         }
       ]
     }

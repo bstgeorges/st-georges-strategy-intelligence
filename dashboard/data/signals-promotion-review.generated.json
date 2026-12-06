@@ -1,8 +1,8 @@
 {
   "version": "2026-08-14",
   "reviewStatus": "pending",
-  "candidateGeneratedAt": "2026-12-06T14:09:10.586Z",
-  "preparedAt": "2026-12-06T14:09:27.147Z",
+  "candidateGeneratedAt": "2026-12-06T21:02:04.165Z",
+  "preparedAt": "2026-12-06T21:02:37.604Z",
   "instructions": "Start with topic-readiness, decision-type groups and diversity controls, then review the proposed candidates by theme. Resilience is a materiality gate, not a quota: never promote a weak item merely to fill coverage. Copy approved URLs into signals-promotion-shortlist.json, add editorial rationales, set reviewStatus to approved, and preserve candidateGeneratedAt exactly.",
   "criteria": [
     "materiality",
@@ -18,45 +18,19 @@
   ],
   "editorial": {
     "decisionTypeCounts": {
-      "rule-change": 5,
+      "rule-change": 3,
       "enforcement": 1,
       "active-threat": 4,
       "outage": 3,
       "research": 3,
-      "context": 72
+      "context": 69
     },
     "decisionTypeGroups": [
       {
         "id": "rule-change",
         "label": "rule change",
-        "candidateCount": 5,
+        "candidateCount": 3,
         "candidates": [
-          {
-            "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
-            "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
-            "sourceName": "US Commodity Futures Trading Commission",
-            "sourceOwner": "cftc",
-            "publishedAt": "2026-12-03T13:57:18.000Z",
-            "relevanceScore": 79,
-            "decisionType": "rule-change",
-            "region": "US",
-            "topics": [
-              "market-structure"
-            ]
-          },
-          {
-            "title": "Consultation on a new reporting standard to streamline the collection of information on material service provider and critical operations | APRA",
-            "url": "https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information",
-            "sourceName": "Australian Prudential Regulation Authority",
-            "sourceOwner": "apra",
-            "publishedAt": "2026-12-03T00:00:00.000Z",
-            "relevanceScore": 78,
-            "decisionType": "rule-change",
-            "region": "Global/other",
-            "topics": [
-              "data"
-            ]
-          },
           {
             "title": "Retirement Reporting Framework: Response to final consultation and release of final reporting standards and supporting guidance | APRA",
             "url": "https://www.apra.gov.au/news-and-publications/retirement-reporting-framework-response-final-consultation-and-release-final",
@@ -275,7 +249,7 @@
       {
         "id": "context",
         "label": "context",
-        "candidateCount": 72,
+        "candidateCount": 69,
         "candidates": [
           {
             "title": "La CNMV aprueba la Circular que simplifica la normativa de gestoras de fondos y empresas de servicios de inversión",
@@ -283,7 +257,7 @@
             "sourceName": "Comisión Nacional del Mercado de Valores",
             "sourceOwner": "spain-cnmv",
             "publishedAt": "2026-12-05T08:22:00.000Z",
-            "relevanceScore": 98,
+            "relevanceScore": 97,
             "decisionType": "context",
             "region": "UK/EMEA",
             "topics": [
@@ -309,7 +283,7 @@
             "sourceName": "Rapid7 Research",
             "sourceOwner": "rapid7",
             "publishedAt": "2026-12-03T15:23:40.000Z",
-            "relevanceScore": 95,
+            "relevanceScore": 94,
             "decisionType": "context",
             "region": "Global/other",
             "topics": [
@@ -335,7 +309,7 @@
             "sourceName": "Rapid7 Research",
             "sourceOwner": "rapid7",
             "publishedAt": "2026-12-02T14:31:13.000Z",
-            "relevanceScore": 93,
+            "relevanceScore": 92,
             "decisionType": "context",
             "region": "Global/other",
             "topics": [
@@ -374,7 +348,7 @@
             "sourceName": "Autorité des marchés financiers",
             "sourceOwner": "fr-amf",
             "publishedAt": "2026-12-02T08:26:16.000Z",
-            "relevanceScore": 92,
+            "relevanceScore": 91,
             "decisionType": "context",
             "region": "UK/EMEA",
             "topics": [
@@ -395,12 +369,12 @@
             ]
           },
           {
-            "title": "Threat actors use AI-assisted framework to target Linux systems",
-            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
-            "sourceName": "Microsoft Security Blog",
-            "sourceOwner": "microsoft-security",
-            "publishedAt": "2026-12-01T22:34:57.000Z",
-            "relevanceScore": 91,
+            "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+            "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks",
+            "sourceName": "Palo Alto Networks Unit 42",
+            "sourceOwner": "paloalto-unit42",
+            "publishedAt": "2026-11-30T22:00:04.000Z",
+            "relevanceScore": 89,
             "decisionType": "context",
             "region": "Global/other",
             "topics": [
@@ -411,95 +385,95 @@
       }
     ],
     "diversity": {
-      "candidateRows": 97,
-      "uniqueCandidateEvents": 88,
+      "candidateRows": 92,
+      "uniqueCandidateEvents": 83,
       "crossThemeDuplicatesCollapsed": 9,
       "sourceOwnerConcentration": [
         {
           "sourceOwner": "fr-amf",
           "sourceName": "Autorité des marchés financiers",
           "count": 6,
-          "share": 6.8
-        },
-        {
-          "sourceOwner": "anthropic",
-          "sourceName": "Anthropic",
-          "count": 5,
-          "share": 5.7
-        },
-        {
-          "sourceOwner": "apra",
-          "sourceName": "Australian Prudential Regulation Authority",
-          "count": 5,
-          "share": 5.7
+          "share": 7.2
         },
         {
           "sourceOwner": "github-status",
           "sourceName": "GitHub Status",
           "count": 5,
-          "share": 5.7
+          "share": 6
         },
         {
           "sourceOwner": "nvidia",
           "sourceName": "NVIDIA Newsroom",
           "count": 5,
-          "share": 5.7
+          "share": 6
         },
         {
           "sourceOwner": "rapid7",
           "sourceName": "Rapid7 Research",
           "count": 5,
-          "share": 5.7
+          "share": 6
         },
         {
-          "sourceOwner": "sec",
-          "sourceName": "US Securities and Exchange Commission",
-          "count": 5,
-          "share": 5.7
+          "sourceOwner": "apra",
+          "sourceName": "Australian Prudential Regulation Authority",
+          "count": 4,
+          "share": 4.8
         },
         {
           "sourceOwner": "fr-cnil",
           "sourceName": "Commission nationale de l'informatique et des libertés",
           "count": 4,
-          "share": 4.5
+          "share": 4.8
+        },
+        {
+          "sourceOwner": "mistral-ai",
+          "sourceName": "Mistral AI",
+          "count": 4,
+          "share": 4.8
+        },
+        {
+          "sourceOwner": "paloalto-unit42",
+          "sourceName": "Palo Alto Networks Unit 42",
+          "count": 4,
+          "share": 4.8
         }
       ],
       "sourceOwnerConcentrationWarning": "",
       "regionalBalance": [
         {
           "region": "UK/EMEA",
-          "count": 27,
-          "share": 30.7
+          "count": 28,
+          "share": 33.7
         },
         {
           "region": "US",
-          "count": 11,
-          "share": 12.5
+          "count": 9,
+          "share": 10.8
         },
         {
           "region": "Global/other",
-          "count": 50,
-          "share": 56.8
+          "count": 46,
+          "share": 55.4
         }
       ],
       "newVersusContinuing": {
-        "newCandidateEvents": 88,
+        "newCandidateEvents": 83,
         "alreadyPublishedCandidates": 0,
-        "continuingPublishedEvents": 29,
+        "continuingPublishedEvents": 24,
         "currentEditionTop5Events": 38
       }
     },
     "topicReadiness": [
       {
         "id": "ai",
-        "candidateCount": 19,
+        "candidateCount": 17,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
       },
       {
         "id": "market-structure",
-        "candidateCount": 14,
+        "candidateCount": 13,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -520,7 +494,7 @@
       },
       {
         "id": "financial-crime",
-        "candidateCount": 7,
+        "candidateCount": 6,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -541,7 +515,7 @@
       },
       {
         "id": "data",
-        "candidateCount": 16,
+        "candidateCount": 15,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -1395,7 +1369,7 @@
           "sourceId": "daily-intelligence-ledger",
           "sourceRegistryId": "",
           "status": "quiet",
-          "consecutiveIssueRuns": 3,
+          "consecutiveIssueRuns": 4,
           "monitoring": "standard",
           "action": "investigate",
           "detail": "no-approved-items"
@@ -1404,7 +1378,7 @@
           "sourceId": "weekly-ai-risk-feed",
           "sourceRegistryId": "",
           "status": "quiet",
-          "consecutiveIssueRuns": 8,
+          "consecutiveIssueRuns": 9,
           "monitoring": "standard",
           "action": "investigate",
           "detail": "no-approved-items"
@@ -1417,7 +1391,7 @@
       "id": "ai",
       "readiness": {
         "id": "ai",
-        "candidateCount": 19,
+        "candidateCount": 17,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -1434,7 +1408,7 @@
           "sourceCategory": "ai-infrastructure",
           "publishedAt": "2026-12-03T16:00:33.000Z",
           "dateSource": "feed",
-          "relevanceScore": 80,
+          "relevanceScore": 79,
           "decisionType": "context",
           "riskAreas": [
             "ai-and-models",
@@ -1445,28 +1419,6 @@
             "infrastructure"
           ],
           "whyCandidate": "Pulled from NVIDIA Newsroom via rss ingestion and matched the topic rules."
-        },
-        {
-          "title": "Containing AI agents with honeytokens",
-          "url": "https://www.anthropic.com/research/honeytokens",
-          "sourceName": "Anthropic",
-          "sourceOwner": "anthropic",
-          "sourceTier": "primary",
-          "sourceCategory": "ai",
-          "publishedAt": "2026-12-03T00:00:00.000Z",
-          "dateSource": "page-published",
-          "relevanceScore": 78,
-          "decisionType": "context",
-          "riskAreas": [
-            "ai-and-models"
-          ],
-          "tags": [
-            "model-releases",
-            "agents",
-            "enterprise-ai",
-            "safety"
-          ],
-          "whyCandidate": "Pulled from Anthropic via sitemap ingestion and matched the topic rules."
         },
         {
           "title": "Google Antigravity: Agentic Scientific Literature Workflows — Google DeepMind",
@@ -1491,15 +1443,37 @@
           "whyCandidate": "Pulled from Google DeepMind via sitemap ingestion and matched the topic rules."
         },
         {
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "sourceName": "OpenAI",
+          "sourceOwner": "openai",
+          "sourceTier": "primary",
+          "sourceCategory": "ai",
+          "publishedAt": "2026-12-04T16:00:00.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 66,
+          "decisionType": "context",
+          "riskAreas": [
+            "ai-and-models"
+          ],
+          "tags": [
+            "model-releases",
+            "agents",
+            "enterprise-ai",
+            "safety"
+          ],
+          "whyCandidate": "Pulled from OpenAI via rss ingestion and matched the topic rules."
+        },
+        {
+          "title": "Measuring model capabilities for pacing the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
           "sourceName": "Anthropic",
           "sourceOwner": "anthropic",
           "sourceTier": "primary",
           "sourceCategory": "ai",
-          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
           "dateSource": "page-published",
-          "relevanceScore": 67,
+          "relevanceScore": 65,
           "decisionType": "context",
           "riskAreas": [
             "ai-and-models"
@@ -1513,26 +1487,25 @@
           "whyCandidate": "Pulled from Anthropic via sitemap ingestion and matched the topic rules."
         },
         {
-          "title": "Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "sourceName": "OpenAI",
-          "sourceOwner": "openai",
+          "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+          "sourceName": "NVIDIA Newsroom",
+          "sourceOwner": "nvidia",
           "sourceTier": "primary",
-          "sourceCategory": "ai",
-          "publishedAt": "2026-12-04T16:00:00.000Z",
+          "sourceCategory": "ai-infrastructure",
+          "publishedAt": "2026-12-03T23:53:06.000Z",
           "dateSource": "feed",
-          "relevanceScore": 67,
+          "relevanceScore": 65,
           "decisionType": "context",
           "riskAreas": [
-            "ai-and-models"
+            "ai-and-models",
+            "digital-resilience"
           ],
           "tags": [
-            "model-releases",
-            "agents",
-            "enterprise-ai",
-            "safety"
+            "ai",
+            "infrastructure"
           ],
-          "whyCandidate": "Pulled from OpenAI via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from NVIDIA Newsroom via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -1540,7 +1513,7 @@
       "id": "market-structure",
       "readiness": {
         "id": "market-structure",
-        "candidateCount": 14,
+        "candidateCount": 13,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -1557,7 +1530,7 @@
           "sourceCategory": "markets",
           "publishedAt": "2026-12-05T08:22:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 98,
+          "relevanceScore": 97,
           "decisionType": "context",
           "riskAreas": [
             "market-plumbing",
@@ -1581,7 +1554,7 @@
           "sourceCategory": "markets",
           "publishedAt": "2026-12-02T08:26:16.000Z",
           "dateSource": "feed",
-          "relevanceScore": 92,
+          "relevanceScore": 91,
           "decisionType": "context",
           "riskAreas": [
             "market-plumbing",
@@ -1605,7 +1578,7 @@
           "sourceCategory": "markets",
           "publishedAt": "2026-12-04T07:31:40.000Z",
           "dateSource": "feed",
-          "relevanceScore": 81,
+          "relevanceScore": 80,
           "decisionType": "context",
           "riskAreas": [
             "market-plumbing",
@@ -1619,30 +1592,6 @@
             "france"
           ],
           "whyCandidate": "Pulled from Autorité des marchés financiers via rss ingestion and matched the topic rules."
-        },
-        {
-          "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
-          "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
-          "sourceName": "US Commodity Futures Trading Commission",
-          "sourceOwner": "cftc",
-          "sourceTier": "primary",
-          "sourceCategory": "markets",
-          "publishedAt": "2026-12-03T13:57:18.000Z",
-          "dateSource": "feed",
-          "relevanceScore": 79,
-          "decisionType": "rule-change",
-          "riskAreas": [
-            "market-plumbing",
-            "crime-and-sanctions"
-          ],
-          "tags": [
-            "derivatives",
-            "clearing",
-            "market-conduct",
-            "enforcement",
-            "us"
-          ],
-          "whyCandidate": "Pulled from US Commodity Futures Trading Commission via rss ingestion and matched the topic rules."
         },
         {
           "title": "Décision relative à des modifications des règles de négociation du chapitre 4 du Livre I du marché réglementé au comptant opéré par Euronext Paris SA et des systèmes multilatéraux de négociation Euronext Access et Euronext Growth, en vue d'introduire u...",
@@ -1667,6 +1616,30 @@
             "france"
           ],
           "whyCandidate": "Pulled from Autorité des marchés financiers via rss ingestion and matched the topic rules."
+        },
+        {
+          "title": "Interest rate of fourth interest payment for series of retail infrastructure bonds due 2027",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261203-6",
+          "sourceName": "Hong Kong Monetary Authority",
+          "sourceOwner": "hkma",
+          "sourceTier": "primary",
+          "sourceCategory": "regulation",
+          "publishedAt": "2026-12-02T16:00:00.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 77,
+          "decisionType": "context",
+          "riskAreas": [
+            "market-plumbing",
+            "digital-resilience",
+            "crime-and-sanctions"
+          ],
+          "tags": [
+            "banking-supervision",
+            "payments",
+            "operational-resilience",
+            "hong-kong"
+          ],
+          "whyCandidate": "Pulled from Hong Kong Monetary Authority via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -1682,28 +1655,6 @@
       "selectedUrls": [],
       "editorialRationale": "",
       "proposedCandidates": [
-        {
-          "title": "Incident with Actions",
-          "url": "https://www.githubstatus.com/incidents/v78mpshn6902",
-          "sourceName": "GitHub Status",
-          "sourceOwner": "github-status",
-          "sourceTier": "primary",
-          "sourceCategory": "technology",
-          "publishedAt": "2026-12-04T02:30:11.000Z",
-          "dateSource": "feed",
-          "relevanceScore": 85,
-          "decisionType": "context",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "developer-platform",
-            "provider-incident",
-            "dependency",
-            "service-disruption"
-          ],
-          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
         {
           "title": "Disruption with some GitHub services",
           "url": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
@@ -1727,15 +1678,15 @@
           "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
         },
         {
-          "title": "Incident with Webhooks and Actions",
-          "url": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+          "title": "Incident with Actions",
+          "url": "https://www.githubstatus.com/incidents/v78mpshn6902",
           "sourceName": "GitHub Status",
           "sourceOwner": "github-status",
           "sourceTier": "primary",
           "sourceCategory": "technology",
-          "publishedAt": "2026-12-02T20:51:24.000Z",
+          "publishedAt": "2026-12-04T02:30:11.000Z",
           "dateSource": "feed",
-          "relevanceScore": 80,
+          "relevanceScore": 84,
           "decisionType": "context",
           "riskAreas": [
             "digital-resilience"
@@ -1779,7 +1730,29 @@
           "sourceCategory": "technology",
           "publishedAt": "2026-11-25T16:52:16.000Z",
           "dateSource": "feed",
-          "relevanceScore": 66,
+          "relevanceScore": 65,
+          "decisionType": "context",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "developer-platform",
+            "provider-incident",
+            "dependency",
+            "service-disruption"
+          ],
+          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
+        },
+        {
+          "title": "Degraded Availability for MAI Code 2 in Copilot",
+          "url": "https://www.githubstatus.com/incidents/d56dzxzzlw0b",
+          "sourceName": "GitHub Status",
+          "sourceOwner": "github-status",
+          "sourceTier": "primary",
+          "sourceCategory": "technology",
+          "publishedAt": "2026-11-24T14:14:05.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 63,
           "decisionType": "context",
           "riskAreas": [
             "digital-resilience"
@@ -1861,7 +1834,7 @@
           "sourceCategory": "cyber",
           "publishedAt": "2026-11-25T17:50:39.000Z",
           "dateSource": "feed",
-          "relevanceScore": 64,
+          "relevanceScore": 63,
           "decisionType": "context",
           "riskAreas": [
             "cyber-security",
@@ -1927,7 +1900,7 @@
       "id": "financial-crime",
       "readiness": {
         "id": "financial-crime",
-        "candidateCount": 7,
+        "candidateCount": 6,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -1935,31 +1908,6 @@
       "selectedUrls": [],
       "editorialRationale": "",
       "proposedCandidates": [
-        {
-          "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-          "sourceName": "US Securities and Exchange Commission",
-          "sourceOwner": "sec",
-          "sourceTier": "primary",
-          "sourceCategory": "markets",
-          "publishedAt": "2026-12-04T11:47:02.000Z",
-          "dateSource": "feed",
-          "relevanceScore": 81,
-          "decisionType": "context",
-          "riskAreas": [
-            "market-plumbing",
-            "crime-and-sanctions",
-            "board-accountability"
-          ],
-          "tags": [
-            "markets",
-            "enforcement",
-            "disclosure",
-            "crypto",
-            "us"
-          ],
-          "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
-        },
         {
           "title": "HKMA, SFC, IA and MPFA Urge Public to Guard Against Scams and Frauds Following Data Breaches",
           "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3",
@@ -1969,7 +1917,7 @@
           "sourceCategory": "regulation",
           "publishedAt": "2026-12-01T16:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 76,
+          "relevanceScore": 75,
           "decisionType": "context",
           "riskAreas": [
             "market-plumbing",
@@ -2053,6 +2001,31 @@
             "uk"
           ],
           "whyCandidate": "Pulled from UK Office of Financial Sanctions Implementation via atom ingestion and matched the topic rules."
+        },
+        {
+          "title": "CFTC Secures Court Order Directing Texas Man and His Company to Pay Over $13 Million in Commodities Fraud",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9320-26",
+          "sourceName": "US Commodity Futures Trading Commission",
+          "sourceOwner": "cftc",
+          "sourceTier": "primary",
+          "sourceCategory": "markets",
+          "publishedAt": "2026-11-03T16:26:00.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 55,
+          "decisionType": "context",
+          "riskAreas": [
+            "market-plumbing",
+            "crime-and-sanctions",
+            "board-accountability"
+          ],
+          "tags": [
+            "derivatives",
+            "market-conduct",
+            "enforcement",
+            "recordkeeping",
+            "us"
+          ],
+          "whyCandidate": "Pulled from US Commodity Futures Trading Commission via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -2099,7 +2072,7 @@
           "sourceCategory": "cyber",
           "publishedAt": "2026-12-03T15:23:40.000Z",
           "dateSource": "feed",
-          "relevanceScore": 95,
+          "relevanceScore": 94,
           "decisionType": "context",
           "riskAreas": [
             "cyber-security",
@@ -2142,7 +2115,7 @@
           "sourceCategory": "cyber",
           "publishedAt": "2026-12-02T14:31:13.000Z",
           "dateSource": "feed",
-          "relevanceScore": 93,
+          "relevanceScore": 92,
           "decisionType": "context",
           "riskAreas": [
             "cyber-security",
@@ -2190,28 +2163,6 @@
       "editorialRationale": "",
       "proposedCandidates": [
         {
-          "title": "Incident with Actions",
-          "url": "https://www.githubstatus.com/incidents/v78mpshn6902",
-          "sourceName": "GitHub Status",
-          "sourceOwner": "github-status",
-          "sourceTier": "primary",
-          "sourceCategory": "technology",
-          "publishedAt": "2026-12-04T02:30:11.000Z",
-          "dateSource": "feed",
-          "relevanceScore": 85,
-          "decisionType": "context",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "developer-platform",
-            "provider-incident",
-            "dependency",
-            "service-disruption"
-          ],
-          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
           "title": "Disruption with some GitHub services",
           "url": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
           "sourceName": "GitHub Status",
@@ -2234,15 +2185,15 @@
           "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
         },
         {
-          "title": "Incident with Webhooks and Actions",
-          "url": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+          "title": "Incident with Actions",
+          "url": "https://www.githubstatus.com/incidents/v78mpshn6902",
           "sourceName": "GitHub Status",
           "sourceOwner": "github-status",
           "sourceTier": "primary",
           "sourceCategory": "technology",
-          "publishedAt": "2026-12-02T20:51:24.000Z",
+          "publishedAt": "2026-12-04T02:30:11.000Z",
           "dateSource": "feed",
-          "relevanceScore": 80,
+          "relevanceScore": 84,
           "decisionType": "context",
           "riskAreas": [
             "digital-resilience"
@@ -2286,7 +2237,7 @@
           "sourceCategory": "prudential",
           "publishedAt": "2026-11-26T15:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 66,
+          "relevanceScore": 65,
           "decisionType": "context",
           "riskAreas": [
             "market-plumbing",
@@ -2300,6 +2251,28 @@
             "uk"
           ],
           "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
+        },
+        {
+          "title": "Investigating degraded experiences across GitHub products",
+          "url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
+          "sourceName": "GitHub Status",
+          "sourceOwner": "github-status",
+          "sourceTier": "primary",
+          "sourceCategory": "technology",
+          "publishedAt": "2026-11-25T16:52:16.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 65,
+          "decisionType": "context",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "developer-platform",
+            "provider-incident",
+            "dependency",
+            "service-disruption"
+          ],
+          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -2307,7 +2280,7 @@
       "id": "data",
       "readiness": {
         "id": "data",
-        "candidateCount": 16,
+        "candidateCount": 15,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -2370,7 +2343,7 @@
           "sourceCategory": "markets",
           "publishedAt": "2026-12-04T07:31:40.000Z",
           "dateSource": "feed",
-          "relevanceScore": 81,
+          "relevanceScore": 80,
           "decisionType": "context",
           "riskAreas": [
             "market-plumbing",
@@ -2409,27 +2382,29 @@
           "whyCandidate": "Pulled from UK Information Commissioner's Office via sitemap ingestion and matched the topic rules."
         },
         {
-          "title": "Consultation on a new reporting standard to streamline the collection of information on material service provider and critical operations | APRA",
-          "url": "https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information",
-          "sourceName": "Australian Prudential Regulation Authority",
-          "sourceOwner": "apra",
+          "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+          "sourceName": "US Securities and Exchange Commission",
+          "sourceOwner": "sec",
           "sourceTier": "primary",
-          "sourceCategory": "prudential",
-          "publishedAt": "2026-12-03T00:00:00.000Z",
-          "dateSource": "page-published",
-          "relevanceScore": 78,
-          "decisionType": "rule-change",
+          "sourceCategory": "markets",
+          "publishedAt": "2026-12-01T21:00:52.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 75,
+          "decisionType": "context",
           "riskAreas": [
-            "digital-resilience",
+            "market-plumbing",
+            "crime-and-sanctions",
             "board-accountability"
           ],
           "tags": [
-            "prudential-supervision",
-            "operational-risk",
-            "reporting",
-            "australia"
+            "markets",
+            "enforcement",
+            "disclosure",
+            "crypto",
+            "us"
           ],
-          "whyCandidate": "Pulled from Australian Prudential Regulation Authority via sitemap ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
         }
       ]
     }

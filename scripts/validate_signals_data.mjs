@@ -131,6 +131,9 @@ function validateEvidence(row, rowLabel, failures) {
   if (!parseIsoDate(evidence.publishedDate)) {
     fail(`${rowLabel} evidence.publishedDate must be YYYY-MM-DD.`, failures);
   }
+  if (evidence.updatedDate && (!parseIsoDate(evidence.updatedDate) || evidence.updatedDate < evidence.publishedDate || evidence.updatedDate > evidence.accessedDate)) {
+    fail(`${rowLabel} evidence.updatedDate must be a valid date between publication and source review.`, failures);
+  }
   if (evidence.accessedDate && !parseIsoDate(evidence.accessedDate)) {
     fail(`${rowLabel} evidence.accessedDate must be YYYY-MM-DD when present.`, failures);
   }

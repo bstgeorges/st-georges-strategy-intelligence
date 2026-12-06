@@ -231,21 +231,6 @@ function wrapMobileNavigation(navigation) {
         </details>`;
 }
 
-function buildSubscribeSection() {
-  return `<section id="subscribe" class="band subscribe-band" aria-label="Subscribe">
-        <div class="subscribe-inner">
-          <p class="eyebrow">The Virtual Officer · from St Georges Strategy</p>
-          <h2>Get the brief before it's on the site</h2>
-          <p class="dek">One email a week. The so-what, the Top 5, and the board question — nothing else.</p>
-          <div class="subscribe-embed">
-            <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="d75a8e0a-2d7c-467f-87c1-a2e3a86d4ba1"></script>
-          </div>
-          <p class="subscribe-fallback">If the form is blocked on your network, <a href="mailto:ben@stgeorgesstrategy.com?subject=Subscribe%20to%20The%20Virtual%20Officer">email Ben to subscribe</a>.</p>
-        </div>
-      </section>
-      <!-- subscribe-marker:end -->`;
-}
-
 function normaliseFontReferences(out) {
   for (const file of listFiles(out, ".html")) {
     let html = read(file);
@@ -333,39 +318,6 @@ function normaliseArchiveMetadata(out) {
       } else {
         html = html.replace("</head>", '    <meta name="robots" content="noindex,follow">\n  </head>');
       }
-    }
-    write(file, html);
-  }
-}
-
-// Injects the canonical subscribe section on the routes it belongs on, keyed off
-// a marker comment so re-running the build never duplicates it and a content
-// redraft can never silently drop it.
-const SUBSCRIBE_ROUTES = ["/", "/brief/"];
-
-function enforceSubscribeSection(out) {
-  const markerRegex = /<section\b(?=[^>]*\bclass="band subscribe-band")[^>]*>[\s\S]*?<!-- subscribe-marker:end -->/;
-  const footerRegex = /(<footer class="footer">)/;
-  const files = new Set();
-  for (const [route, relative] of routes) {
-    if (!SUBSCRIBE_ROUTES.includes(route)) continue;
-    files.add(routeFile(out, relative));
-  }
-  for (const file of listFiles(path.join(out, "deep-dives"), ".html")) files.add(file);
-  for (const file of listFiles(path.join(out, "brief"), ".html")) {
-    const relative = path.relative(path.join(out, "brief"), file).split(path.sep).join("/");
-    if (/^\d{4}-\d{2}-\d{2}\/index\.html$/.test(relative)) files.add(file);
-  }
-  for (const file of files) {
-    if (!fs.existsSync(file)) continue;
-    let html = read(file);
-    const section = buildSubscribeSection();
-    if (markerRegex.test(html)) {
-      html = html.replace(markerRegex, section);
-    } else if (footerRegex.test(html)) {
-      html = html.replace(footerRegex, `${section}\n    $1`);
-    } else {
-      continue;
     }
     write(file, html);
   }
@@ -2883,7 +2835,8 @@ function sourceLabel(row) {
   const label = String(row.source || "");
   const kind = label.split("/")[0]?.trim() || "Source";
   const date = row.evidence?.publishedDate || sourceDate(label);
-  return [kind, sourceOrganisation(row), date].filter(Boolean).join(" / ");
+  const updated = row.evidence?.updatedDate;
+  return [kind, sourceOrganisation(row), date, updated ? `Updated ${updated}` : ""].filter(Boolean).join(" / ");
 }
 
 function sourceTypeLabel(row) {
@@ -2892,6 +2845,8 @@ function sourceTypeLabel(row) {
 }
 
 function signalStatus(row, edition) {
+  const updated = row.evidence?.updatedDate;
+  if (updated && updated <= edition && (Date.parse(`${edition}T00:00:00Z`) - Date.parse(`${updated}T00:00:00Z`)) / 86400000 <= 7) return "Updated this week";
   const date = sourceDate(row.source);
   if (!date) return "Continuing priority";
   const ageDays = Math.floor((Date.parse(`${edition}T00:00:00Z`) - Date.parse(`${date}T00:00:00Z`)) / 86400000);
@@ -2909,10 +2864,9 @@ function renderTopicPagesFromSignals(out, signalsData) {
     let html = read(file);
     const shortlistCount = topic.top5.length;
     const top5Html = [...topic.top5]
-      .sort((left, right) => String(right.evidence?.publishedDate || "").localeCompare(String(left.evidence?.publishedDate || "")))
       .map((row, index) => {
         const rank = String(index + 1).padStart(2, "0");
-        return `<li${index === 0 ? ' class="signal-lead"' : ""}><span class="signal-rank">${rank}</span><div class="signal-current-copy"><span class="signal-status">${escapeHtml(signalStatus(row, signalsData.edition))}</span><a href="${escapeHtml(row.url)}">${escapeHtml(row.title)}</a><span class="top-source">${escapeHtml(sourceLabel(row))} <span class="source-tier source-tier-primary">${escapeHtml(sourceTypeLabel(row))}</span></span></div></li>`;
+        return `<li id="signal-${index + 1}"${index === 0 ? ' class="signal-lead"' : ""}><span class="signal-rank">${rank}</span><div class="signal-current-copy"><span class="signal-status">${escapeHtml(signalStatus(row, signalsData.edition))}</span><a href="${escapeHtml(row.url)}">${escapeHtml(row.title)}</a><span class="top-source">${escapeHtml(sourceLabel(row))} <span class="source-tier source-tier-primary">${escapeHtml(sourceTypeLabel(row))}</span></span></div></li>`;
       })
       .join("\n              ");
     const stillMaterialRows = getStillMaterialRows(topic);
@@ -3027,9 +2981,7 @@ function renderSignalDecisionFramework(out, signalsData) {
 function renderSignalsHubFromData(out, signalsData, editionRecord) {
   const file = path.join(out, "signals", "index.html");
   let html = read(file);
-  const primarySourceUrls = new Map(
-    signalsData.topics.map((topic) => [topic.id, topic.top5?.[0]?.url || ""]),
-  );
+  const leadRows = new Map(signalsData.topics.map((topic) => [topic.id, topic.top5?.[0] || {}]));
   const topicCards = signalsData.topics
     .map((topic) => {
       const lead = topic.top5?.[0] || {};
@@ -3041,8 +2993,9 @@ function renderSignalsHubFromData(out, signalsData, editionRecord) {
   const weeklyRows = (editionRecord?.topSignals || [])
     .map((signal, index) => {
       const rank = String(index + 1).padStart(2, "0");
-      const primarySourceUrl = primarySourceUrls.get(signal.topic) || `/signals/${signal.topic}/`;
-      return `<li><span class="rank">${rank}</span><a href="${escapeHtml(primarySourceUrl)}"><h3>${escapeHtml(signal.title)}</h3></a><span class="meta">${escapeHtml(signal.label)}</span></li>`;
+      const lead = leadRows.get(signal.topic) || {};
+      const date = lead.evidence?.updatedDate ? `Updated ${lead.evidence.updatedDate}` : lead.evidence?.publishedDate || "";
+      return `<li><span class="rank">${rank}</span><a href="/signals/${escapeHtml(signal.topic)}/#signal-1"><h3>${escapeHtml(signal.title)}</h3></a><span class="meta">${escapeHtml([sourceOrganisation(lead), date].filter(Boolean).join(" · "))}</span><p class="signal-hub-why">${escapeHtml(signal.why)}</p></li>`;
     })
     .join("\n          ");
   const replacement = `<!-- publisher-lock:start:signals-editorial -->
@@ -3050,13 +3003,8 @@ function renderSignalsHubFromData(out, signalsData, editionRecord) {
         <div>
           <p class="eyebrow">Signals / ${escapeHtml(editionRecord?.editionNumber || "Current edition")} · ${escapeHtml(formatDateLong(signalsData.edition))}</p>
           <h1>What is moving now—and what still matters</h1>
-          <p class="dek">A weekly editorial view of the five developments with the greatest current weight, supported by a curated memory of signals that remain relevant over the following three to six months.</p>
+          <p class="dek">A weekly view of the five developments with the greatest current weight, with a curated memory of signals that still matter. <a href="/about/#editorial-method">Read the editorial method</a>.</p>
         </div>
-        <aside class="signals-window-note">
-          <span class="meta">How to read this edition</span>
-          <strong>Freshness first. Memory where it earns its place.</strong>
-          <p>Top 5 lists are curated for each edition. Still-material signals are unranked, carry their latest review date, and are removed when they no longer change a live leadership or control question.</p>
-        </aside>
       </section>
 
       <section class="band signals-weekly-pulse">
@@ -3260,7 +3208,6 @@ function generateHeaders(out) {
     "'self'",
     ...inlineScripts,
     "https://static.cloudflareinsights.com",
-    "https://subscribe-forms.beehiiv.com",
   ].join(" ");
   const styleSources = ["'self'", ...inlineStyles].join(" ");
   const datedBriefHeaders = listEditionDates(path.join(ARCHIVE_STORE, "brief"))
@@ -3272,7 +3219,7 @@ function generateHeaders(out) {
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
-  Content-Security-Policy: default-src 'self'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; object-src 'none'; frame-src https://embeds.beehiiv.com https://subscribe-forms.beehiiv.com; img-src 'self' https: data:; style-src ${styleSources}; font-src 'self' data:; script-src ${scriptSources}; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://subscribe-forms.beehiiv.com; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; object-src 'none'; frame-src 'none'; img-src 'self' https: data:; style-src ${styleSources}; font-src 'self' data:; script-src ${scriptSources}; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com; upgrade-insecure-requests
   Cache-Control: no-cache, max-age=0, s-maxage=0, must-revalidate
 
 /assets/*
@@ -3348,14 +3295,6 @@ function verifyBuild(out, edition, sitemapUrls, failures) {
     assert(canonical === expected, `${route} canonical should be ${expected}, got ${canonical}`, failures);
     assert(html.includes("Not investment, legal, compliance, or regulatory advice"), `${route} missing disclaimer`, failures);
     assert(/<meta name="x-sgs-release" content="[^"]+">/.test(html), `${route} missing generated release marker`, failures);
-  }
-
-  for (const [route, relative] of routes) {
-    if (!SUBSCRIBE_ROUTES.includes(route)) continue;
-    const file = routeFile(out, relative);
-    if (!fs.existsSync(file)) continue;
-    const html = read(file);
-    assert(html.includes('class="band subscribe-band"'), `${route} missing subscribe section`, failures);
   }
 
   assert(fs.existsSync(path.join(out, "archive", "brief", edition, "index.html")), "Weekly brief archive copy missing", failures);
@@ -3605,7 +3544,6 @@ async function main() {
   enforceCanonicalNav(options.out);
   ensureAboutFooterLink(options.out);
   injectSkipLinks(options.out);
-  enforceSubscribeSection(options.out);
   normaliseFontReferences(options.out);
   materializeOgImage(options.out);
   await generateContextualOgImages(options.out, editionRecord);

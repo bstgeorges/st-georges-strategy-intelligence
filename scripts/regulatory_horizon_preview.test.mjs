@@ -20,5 +20,7 @@ test("omits the comparison strip from a first Regulatory Horizon edition", () =>
   });
 
   assert.doesNotMatch(html, /Change since last review/);
-  assert.match(html, /The next decision windows/);
+  assert.match(html, /Official dates ahead/);
+  assert.match(html, /not a complete calendar/);
+  assert.match(html, /Example consultation/);
 });

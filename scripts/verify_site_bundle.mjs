@@ -163,7 +163,13 @@ function checkCurrentEditionAlignment(failures) {
   assert(JSON.stringify(hubTopSignals) === JSON.stringify(expectedTopSignals), "signals hub Top 5 should match current-edition.json", failures);
   assert(expectedTopSignalLinks.every(Boolean), "every current-edition Top 5 signal must resolve to a source URL", failures);
   assert(JSON.stringify(briefTopSignalLinks) === JSON.stringify(expectedTopSignalLinks), "brief Top 5 must link to each signal's primary source", failures);
-  assert(JSON.stringify(hubTopSignalLinks) === JSON.stringify(expectedTopSignalLinks), "signals hub Top 5 must link to each signal's primary source", failures);
+  assert(JSON.stringify(hubTopSignalLinks) === JSON.stringify(edition.topSignals.map((row) => `/signals/${row.topic}/#signal-1`)), "signals hub Top 5 must link to the matching topic signal", failures);
+  for (const signal of edition.topSignals) {
+    const topicPage = read(`signals/${signal.topic}/index.html`);
+    const firstSignal = (topicPage.match(/<li id="signal-1"[^>]*>([\s\S]*?)<\/li>/) || [])[1] || "";
+    const escapedTitle = signal.title.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+    assert(firstSignal.includes(escapedTitle), `${signal.topic} signal link must lead to the matching headline`, failures);
+  }
   assert(
     archive.includes(`latest ${edition.publicationDate}`),
     `archive should report canonical latest archive ${edition.publicationDate}`,
@@ -238,8 +244,8 @@ function checkCurrentEditionAlignment(failures) {
   }
   assert(about.includes("Coverage and cadence"), "About page should explain coverage and cadence", failures);
   assert(about.includes("Not proof of no activity"), "About page should explain quiet-theme meaning", failures);
-  assert(about.includes("Advisory conversations typically focus on AI governance"), "About page should explain the practical advisory conversation path", failures);
-  assert(home.includes('href="#subscribe">Get the weekly email</a>'), "homepage hero should offer a direct route to newsletter signup", failures);
+  assert(!/advisory conversations typically|discuss an advisory question/i.test(about), "About page must not solicit advisory work", failures);
+  assert(!home.includes("#subscribe"), "homepage must not link to a removed subscription form", failures);
   for (const [label, html] of [
     ["home", home],
     ["brief", brief],
@@ -428,18 +434,11 @@ function main() {
     const html = fs.readFileSync(file, "utf8");
     const relative = path.relative(SITE, file).split(path.sep).join("/");
     assert(!/fonts\.(?:googleapis|gstatic)\.com/i.test(html), `${relative} must not request Google Fonts`, failures);
-    const needsSubscribe = relative.startsWith("deep-dives/")
-      || relative === "brief/index.html"
-      || /^brief\/\d{4}-\d{2}-\d{2}\/index\.html$/.test(relative);
-    if (needsSubscribe) assert(html.includes('id="subscribe" class="band subscribe-band"'), `${relative} should offer the weekly email at the end of the read`, failures);
-    if (html.includes('class="band subscribe-band"')) {
-      assert(html.includes("If the form is blocked on your network") && html.includes("mailto:ben@stgeorgesstrategy.com?subject=Subscribe%20to%20The%20Virtual%20Officer"), `${relative} subscription must provide a direct email fallback`, failures);
-    }
+    assert(!/subscribe-forms\.beehiiv\.com|class="band subscribe-band"/i.test(html), `${relative} must not contain the removed subscription form`, failures);
   }
   const styles = read("styles.css");
   assert(styles.includes("@media print"), "stylesheet must provide an executive print treatment", failures);
   assert(styles.includes("--muted: #5e5849"), "muted text must meet the AA contrast target", failures);
-  assert(styles.includes("main + .subscribe-band + .footer"), "subscribe band must connect directly to the footer without a blank gap", failures);
   assert(styles.includes("clamp(196px, 18vh, 238px)"), "home hero must reserve space for its metrics strip", failures);
 
   const publicMarkdown = [];
@@ -541,11 +540,10 @@ function main() {
     assert(/href="\/about\/"/.test(footer), `${relative} footer must retain the About link after navigation was trimmed`, failures);
     assert(!page.includes('class="site-freshness"'), `${relative} should not include the internal publication freshness strip`, failures);
   }
-  assert(signalsHub.includes("news-research-radar"), "Signals hub missing news and research radar", failures);
   assert(signalsHub.includes("Top 5 for this edition") && !signalsHub.includes("Top 5 refreshed"), "Signals hub must describe the current Top 5 accurately", failures);
   assert(!signalsHub.includes("reviewed each edition"), "Signals hub must not claim stale retained rows were reviewed this edition", failures);
-  assert(signalsHub.includes("How we use evidence"), "Signals hub missing concise public source standard", failures);
-  assert(signalsHub.includes("/about/") && signalsHub.includes("Read the full editorial method"), "Signals hub should link to the full editorial method", failures);
+  assert(signalsHub.includes("/about/#editorial-method"), "Signals hub should link to the editorial method", failures);
+  assert(!signalsHub.includes("Follow a theme over time"), "Signals hub must not duplicate the topic grid", failures);
   assert(!/Financial Times|Wall Street Journal|POLITICO Pro|manual or licensed feed/.test(signalsHub), "Signals hub must not publish the internal source register", failures);
   assert(!/How to read the source trail|Signals by watch theme/.test(signalsHub), "Signals hub must not repeat source or Horizon framing", failures);
   assert(

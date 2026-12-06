@@ -55,6 +55,9 @@ export function simplifyBriefExperience(html) {
 export function simplifySignalsExperience(html) {
   return [
     "Source discipline",
+    "Source standard",
+    "Editorial filter",
+    "Topic archive",
     "Reg Horizon feed",
   ].reduce((result, eyebrow) => removeBandByEyebrow(result, eyebrow), html);
 }

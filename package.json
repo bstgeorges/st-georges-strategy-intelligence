@@ -69,6 +69,8 @@
     "verify:responsive": "node scripts/verify_responsive_pages.mjs",
     "verify:edition-freshness": "node scripts/verify_edition_freshness.mjs",
     "release:order": "node scripts/verify_weekly_release_order.mjs",
+    "editorial:seal": "node scripts/seal_weekly_editorial.mjs",
+    "editorial:test": "node --test scripts/editorial_lock.test.mjs",
     "release:readiness": "node scripts/verify_weekly_release_readiness.mjs",
     "verify:deployed-release": "node scripts/verify_deployed_release.mjs",
     "verify:legacy-routes": "node scripts/verify_legacy_routes.mjs",

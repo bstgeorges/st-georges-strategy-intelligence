@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { validateEditorialLock } from "./lib/editorial_lock.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CURRENT_EDITION = path.join(ROOT, "site/data/current-edition.json");
@@ -52,6 +53,11 @@ const failures = [];
 const assert = (condition, message) => {
   if (!condition) failures.push(message);
 };
+const lockPath = path.join(ROOT, "dashboard/data/editorial-lock.json");
+const editorialLock = fs.existsSync(lockPath) ? readJson(lockPath) : null;
+const briefSource = fs.readFileSync(path.join(ROOT, "site/brief/index.html"), "utf8");
+failures.push(...validateEditorialLock(editorialLock, edition, signals, briefSource));
+if (editorialLock?.reviewNotes && !fs.existsSync(path.join(ROOT, editorialLock.reviewNotes))) failures.push("Editorial review notes referenced by the lock are missing.");
 
 assert(/^\d{4}-\d{2}-\d{2}$/.test(options.asOf), "--as-of must use YYYY-MM-DD");
 assert(Number.isFinite(options.maxAgeDays) && options.maxAgeDays >= 1, "--max-age-days must be a positive number");

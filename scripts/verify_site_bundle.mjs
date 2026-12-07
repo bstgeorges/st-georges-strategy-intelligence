@@ -14,6 +14,7 @@ const routes = [
   ["brief", "brief/index.html", "https://stgeorgesstrategy.com/brief/"],
   ["signals", "signals/index.html", "https://stgeorgesstrategy.com/signals/"],
   ["regulatory-horizon", "regulatory-horizon/index.html", "https://stgeorgesstrategy.com/regulatory-horizon/"],
+  ["ai-regulatory-horizon", "regulatory-horizon/ai/index.html", "https://stgeorgesstrategy.com/regulatory-horizon/ai/"],
   ["signals-ai", "signals/ai/index.html", "https://stgeorgesstrategy.com/signals/ai/"],
   ["signals-resilience", "signals/resilience/index.html", "https://stgeorgesstrategy.com/signals/resilience/"],
   ["signals-third-party", "signals/third-party/index.html", "https://stgeorgesstrategy.com/signals/third-party/"],

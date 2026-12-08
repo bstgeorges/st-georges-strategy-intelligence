@@ -160,6 +160,11 @@ jobs:
       - name: Audit generated links
         run: npm run verify:generated-links
 
+      - name: Verify desktop and mobile reader interactions before deploy
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: npm run site:responsive
+
       - name: Deploy Pages bundle
         run: >-
           npx wrangler pages deploy site-dist
@@ -205,6 +210,12 @@ jobs:
       - name: Verify exact deployed release on Pages and production
         if: steps.target.outputs.name == 'production'
         run: npm run verify:deployed-release
+
+      - name: Verify published Horizon interactions on fresh desktop and mobile pages
+        if: steps.target.outputs.name == 'production'
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: npm run site:responsive -- --horizon-origin https://stgeorgesstrategy.com
 
       - name: Verify plain crawler responses after cache purge
         if: steps.target.outputs.name == 'production'

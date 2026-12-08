@@ -148,7 +148,13 @@ function checkCurrentEditionAlignment(failures) {
   assert(brief.includes('href="#weekly-readout"'), "brief one-minute scan should link to the readout", failures);
   assert(committee.includes('href="/signals/market-structure/"'), "committee questions must route market-structure prompts to their signal page", failures);
   assert(home.includes(homeEditionLabel), `home should use canonical ${homeEditionLabel}`, failures);
-  assert(home.includes("What should a leadership team get ahead of this week?"), "home should use its distinct, reader-led entry headline", failures);
+  const hero = home.match(/<div class="hero-content">([\s\S]*?)<!-- stat-strip:start -->/)?.[1] || "";
+  const heroHtml = (value) => String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  assert(edition.judgement?.title && edition.judgement?.implication
+    && hero.includes(`<h1>${heroHtml(edition.judgement.title)}</h1>`)
+    && hero.includes(heroHtml(edition.judgement.implication)), "Home hero must show the current judgement and action", failures);
+  assert(hero.includes('href="/about/"') && home.includes('href="/feed.xml"') && home.includes("Follow the Weekly Brief and Deep Dives by RSS"),
+    "Home must surface About & Method and the RSS reader route", failures);
   for (const field of ["title", "observation", "executiveJudgement", "implication"]) {
     const value = edition.judgement?.[field];
     assert(home.includes(value), `home should surface current edition judgement ${field}`, failures);
@@ -582,6 +588,16 @@ function main() {
     : `${dueSoon.length} official date${dueSoon.length === 1 ? "" : "s"} fall within the next 30 days, across ${dueSoonAuthorities.size} authorit${dueSoonAuthorities.size === 1 ? "y" : "ies"}.`;
   assert(horizonPage.includes(horizonPicture), "Reg Horizon weekly picture must match the confirmed-date register", failures);
   assert(horizonPage.includes('href="/styles.css"'), "Reg Horizon must use the shared site stylesheet", failures);
+  assert(horizonPage.includes('href="/horizon-ui.css"') && horizonPage.includes('src="/horizon-ui.js"')
+    && !/<style\b|<script data-horizon-controller/.test(horizonPage), "Public Horizon UI must load same-origin assets without inline code", failures);
+  assert(/id="horizon-filters"[^>]* hidden disabled/.test(horizonPage) && horizonPage.includes("edition snapshot"),
+    "Horizon must show a labelled edition snapshot and hide unavailable filters before scripts run", failures);
+  const searchIndex = readJson("archive/search-index.json");
+  assert(Array.isArray(searchIndex) && searchIndex.length > 0 && searchIndex.every(({ date, title, href, collection }) =>
+    /^\d{4}-\d{2}-\d{2}$/.test(date) && title && collection && /^\/(brief|signals|deep-dives)\//.test(href)
+      && fs.existsSync(path.join(SITE, href.slice(1), "index.html"))),
+    "Archive search must index existing public dated editions only", failures);
+
   assert(horizonPage.includes('class="site-banner"'), "Reg Horizon must use the shared site header", failures);
   assert(horizonPage.includes('class="footer"'), "Reg Horizon must use the shared site footer", failures);
   assert(!horizonPage.includes('class="top"'), "Reg Horizon must not retain its standalone preview header", failures);
@@ -674,14 +690,17 @@ function main() {
     const responsiveFailures = report.filter((item) => (
       item.scrollWidth > item.innerWidth + 1 ||
       (item.overflowing || []).length ||
-      (item.undersizedNavigationTargets || []).length
+      (item.undersizedNavigationTargets || []).length ||
+      (item.interactions || []).length
     ));
     const responsivePages = new Set(report.map((item) => item.page));
     const responsiveViewports = new Set(report.map((item) => item.viewport));
     const expectedCaptureCount = responsivePages.size * responsiveViewports.size;
     assert(
-      responsivePages.size === 15 && report.length === expectedCaptureCount,
-      `Responsive report should cover all 15 pages at every viewport (${expectedCaptureCount} captures), found ${report.length}`,
+      (responsivePages.size === 15 && !responsivePages.has("committee-questions")
+        || responsivePages.size === 16 && responsivePages.has("committee-questions"))
+        && report.length === expectedCaptureCount,
+      `Responsive report must cover the baseline 15 pages, plus Committee Questions in new runs, at every viewport; found ${report.length} captures`,
       failures,
     );
     if (responsiveViewports.has("1366x768")) {

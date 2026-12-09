@@ -8,8 +8,11 @@ import { fileURLToPath } from "node:url";
 const sourceRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const generatedRoot = resolve(sourceRoot, "..", "site-dist");
 const pageRoot = existsSync(join(generatedRoot, "index.html")) ? generatedRoot : sourceRoot;
-const outDir = join(sourceRoot, "qa", "responsive");
+const outDir = process.env.SGS_RESPONSIVE_OUTPUT || join(sourceRoot, "qa", "responsive");
 const chromePath = process.env.CHROME_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+const liveArgument = process.argv.indexOf("--horizon-origin");
+const liveHorizonOrigin = liveArgument === -1 ? null : new URL(process.argv[liveArgument + 1]).origin;
+
 const viewports = [
   { name: "320", width: 320, height: 1200 },
   { name: "390", width: 390, height: 1200 },
@@ -31,6 +34,7 @@ const pages = [
   ["signals-technology-failure", "signals/technology-failure/index.html"],
   ["signals-data", "signals/data/index.html"],
   ["regulatory-horizon", "regulatory-horizon/index.html"],
+  ["committee-questions", "committee-questions/index.html"],
   ["deep-dives", "deep-dives/index.html"],
   ["archive", "archive/index.html"],
   ["about", "about/index.html"],
@@ -165,7 +169,13 @@ async function startPreviewServer() {
       response.writeHead(404).end("Not found");
       return;
     }
-    response.writeHead(200, { "Content-Type": contentTypes[extname(filePath)] || "application/octet-stream" });
+    const headers = { "Content-Type": contentTypes[extname(filePath)] || "application/octet-stream" };
+    if (pathname.startsWith("/regulatory-horizon/") && extname(filePath) === ".html") {
+      // Test the actual public UI with no inline execution allowed. Required UI
+      // must not depend on the edge adding a nonce to the style or controller.
+      headers["Content-Security-Policy"] = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:";
+    }
+    response.writeHead(200, headers);
     createReadStream(filePath).pipe(response);
   });
   await new Promise((resolveListen, reject) => {
@@ -238,6 +248,82 @@ async function checkPage(browser, previewOrigin, pageName, relativePath, viewpor
     })()`,
   });
 
+  const interactions = [];
+  if (pageName === "regulatory-horizon") {
+    const result = await page.send("Runtime.evaluate", {
+      awaitPromise: true, returnByValue: true,
+      expression: `(async () => {
+        const byId = (id) => document.getElementById(id);
+        const filters = byId("horizon-filters");
+        for (let i = 0; i < 40 && (!filters || filters.hidden || filters.disabled); i++) await new Promise(r => setTimeout(r, 100));
+        if (!filters || filters.hidden || filters.disabled) return ["Horizon filters did not initialise"];
+        const problems = [];
+        if (getComputedStyle(document.querySelector(".horizon-public-hero")).display !== "grid") problems.push("Horizon stylesheet did not apply");
+        if (!/Rolling counts as at.*UTC/.test(byId("horizon-reference").textContent)) problems.push("Rolling date is not visible");
+        const rows = [...document.querySelectorAll("#full-horizon-rows tr[data-deadline]")];
+        const count = () => rows.filter(row => !row.hidden).length;
+        const set = (control, value) => { control.value = value; control.dispatchEvent(new Event("change", { bubbles: true })); };
+        const allCount = count();
+        const windowFilter = byId("window-filter");
+        const authority = byId("authority-filter");
+        const stage = byId("stage-filter");
+        if (!allCount || authority.options.length < 2 || stage.options.length < 2) problems.push("Horizon options or source rows missing");
+        set(windowFilter, "30");
+        if (count() !== Number(byId("horizon-count-30").textContent)) problems.push("30-day results do not match the rolling overview");
+        set(windowFilter, "all");
+        if (count() !== allCount) problems.push("All windows did not restore the list");
+        if (authority.options.length > 1) {
+          const selected = authority.options[1].value;
+          set(authority, selected);
+          if (!count() || rows.some(row => !row.hidden && row.dataset.authority !== selected)) problems.push("Authority filter did not narrow the results");
+          set(authority, "all");
+        }
+        if (stage.options.length > 1) {
+          const selected = stage.options[1].value;
+          set(stage, selected);
+          if (!count() || rows.some(row => !row.hidden && row.dataset.stage !== selected)) problems.push("Stage filter did not narrow the results");
+          set(stage, "all");
+        }
+        return problems;
+      })()`,
+    });
+    interactions.push(...(result.result?.value || ["Browser could not verify the Horizon filters"]));
+  }
+  if (pageName === "archive") {
+    const result = await page.send("Runtime.evaluate", {
+      awaitPromise: true, returnByValue: true,
+      expression: `(async () => {
+        const search = document.querySelector("#archive-search");
+        if (!search || search.hidden) return false;
+        const form = search.querySelector("form");
+        const collection = form.elements.namedItem("collection");
+        collection.value = "Weekly Brief";
+        const date = document.querySelector("main .meta")?.textContent.match(/[0-9]{4}/)?.[0];
+        if (!date || !collection.value) return false;
+        form.elements.namedItem("query").value = date;
+        form.requestSubmit();
+        for (let i = 0; i < 40 && !search.querySelector("li a"); i++) await new Promise(r => setTimeout(r, 100));
+        return [...search.querySelectorAll("li a")].length > 0 && [...search.querySelectorAll("li a")].every(a => a.pathname.startsWith("/brief/"));
+      })()`,
+    });
+    if (!result.result?.value) interactions.push("Archive failed to return matching dated Brief links");
+  }
+  if (pageName === "committee-questions") {
+    const result = await page.send("Runtime.evaluate", {
+      returnByValue: true, expression: 'document.querySelectorAll(".committee-current-grid button.reader-copy").length',
+    });
+    if (result.result?.value !== 3) interactions.push("Committee Questions must make all three current questions copyable");
+  }
+  if (pageName === "home" && viewport.name === "1366x768") {
+    const result = await page.send("Runtime.evaluate", {
+      returnByValue: true, expression: `(() => {
+        const buttons = document.querySelector(".hero .button-row")?.getBoundingClientRect();
+        const strip = document.querySelector(".hero-metrics")?.getBoundingClientRect();
+        return !!buttons && !!strip && buttons.bottom <= innerHeight && buttons.bottom <= strip.top + 1;
+      })()`,
+    });
+    if (!result.result?.value) interactions.push("Compact homepage actions must sit above the fold and above the edition strip");
+  }
   const screenshot = await page.send("Page.captureScreenshot", { format: "png" });
   const screenshotPath = join(outDir, `${pageName}-${viewport.name}.png`);
   writeFileSync(screenshotPath, Buffer.from(screenshot.data, "base64"));
@@ -254,6 +340,7 @@ async function checkPage(browser, previewOrigin, pageName, relativePath, viewpor
     viewport: viewport.name,
     screenshot: screenshotPath.replace(`${sourceRoot}/`, ""),
     ...value,
+    interactions,
   };
 }
 
@@ -268,9 +355,11 @@ async function main() {
 
   const results = [];
   try {
-    for (const [pageName, relativePath] of pages) {
-      for (const viewport of viewports) {
-        results.push(await checkPage(browser, preview.origin, pageName, relativePath, viewport));
+    const selectedPages = liveHorizonOrigin ? [["regulatory-horizon", "regulatory-horizon/"]] : pages;
+    const selectedViewports = liveHorizonOrigin ? viewports.filter(({ name }) => ["390", "1366x768"].includes(name)) : viewports;
+    for (const [pageName, relativePath] of selectedPages) {
+      for (const viewport of selectedViewports) {
+        results.push(await checkPage(browser, liveHorizonOrigin || preview.origin, pageName, relativePath, viewport));
       }
     }
   } finally {
@@ -279,15 +368,16 @@ async function main() {
     preview.server.close();
   }
 
-  const reportPath = join(outDir, "responsive-report.json");
+  const reportPath = join(outDir, liveHorizonOrigin ? "horizon-production-report.json" : "responsive-report.json");
   writeFileSync(reportPath, `${JSON.stringify(results, null, 2)}\n`);
   const failures = results.filter((result) => (
     result.scrollWidth > result.innerWidth + 1 ||
     (result.overflowing || []).length ||
+    (result.interactions || []).length ||
     (result.undersizedNavigationTargets || []).length
   ));
   console.log(JSON.stringify({
-    pages: pages.length,
+    pages: new Set(results.map((result) => result.page)).size,
     captures: results.length,
     failures: failures.length,
     report: reportPath.replace(`${sourceRoot}/`, ""),

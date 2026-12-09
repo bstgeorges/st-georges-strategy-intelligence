@@ -70,6 +70,8 @@ export function renderCurrentEditionSurfaces({
 
   if (renderedHome) {
     const lead = editionRecord.topSignals?.[0] || {};
+    const heroJudgement = editionRecord.judgement?.title || editionRecord.mainJudgement || editionRecord.title;
+    const heroAction = editionRecord.judgement?.implication;
     const weeklyDeepDives = weeklyDeepDiveSummary(deepDivesThisWeek, formatDateLong);
     const deepDiveFeature = deepDive && !deepDivesThisWeek.some((record) => record.route === deepDive.route)
       ? `<a class="home-deep-dive" href="${escapeHtml(deepDive.route)}"><div><p class="meta">Deep Dive / ${escapeHtml(deepDive.readTime || "Long read")}</p><h3>${escapeHtml(deepDive.title)}</h3><p>${escapeHtml(deepDive.dek || "A considered look at the issue beneath this week’s judgement.")}</p></div><span aria-hidden="true">Read the analysis →</span></a>`
@@ -90,10 +92,12 @@ export function renderCurrentEditionSurfaces({
           <div class="button-row"><a class="button secondary light" href="/brief/">Read the full brief</a><a class="button secondary light" href="/signals/">Explore the signal library</a></div>
         </section>
         <!-- home-current:end -->`;
-    renderedHome = renderedHome
-      .replace(/<h1>[\s\S]*?<\/h1>/, "<h1>What should a leadership team get ahead of this week?</h1>")
-      .replace(/<p class="hero-copy">[\s\S]*?<\/p>/, "<p class=\"hero-copy\">A weekly publication for financial-services leaders: from the public record to the decision that needs an owner, and the evidence that will stand up when someone asks.</p>")
-      .replace(/<!-- home-current:start -->[\s\S]*?<!-- home-current:end -->/, bridge);
+    if (heroJudgement && heroAction) {
+      renderedHome = renderedHome
+        .replace(/<h1>[\s\S]*?<\/h1>/, () => `<h1>${escapeHtml(heroJudgement)}</h1>`)
+        .replace(/<p class="hero-copy">[\s\S]*?<\/p>/, () => `<p class="hero-copy"><strong>What to do this week:</strong> ${escapeHtml(heroAction)}</p>`);
+    }
+    renderedHome = renderedHome.replace(/<!-- home-current:start -->[\s\S]*?<!-- home-current:end -->/, () => bridge);
   }
 
   if (renderedCommittee) {

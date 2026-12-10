@@ -60,7 +60,7 @@ async function waitForPageReady(page) {
     const state = await page.send("Runtime.evaluate", {
       returnByValue: true,
       expression: `({
-        ready: document.readyState !== "loading",
+        // Deferred scripts run after parsing, before DOMContentLoaded. Waiting only\n        // for "interactive" can race the public Horizon controller and\n        // report its intentionally hidden filters as broken.\n        ready: document.readyState === "complete",
         styled: document.styleSheets.length > 0,
       })`,
     });

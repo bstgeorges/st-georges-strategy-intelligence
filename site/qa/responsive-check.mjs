@@ -197,6 +197,13 @@ async function checkPage(browser, previewOrigin, pageName, relativePath, viewpor
   await page.ready();
   await page.send("Page.enable");
   await page.send("Runtime.enable");
+  await page.send("Page.addScriptToEvaluateOnNewDocument", {
+    source: `
+      window.__sgsRuntimeErrors = [];
+      addEventListener("error", (event) => window.__sgsRuntimeErrors.push(event.message || "script error"), true);
+      addEventListener("securitypolicyviolation", (event) => window.__sgsRuntimeErrors.push("CSP: " + event.violatedDirective + " " + event.blockedURI), true);
+    `,
+  });
   await page.send("Emulation.setDeviceMetricsOverride", {
     width: viewport.width,
     height: viewport.height,
@@ -256,7 +263,20 @@ async function checkPage(browser, previewOrigin, pageName, relativePath, viewpor
         const byId = (id) => document.getElementById(id);
         const filters = byId("horizon-filters");
         for (let i = 0; i < 40 && (!filters || filters.hidden || filters.disabled); i++) await new Promise(r => setTimeout(r, 100));
-        if (!filters || filters.hidden || filters.disabled) return ["Horizon filters did not initialise"];
+        if (!filters || filters.hidden || filters.disabled) {
+          const resource = performance.getEntriesByType("resource").find(entry => entry.name.endsWith("/horizon-ui.js"));
+          return ["Horizon filters did not initialise: " + JSON.stringify({
+            url: location.href,
+            readyState: document.readyState,
+            dataPresent: !!byId("horizon-preview-data"),
+            controller: document.querySelector('script[src$="/horizon-ui.js"]')?.src || null,
+            controllerResource: resource ? { duration: resource.duration, responseStatus: resource.responseStatus, transferSize: resource.transferSize } : null,
+            filtersPresent: !!filters,
+            filtersHidden: filters?.hidden ?? null,
+            filtersDisabled: filters?.disabled ?? null,
+            runtimeErrors: window.__sgsRuntimeErrors || [],
+          })];
+        }
         const problems = [];
         if (getComputedStyle(document.querySelector(".horizon-public-hero")).display !== "grid") problems.push("Horizon stylesheet did not apply");
         if (!/Rolling counts as at.*UTC/.test(byId("horizon-reference").textContent)) problems.push("Rolling date is not visible");

@@ -218,7 +218,9 @@ jobs:
         if: steps.target.outputs.name == 'production'
         env:
           CHROME_PATH: /usr/bin/google-chrome
-        run: npm run site:responsive -- --horizon-origin https://stgeorgesstrategy.com
+        # The exact release marker is verified on the custom domain above. Run browser interactions on the
+        # same deployed Pages origin because the custom-domain bot challenge blocks GitHub's headless browser.
+        run: npm run site:responsive -- --horizon-origin https://st-georges-strategy-intelligence.pages.dev
 
       - name: Verify plain crawler responses after cache purge
         if: steps.target.outputs.name == 'production'

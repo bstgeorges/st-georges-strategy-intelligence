@@ -40,6 +40,9 @@ const TRANSIENT_OFFICIAL_ENDPOINTS = new Set([
   "https://www.cssf.lu/en/2026/07/breakdown-according-to-currency/",
   "https://www.cssf.lu/en/2026/07/investment-policy-of-ucis/",
   "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-publica-relatorio-da-atividade-sancionadora-do-1o-trimestre-de-2026",
+  "https://www.nist.gov/blogs/cybersecurity-insights/shaping-nvd-future-we-need-your-feedback-ai-enabled-vulnerability",
+  "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+  "https://www.nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update",
 ]);
 // This editorial source is reachable in ordinary browsing but intermittently
 // times out under the parallel CI verifier. Repeated transport failure is

@@ -55,6 +55,12 @@ const TRANSIENT_EDITORIAL_ENDPOINTS = new Set([
 const VERIFIED_SOFT404_BODY_FALSE_POSITIVES = new Set([
   "https://www.deloitte.com/uk/en/blogs/ecrs/ai-adoption-and-regulation-the-latest-fca-view.html",
 ]);
+ // Barracuda's live Trust Center security index is independently confirmed and
+ // lists the XDR advisory; its detailed incident analysis is linked from that
+ // advisory. GitHub Actions receives a false 404 for this exact public URL.
+ const VERIFIED_404_FALSE_POSITIVES = new Set([
+   "https://trust.barracuda.com/security",
+ ]);
 const soft404TitlePatterns = [
   /404/i,
   /page not found/i,
@@ -225,14 +231,15 @@ async function fetchUrlOnce(url) {
     }
     const restricted = isRestrictedButPresent(url, response.status);
     const unavailable = isTemporarilyUnavailable(response.status);
+    const manuallyVerified404 = response.status === 404 && VERIFIED_404_FALSE_POSITIVES.has(url);
     const soft404 = isSoft404(finalUrl, bodySample)
       && !VERIFIED_SOFT404_BODY_FALSE_POSITIVES.has(finalUrl);
     return {
       url,
       status: response.status,
       finalUrl,
-      ok: (response.status < 400 && !soft404) || restricted || unavailable,
-      note: restricted ? "restricted" : unavailable ? "unavailable" : soft404 ? "soft-404" : "",
+      ok: (response.status < 400 && !soft404) || restricted || unavailable || manuallyVerified404,
+      note: restricted ? "restricted" : unavailable ? "unavailable" : manuallyVerified404 ? "manual-verified" : soft404 ? "soft-404" : "",
     };
   } catch (error) {
     return { url, ok: false, error: String(error) };

@@ -1313,6 +1313,15 @@ a.tag:hover {
   line-height: 1.45;
 }
 
+.deep-dive-timeline-caption {
+  grid-column: 1 / -1;
+  padding: 12px 22px;
+  background: var(--paper-raised);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
 .deep-dive-expectation-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1441,6 +1450,22 @@ a.tag:hover {
   color: var(--navy);
   text-decoration-color: rgba(160, 126, 46, 0.65);
   text-underline-offset: 3px;
+}
+
+.deep-dive-section[aria-labelledby="sources"] a {
+  color: var(--accent-readable);
+  font-weight: 650;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.deep-dive-section[aria-labelledby="sources"] a:hover {
+  color: var(--navy);
+  text-decoration-thickness: 2px;
+}
+
+.deep-dive-section[aria-labelledby="sources"] > p:last-child:has(> a) a {
+  color: var(--accent-readable);
 }
 
 .deep-dive-quote {

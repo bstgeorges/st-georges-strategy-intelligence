@@ -10,6 +10,7 @@ import { renderPreview as renderRegulatoryHorizon } from "./render_regulatory_ho
 
 import { isSpecificPublishedSourceUrl, validatePublishedRows } from "./lib/published_source_contract.mjs";
 import { validatePublicHtmlCopy } from "./lib/public_copy_contract.mjs";
+import { validatePublicDeepDiveHtml } from "./validate_public_deep_dives.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SOURCE = path.join(ROOT, "site");
@@ -3251,7 +3252,12 @@ function checkLocalLinks(out, failures) {
 
 function checkPublicCopy(out, failures) {
   for (const file of listFiles(out, ".html")) {
-    failures.push(...validatePublicHtmlCopy(read(file), path.relative(out, file)));
+    const relative = path.relative(out, file).split(path.sep).join("/");
+    const html = read(file);
+    failures.push(...validatePublicHtmlCopy(html, relative));
+    if (/^deep-dives\/[^/]+\/index\.html$/.test(relative)) {
+      failures.push(...validatePublicDeepDiveHtml(html, relative));
+    }
   }
 }
 

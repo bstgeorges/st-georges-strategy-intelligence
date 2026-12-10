@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { validatePublicHtmlCopy } from "./lib/public_copy_contract.mjs";
+import { validatePublicDeepDiveHtml } from "./validate_public_deep_dives.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SOURCE_SITE = path.join(ROOT, "site");
@@ -399,7 +400,11 @@ function checkLocalLinks(failures) {
 
   for (const file of htmlFiles) {
     const html = fs.readFileSync(file, "utf8");
-    failures.push(...validatePublicHtmlCopy(html, path.relative(SITE, file)));
+    const relative = path.relative(SITE, file).split(path.sep).join("/");
+    failures.push(...validatePublicHtmlCopy(html, relative));
+    if (/^deep-dives\/[^/]+\/index\.html$/.test(relative)) {
+      failures.push(...validatePublicDeepDiveHtml(html, relative));
+    }
     for (const match of html.matchAll(/href="([^"]+)"/g)) {
       const href = match[1];
       if (/^(https?:|mailto:|#)/.test(href)) continue;

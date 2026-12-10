@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARTEX: when the economics of cyber risk change | Deep Dive | St Georges Strategy</title>
+<meta name="description" content="What autonomous attack tooling means for operational resilience, AI governance and the second line of defence.">
+<link rel="canonical" href="https://stgeorgesstrategy.com/deep-dives/artex-economics-of-cyber-risk/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="St Georges Strategy">
+<meta property="og:title" content="ARTEX: when the economics of cyber risk change">
+<meta property="og:description" content="What autonomous attack tooling means for operational resilience, AI governance and the second line of defence.">
+<meta property="og:url" content="https://stgeorgesstrategy.com/deep-dives/artex-economics-of-cyber-risk/">
+<meta property="og:image" content="https://stgeorgesstrategy.com/assets/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ARTEX: when the economics of cyber risk change">
+<meta name="twitter:description" content="What autonomous attack tooling means for operational resilience, AI governance and the second line of defence.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ARTEX: when the economics of cyber risk change", "description": "What autonomous attack tooling means for operational resilience, AI governance and the second line of defence.", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Person", "name": "Ben St Georges"}, "publisher": {"@type": "Organization", "name": "St Georges Strategy"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://stgeorgesstrategy.com/deep-dives/artex-economics-of-cyber-risk/"}}</script>
+<link rel="stylesheet" href="../../styles.css"><script src="../../app.js" defer></script>
+</head>
+<body>
+    <header class="site-banner" aria-label="Primary"><div class="site-banner-inner"><a class="site-wordmark" href="../../index.html" aria-label="St Georges Strategy home"><span class="site-mark" aria-hidden="true">SGS</span><span>St Georges Strategy</span></a><nav class="site-nav" aria-label="Primary"><a href="../../index.html">Home</a><a href="../../brief/index.html">Weekly Brief</a><a href="../../signals/index.html">Signals</a><a href="../index.html" aria-current="page">Deep Dives</a><a href="../../committee-questions/index.html">Committee Questions</a><a href="../../archive/index.html">Archive</a><a href="../../about/index.html">About</a></nav></div></header>
+
+<main class="page deep-dive-page"><article>
+<header class="masthead deep-dive-masthead">
+<p class="eyebrow">Deep Dive · The industrialisation of cyber risk</p><h1>ARTEX: when the economics of cyber risk change</h1>
+<p class="dek">What autonomous attack tooling means for operational resilience, AI governance and the second line of defence.</p><p class="deep-dive-byline">By Ben St Georges · 10 December 2026 · 15 min read</p>
+<p class="source-row"><a href="#judgement">Executive judgement</a> · <a href="#committee">Committee questions</a> · <a href="#revisions">Revision history</a></p>
+</header><div class="deep-dive-body"><nav class="deep-dive-toc" aria-label="On this page"><p class="meta">In this Deep Dive</p><ol><li><a href="#evidence">Evidence</a></li><li><a href="#economics">Economics</a></li><li><a href="#resilience">Two clocks</a></li><li><a href="#governance">Governance</a></li><li><a href="#failure">Radar review</a></li><li><a href="#committee">Committee questions</a></li><li><a href="#outlook">Regulatory outlook</a></li><li><a href="#sources">Sources</a></li><li><a href="#revisions">Revision history</a></li></ol></nav><section class="deep-dive-section" aria-labelledby="judgement"><p class="meta">Executive judgement / Two-minute read</p><h2 id="judgement">Not a new kind of attack. A cheaper, faster supply of familiar ones.</h2><h3 id="what-happened">What happened</h3>
+<p>ARTEX is an open-source tool that strings AI agents together to run intrusions with little human direction. It appeared on GitHub in July 2026 and its developer withdrew it on 8 October, by which time it had been widely copied. The FBI says multiple threat actors have used it since at least August against ten sectors, financial services among them. On 5 December the FBI described ARTEX as one example of a wider shift to largely automated attacks. Primary</p>
+<h3 id="why-it-matters">Why it matters</h3>
+<p>ARTEX invents no new techniques; it automates existing ones. Its significance is economic. As skill, time and labour become less binding constraints on how many serious campaigns an attacker can run, institutions may face more attacks, more of them at once, moving faster and often arriving through the same shared suppliers. Risk frameworks calibrated to the old supply of attacks may understate the new one. Inference</p>
+<ol type="1">
+<li><strong>Recalibrate, don’t reclassify</strong> ARTEX creates no new operational risk category. It may invalidate assumptions inside existing cyber scenarios: attacker speed, the number of concurrent incidents, the time available to respond. Those assumptions need re-testing.</li>
+<li><strong>Measure the defender’s clock</strong> Compromise is not disruption. What matters is whether the time to detect, decide and contain still runs ahead of an accelerating attacker, and whether recovery stays within impact tolerance if disruption follows. Both are measurable in exercises.</li>
+<li><strong>Close the governance blind spot</strong> AI governance typically focuses on the AI an institution uses, rather than the AI used against it. Someone must own the join, including how the security team’s threat intelligence reaches the second line.</li>
+</ol>
+<p>The question this deep dive poses</p>
+<p>Are financial institutions recalibrating their risk and control frameworks as quickly as their adversaries’ capabilities are changing?</p>
+<p>We missed this story too. Our weekly horizon scan overlooked nine weeks of ARTEX reporting, including both FBI advisories; <a href="#failure">section 05</a> examines why, and how the fix will be tested.</p>
+</section><section class="deep-dive-section" aria-labelledby="figures"><h2 id="figures">Four figures, four different measures</h2><div class="grid-2"><article class="brief-card"><p class="meta">FBI</p><h3>Under 3 hrs</h3><p>To privileged access in some reported intrusions, not time to service disruption.</p></article><article class="brief-card"><p class="meta">Microsoft; cited by FBI</p><h3>2,250+</h3><p>Microsoft 365 tenants subject to attempted sign-ins, not successful compromises.</p></article><article class="brief-card"><p class="meta">FBI</p><h3>About 67,000</h3><p>People whose personal data the FBI reports was taken from South Korean financial institutions.</p></article><article class="brief-card"><p class="meta">Check Point; cited by FBI</p><h3>1,608</h3><p>Publicly reachable control panels observed by researchers.</p></article></div></section><section class="deep-dive-section" aria-labelledby="evidence"><p class="meta">01 · The ARTEX evidence</p><h2 id="evidence">What is reported, and how well it holds up</h2><p>The story starts well before the FBI’s advisory. Figures below are credited to the organisation that produced them.</p>
+<ol type="1">
+<li><p>July–August 2026</p>
+<p>ARTEX released on GitHub; malicious use “since at least August 2026”. FBI</p></li>
+<li><p>3–7 October</p>
+<p>South Korea’s Financial Security Institute traces attacks on Shinhan Bank to ARTEX, with just under 26,000 people affected across several banks at that point. CrowdStrike links ARTEX and Claude Code agents to attacks on South Korean finance. FSI, via Herald Corp CrowdStrike</p></li>
+<li><p>8 October</p>
+<p>The developer withdraws the code, by then copied (“forked”) more than 12,000 times on GitHub. Copies and variants still circulate. Wiz FBI</p></li>
+<li><p>16–21 October</p>
+<p>Huntress confirms unauthorised sign-ins to Microsoft 365 tenants through ConnectWise’s cloud backup product. Microsoft attributes the compromise to Storm-0940, which it says used ARTEX to attempt sign-ins to more than 2,250 tenants. Huntress Microsoft</p></li>
+<li><p>26–29 October</p>
+<p>Seoul police arrest seven people over intrusions at about 90 organisations. CrowdStrike reports a group it calls Vapor Panda using ARTEX against more than 200 organisations in 11 days. Seoul police, via press CrowdStrike</p></li>
+<li><p>1–11 November</p>
+<p>Check Point finds 1,608 live, publicly reachable ARTEX panels (5 November). Barracuda discloses a “machine-speed” intrusion whose methods match ARTEX (11 November). Check Point Barracuda</p></li>
+<li><p>13 November</p>
+<p>FBI FLASH: “Threat Overview of ARTEX Autonomous Penetration Testing Framework”, much of it relaying the research above. FBI</p></li>
+<li><p>19 November</p>
+<p>PRA, FCA and Bank of England publish a cyber resilience consultation and an AI effective-practices paper (<a href="#outlook">section 07</a>). Regulators</p></li>
+<li><p>5 December</p>
+<p>FBI public service announcement on “Super Intelligence (SI)-enabled” attacks, calling ARTEX “one example of a broader shift”. SI is the FBI’s own term, which it does not define; the US OCC uses the same phrase for generative and agentic AI. It is not a claim that ARTEX is superintelligent. FBI</p></li>
+</ol>
+<h3 id="reported-incidents">Reported incidents</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable evidence table"><table>
+<thead>
+<tr class="header">
+<th scope="col">Incident</th>
+<th scope="col">What is reported</th>
+<th scope="col">Evidence status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Backup-supplier compromise (ConnectWise Cloud Backup)</td>
+<td>Microsoft: attempted sign-ins to more than 2,250 tenants, with “the majority” unsuccessful. Huntress: unauthorised sign-ins confirmed in 162 tenants by 16 October, and sign-in activity in almost 1,000 tenants, over 300 successful, by 17 October. Attempted is not compromised.</td>
+<td>Independently corroborated compromise Researcher reported counts</td>
+</tr>
+<tr class="even">
+<td>South Korean financial institutions</td>
+<td>The FSI named Shinhan, KB Kookmin, Hana and BNK Busan among affected banks, with just under 26,000 people affected as of 3 October. The FBI later gives about 67,000 individuals, naming no institution. The two counts come from different dates and are not reconciled.</td>
+<td>Independently corroborated ARTEX use (FSI and CrowdStrike) Officially reported counts</td>
+</tr>
+<tr class="odd">
+<td>“Vapor Panda” espionage campaign</td>
+<td>ARTEX reportedly used against more than 200 organisations in at least 14 countries over 11 days; post-exploitation activity confirmed at nine.</td>
+<td>Researcher reported</td>
+</tr>
+<tr class="even">
+<td>Barracuda</td>
+<td>A cloud key issued to an AI vendor for a finished project was never retired. The attacker touched about ten cloud accounts in roughly 44 hours. Barracuda says the match to ARTEX shows how the attacker worked, not who it was.</td>
+<td>Victim reported</td>
+</tr>
+<tr class="odd">
+<td>South Korean arrests</td>
+<td>Seoul Metropolitan Police arrested seven people over intrusions at about 90 organisations and 8.2 million records. Police told Yonhap that ARTEX was used.</td>
+<td>Officially reported</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How we grade evidence:</strong> by the publisher’s authority, its proximity to the evidence, and corroboration. <strong>Officially reported</strong>: stated by a law-enforcement, regulatory or sector body, which may be relaying others’ research. <strong>Researcher or victim reported</strong>: from whoever did the analysis or suffered the breach. <strong>Secondary reporting only</strong>: press without a traceable origin. <strong>Independently corroborated</strong>: confirmed by two or more parties with direct access. An FBI advisory relaying Microsoft research is authoritative, but it is not corroboration. Who is behind the supplier compromise is unsettled: Microsoft, the FBI and Google use different labels, and none has said they describe the same actor.</p>
+</section><section class="deep-dive-section" aria-labelledby="economics"><p class="meta">02 · The changing economics of cyber risk</p><h2 id="economics">The industrialisation of cyber risk</h2><p>The most important fact about ARTEX is the least technical: it automates techniques attackers already use. The UK authorities make the general point in their 19 November effective-practices paper, describing AI as “significantly reducing the cost, skills and time required for threat actors to discover and exploit vulnerabilities”, with exploitation “within hours or days rather than weeks or months”. PRA, FCA, Bank of England</p>
+<p><em>Conceptual framework: hypotheses to test, not measured findings.</em></p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable evidence table"><table>
+<thead>
+<tr class="header">
+<th scope="col">Traditional constraint</th>
+<th scope="col">Potential shift</th>
+<th scope="col">Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Scarce specialist expertise</td>
+<td>Lower skill barriers</td>
+<td>FBI: ARTEX enables “threat actors with minimal expertise to execute sophisticated campaigns”. A lower bar, not a vanished one.</td>
+</tr>
+<tr class="even">
+<td>Manual effort</td>
+<td>Lower marginal cost per attack</td>
+<td>Not measured for ARTEX; the UK paper asserts it for AI generally.</td>
+</tr>
+<tr class="odd">
+<td>Time-intensive execution</td>
+<td>Compressed attack cycles</td>
+<td>FBI: some intrusions reached privileged access in under three hours.</td>
+</tr>
+<tr class="even">
+<td>Limited operator capacity</td>
+<td>Parallel campaigns</td>
+<td>CrowdStrike: one group used ARTEX against 200-plus organisations in at least 14 countries in 11 days.</td>
+</tr>
+<tr class="odd">
+<td>Human coordination</td>
+<td>More autonomous execution</td>
+<td>ARTEX’s design: specialised agents pursue a stated goal with little supervision. But Korea’s Financial Security Institute says the AI in the bank attacks “did not act independently without human involvement”.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="potential-consequences-for-financial-institutions">Potential consequences for financial institutions</h3>
+<p>Higher attack frequency Greater concurrency Shorter response windows Correlated exposure through shared suppliers</p>
+<p>The operational risk question is therefore not whether AI makes one attack more sophisticated. It is whether AI changes the <em>distribution</em> of attacks an institution must withstand. If it does, the effects reach risk appetite, scenario analysis, the capacity of security and response teams, operational risk capital assessments and resilience testing. ARTEX does not prove that shift has happened at scale. It gives institutions good reason to test whether it has. The Bank of England’s November Financial Stability Report states the systemic version: frontier AI developments “heighten the risk that multiple vulnerabilities crystallise simultaneously”. Bank of England</p>
+<h3 id="the-other-side-of-the-ledger">The other side of the ledger</h3>
+<p>AI changes the economics of defence too. Automation can speed detection, investigation, remediation and containment. And the foundations, from identity management and least privilege to segmentation and credential hygiene, work whether the attacker is a person or an agent. Two of the incidents above, a supplier’s key never retired and a supplier with standing access to client environments, are failures of exactly those foundations.</p>
+<p>The open question is whether defensive capability is improving at least as fast as offensive capability, and whether institutions can deploy defensive AI safely. That is an empirical question, worth tracking rather than assuming in either direction. Inference</p>
+</section><section class="deep-dive-section" aria-labelledby="resilience"><p class="meta">03 · Operational resilience</p><h2 id="resilience">The two clocks of operational resilience</h2><p>Speed figures need care. The FBI’s “under three hours” measures how quickly some intruders reached privileged access. Google’s threat intelligence team, on a different set of cases, reports about four hours on average Google, via CSA; Barracuda’s intruder worked through about ten cloud accounts in roughly 44 hours Barracuda. All of these measure compromise, not disruption. And harm need not mean disruption at all: data theft or tampering can damage confidentiality and integrity without interrupting any service.</p>
+<h3 id="the-attackers-clock">The attacker’s clock</h3>
+<ol type="1">
+<li>Initial targeting Reconnaissance, first access</li>
+<li>Privileged access Under 3 hrs in some cases (FBI)</li>
+<li>Action on objectives Moving, collecting, staging</li>
+<li>Harm Data theft or tampering, or service disruption</li>
+</ol>
+<h3 id="the-defenders-clock">The defender’s clock</h3>
+<p><strong>Prevention challenge</strong> Can we intervene before material harm occurs?</p>
+<ol type="1">
+<li>Detect Time to detect</li>
+<li>Understand and escalate Time to triage and inform decision-makers</li>
+<li>Authorise containment Time to decide, e.g. isolate a system or supplier</li>
+<li>Execute containment Time to act</li>
+</ol>
+<p>← Time to effective intervention →</p>
+<p><strong>Resilience challenge</strong> If disruption occurs, can we remain within impact tolerance?</p>
+<p>Recover the important business service Time back within impact tolerance</p>
+<p>Illustrative sequence. Attacker timings come from reported cases; the defender’s must be established through testing.</p>
+<p>The two challenges need separate measures. <em>Time to effective intervention</em>, from detection to containment, answers the first: does it stay ahead of an accelerating attacker? Time to recover within impact tolerance answers the second, and maps directly onto UK operational resilience requirements. Every stage is measurable in exercises, and the slowest may not be technical: authorising containment, such as cutting off a critical supplier, depends on decision rights and escalation routes as much as on tools. Inference</p>
+</section><section class="deep-dive-section" aria-labelledby="governance"><p class="meta">04 · The governance blind spot</p><h2 id="governance">We built AI governance for the model that scores. ARTEX is the agent that acts.</h2><p>Most institutions govern AI through the systems they build, buy or deploy: inventories, validation, model risk management, periodic review. That machinery answers the question “what AI do we use?” ARTEX belongs to a different question. Institutional AI exposure has at least three dimensions.</p>
+<p>01</p>
+<h3 id="ai-we-use">AI we use</h3>
+<p>What it covers</p>
+<p>Models and agents the institution builds or deploys</p>
+<p>Usual owner</p>
+<p>Model risk and AI governance</p>
+<p>Key question</p>
+<p>Are our own systems bounded, tested and accountable?</p>
+<p>02</p>
+<h3 id="ai-our-suppliers-use">AI our suppliers use</h3>
+<p>What it covers</p>
+<p>AI embedded in third-party services we depend on</p>
+<p>Usual owner</p>
+<p>Third-party risk management</p>
+<p>Key question</p>
+<p>Do we know where suppliers’ AI touches our services, and would we be told when it changes?</p>
+<p>03</p>
+<h3 id="ai-used-against-us">AI used against us</h3>
+<p>What it covers</p>
+<p>Adversaries’ tools, such as ARTEX</p>
+<p>Usual owner</p>
+<p>Cyber security and threat intelligence, often outside AI governance</p>
+<p>Key question</p>
+<p>How does attacker AI change the threats our controls must withstand?</p>
+<p>Overlapping exposures, not mutually exclusive risk categories.</p>
+<p>An AI inventory tells you what AI you use. It does not tell you how AI changes the threats you face.</p>
+<p>An institution can have a mature AI governance framework and still be poorly prepared for the third exposure, because such frameworks are not usually designed to see it. The weakness is not any single function. Each exposure may have a different owner, without clear accountability for the aggregate risk. Inference</p>
+</section><section class="deep-dive-section" aria-labelledby="failure"><p class="meta">05 · The intelligence failure</p><h2 id="failure">What our own radar missed, and how we will test the fix</h2><p>Our weekly horizon scan covers material published in roughly the seven to ten days before each run. ARTEX-linked reporting fell inside the window of every edition from 12 October to 7 December, including Microsoft’s 21 October attribution and both FBI advisories. None of those ten editions mentioned ARTEX. Our explanations are not equally well supported, so each carries a status.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable evidence table"><table>
+<thead>
+<tr class="header">
+<th scope="col">Finding</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ARTEX reporting, including two FBI advisories, was missed across ten weekly editions</td>
+<td>Established</td>
+</tr>
+<tr class="even">
+<td>Source coverage favoured regulators, consultancies and law firms over law-enforcement and threat-intelligence publishers</td>
+<td>Design limitation, documented in the scan’s own method</td>
+</tr>
+<tr class="odd">
+<td>Financial-sector search terms screened out reporting that named finance as one sector among many</td>
+<td>Plausible contributing factor</td>
+</tr>
+<tr class="even">
+<td>“ARTEX” was mistaken for a company name (a firm called Artex Risk Solutions exists)</td>
+<td>Untested hypothesis</td>
+</tr>
+<tr class="odd">
+<td>Similar gaps exist in banks’ own horizon scanning</td>
+<td>Unsupported: a question for readers, not a finding</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="remediation-and-how-it-will-be-tested">Remediation, and how it will be tested</h3>
+<p><strong>Proposed change.</strong> A standing lane for law-enforcement and national cyber agency advisories (FBI, CISA, NCSC) and the principal threat-intelligence publishers, screened for financial-sector relevance rather than financial-sector keywords.</p>
+<p><strong>The tests.</strong> A scan told to look for ARTEX will find it, so a replay alone proves little. The change must pass three tests.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable evidence table"><table>
+<thead>
+<tr class="header">
+<th scope="col">Test</th>
+<th scope="col">Objective</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Historical replay</td>
+<td>Would the revised method, without naming ARTEX, have surfaced the 21 October Microsoft attribution and both FBI advisories in the editions they fell into?</td>
+</tr>
+<tr class="even">
+<td>Blind historical test</td>
+<td>Over a different past period, does it find material signals on a list compiled independently and withheld from whoever runs the test?</td>
+</tr>
+<tr class="odd">
+<td>Prospective test</td>
+<td>Over the next four editions, does it surface more material signals without excessive noise? We will record hits, noise and later-discovered misses.</td>
+</tr>
+</tbody>
+</table></div>
+<p>More sources do not necessarily make for better intelligence. Until the revised methodology has been tested, coverage of this category of emerging threat remains unproven.</p>
+</section><section class="deep-dive-section" aria-labelledby="committee"><p class="meta">06 · The committee challenge</p><h2 id="committee">Seven questions for the CISO and the Technology Risk Committee</h2><p>For the second line to put to management. Each names the evidence that would answer it; assurance without that evidence is not an answer.</p>
+<h3 id="response-speed">Response speed</h3>
+<p>Can we contain an accelerated intrusion before material harm occurs?</p>
+<p><strong>Evidence expected</strong> Measured detection, decision and containment times from exercises, set against reported attacker timings.</p>
+<p>Drawn from: the two clocks</p>
+<h3 id="control-capacity">Control capacity</h3>
+<p>What happens when several automated campaigns target us at once?</p>
+<p><strong>Evidence expected</strong> Concurrent-incident exercises that test response capacity, not single-scenario tests.</p>
+<p>Drawn from: parallel campaigns</p>
+<h3 id="third-party-exposure">Third-party exposure</h3>
+<p>Which suppliers have privileged pathways into our critical environments?</p>
+<p><strong>Evidence expected</strong> Dependency and privileged-access mapping, including Microsoft 365, with an owner for each path.</p>
+<p>Drawn from: the backup-supplier compromise</p>
+<h3 id="intelligence-integration">Intelligence integration</h3>
+<p>How quickly does new threat intelligence change our risk assessment?</p>
+<p><strong>Evidence expected</strong> Time-stamped traceability from advisory to assessment to action, for a recent case such as ARTEX.</p>
+<p>Drawn from: our own missed signal</p>
+<h3 id="credential-governance">Credential governance</h3>
+<p>Can we demonstrate that terminated supplier access has been revoked?</p>
+<p><strong>Evidence expected</strong> Independent reconciliation of credentials, keys, tokens and permissions against the supplier register.</p>
+<p>Drawn from: Barracuda’s unretired vendor key</p>
+<h3 id="defensive-adaptation">Defensive adaptation</h3>
+<p>Where are we using AI to improve our defences, and can we show it is making controls more effective without introducing unacceptable new risks?</p>
+<p><strong>Evidence expected</strong> Measured improvements in detection and containment, validation of AI-enabled defensive controls, and evidence of appropriate human oversight.</p>
+<p>Drawn from: the other side of the ledger</p>
+<h3 id="risk-assessment--for-the-cro">Risk assessment · for the CRO</h3>
+<p>Have our cyber scenarios been recalibrated for AI-enabled attack capabilities?</p>
+<p><strong>Evidence expected</strong> Updated scenarios, control assumptions and residual-risk assessments, showing what changed and why.</p>
+<p>ARTEX may create no new risk category, but it could invalidate the assumptions under existing assessments.</p>
+</section><section class="deep-dive-section" aria-labelledby="outlook"><p class="meta">07 · Regulatory context and outlook</p><h2 id="outlook">Where UK and EU supervisors are, and what to watch</h2><p>Two documents published by the PRA, FCA and Bank of England on 19 November need keeping apart. The consultation, CP17/26 (FCA GC26/9), is formal: it proposes no new rules but sets out how existing governance, resilience, operational risk and third-party requirements apply to cyber risk. Comments close on 26 February 2027. The effective-practices paper on cyber resilience and AI is explicitly “not part of the regulators’ formal expectations”. It is nonetheless the strongest regulatory anchor for this argument, for the cost, skills and time point quoted in section 02. Regulators</p>
+<p>On systemic resilience, the November Financial Stability Report warns of vulnerabilities crystallising simultaneously, and the Financial Policy Committee’s record says the Bank is adapting its testing and exercising toolkit for frontier-AI-enabled threats. Bank of England A published summary of the report describes a planned cross-authority desktop exercise in December 2026 on concurrent frontier-AI-enabled cyber incidents. We could not read that section of the report directly, so treat it as reported rather than confirmed. Secondary</p>
+<p>The European picture points the same way, and reinforces the case for recalibrating rather than replacing frameworks. DORA, applicable since 17 January 2025, already requires an ICT risk management framework that learns from new threats, the gathering of cyber threat information, management of ICT third-party and concentration risk, and a programme of resilience testing, with threat-led penetration testing for financial entities identified by their competent authorities. DORA does not need to name ARTEX. The question for EU institutions is whether their threat assumptions, scenarios and test designs reflect attacks that may arrive faster and in greater number. Recent supervisory findings suggest implementation is the weak point: De Nederlandsche Bank’s 4 December thematic review of the largest Dutch payment and e-money institutions found “limited end-to-end visibility across their ICT supply chains” and exit arrangements “insufficiently developed and tested”. DNB</p>
+<h3 id="what-to-watch">What to watch</h3>
+<ul>
+<li>The December cross-authority exercise, and whether the authorities publish lessons on concurrent incidents.</li>
+<li>The final cyber resilience guidance after consultation closes on 26 February 2027, and whether it addresses attack speed and concurrency.</li>
+<li>Whether the firms tracking the backup-supplier compromise agree on who is behind it.</li>
+<li>Whether South Korean authorities publish a final count that reconciles the Financial Security Institute’s early figure with the FBI’s ~67,000.</li>
+<li>Whether any UK or EU supervisor names ARTEX. None of the PRA, FCA, ECB or Bank of England statements we reviewed does.</li>
+</ul>
+</section><section class="deep-dive-section" aria-labelledby="sources"><p class="meta">Sources</p><h2 id="sources">What this deep dive draws on</h2><h3 id="primary-source">Primary source</h3>
+<p>FBI / IC3, FLASH: Threat Overview of ARTEX Autonomous Penetration Testing Framework. 13 Nov 2026 · <a href="https://www.ic3.gov/CSA/2026/261113.pdf">ic3.gov</a></p>
+<p>FBI / IC3, Public Service Announcement I-120526-PSA. 5 Dec 2026 · <a href="https://www.ic3.gov/PSA/2026/PSA261205">ic3.gov</a></p>
+<p>PRA, FCA and Bank of England, CP17/26 and GC26/9: Cyber risk and resilience management. 19 Nov 2026 · <a href="https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/cyber-risk-and-resilience-management-consultation-paper">bankofengland.co.uk</a></p>
+<p>PRA, FCA and Bank of England, Effective practices: cyber risk and resilience management relating to AI. 19 Nov 2026 · <a href="https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-artificial-intelligence">bankofengland.co.uk</a></p>
+<p>Bank of England, Financial Stability ReportNov 2026 · <a href="https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026.pdf">bankofengland.co.uk</a></p>
+<p>De Nederlandsche Bank, DORA thematic review results. 4 Dec 2026 · <a href="https://www.dnb.nl/en/sector-news/supervision-2026/q4/dora-thematic-review-results-on-ict-risk-management-framework-and-third-party-risk-management/">dnb.nl</a></p>
+<p>South Korea’s Financial Security Institute, as reported by Herald Corp. 3 Oct 2026 · <a href="https://biz.heraldcorp.com/article/10892497">heraldcorp.com</a> (Korean)</p>
+<p>Seoul Metropolitan Police Agency, as reported by Korea JoongAng Daily. 26 Oct 2026 · <a href="https://koreajoongangdaily.com/korea/seven-arrested-for-using-generative-ai-to-hack-90-organizations/12938493">koreajoongangdaily.com</a>; ARTEX link per police statement to Yonhap, via <a href="https://www.bleepingcomputer.com/news/security/former-pentester-used-artex-ai-to-steal-82-million-data-records">BleepingComputer</a></p>
+<p>Bank of England, FPC Summary and Record. 26 Nov 2026 · <a href="https://www.bankofengland.co.uk/-/media/boe/files/financial-policy-committee-record/2026/fpc-summary-and-record-november-2026.pdf">bankofengland.co.uk</a></p>
+<h3 id="original-researcher">Original researcher</h3>
+<p>CrowdStrike, Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance. 7 Oct 2026 · <a href="https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/">crowdstrike.com</a></p>
+<p>Huntress, ConnectWise (SkyKick) Vendor Credentials Abused in M365 Attacks16 Oct 2026, updated to 27 Oct · <a href="https://www.huntress.com/blog/vendor-credential-enables-unauthorized-access">huntress.com</a></p>
+<p>Microsoft Threat Intelligence, Storm-0940 uses ARTEX in ConnectWise supply chain compromise. 21 Oct 2026 · <a href="https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/">microsoft.com</a></p>
+<p>Wiz, ARTEX in the wild. 22 Oct 2026 · <a href="https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors">wiz.io</a></p>
+<p>CrowdStrike, VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign. 29 Oct 2026 · <a href="https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/">crowdstrike.com</a></p>
+<p>Check Point Research, Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns. 5 Nov 2026 · <a href="https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/">checkpoint.com</a></p>
+<p>Barracuda, Forty-four hours: Anatomy of a machine-speed intrusion. 11 Nov 2026 · <a href="https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion">barracuda.com</a></p>
+<p>Google’s threat intelligence timing figures and Censys’s console count are cited via the Cloud Security Alliance note below.</p>
+<h3 id="secondary-reporting">Secondary reporting</h3>
+<p>BleepingComputer. 15 Nov 2026 · <a href="https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/">bleepingcomputer.com</a></p>
+<p>TechCrunch. 16 Nov 2026 · <a href="https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/">techcrunch.com</a></p>
+<p>Cloud Security Alliance, research note. 16 Nov 2026 · <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-artex-agentic-pentest-frameworks-in-the-wi/">cloudsecurityalliance.org</a></p>
+<p>Akin Gump, client alertlate Nov 2026, undated · <a href="https://www.akingump.com/en/insights/alerts/the-agentic-era-of-cyber-risk-what-artex-means-for-your-organization">akingump.com</a></p>
+<p>Disruptive Observer, summary of the November Financial Stability Report (source for the December exercise) · <a href="https://disruptive.observer/articles/bank-of-england-ai-debt-agents-stability/">disruptive.observer</a></p>
+</section><section class="deep-dive-section" aria-labelledby="revisions"><p class="meta">Article record</p><h2 id="revisions">Revision history and corrections</h2><h3 id="10-december-2026--refined-and-re-sourced">10 December 2026 · refined and re-sourced</h3>
+<p>The two clocks now separate the prevention challenge from the resilience challenge; evidence is graded on authority, proximity and corroboration; the replay became three tests; three assertions were moderated; a seventh committee question and a DORA paragraph were added. Figures were traced to the original researchers, which changed several points:</p>
+<ul>
+<li>The radar missed ARTEX reporting across ten weekly editions from 12 October, not two.</li>
+<li>The South Korean bank names come from the country’s Financial Security Institute (just under 26,000 affected on 3 October), not from press reporting alone; the FBI’s later ~67,000 is shown alongside.</li>
+<li>The arrests are confirmed by Seoul police, who told Yonhap that ARTEX was used; previously marked single-sourced.</li>
+<li>Huntress’s 162 tenants was its count on 16 October; by 17 October it saw sign-in activity in almost 1,000, over 300 successful.</li>
+<li>Barracuda’s own account: a key issued to an AI vendor was never retired; it rotated credentials across the affected environment and contacted potentially affected XDR customers, rather than rotating “all customer credentials”.</li>
+<li>Check Point counted 1,608 live, public panels out of 2,557 systems that hosted or had hosted them; its summary cites more than 1,800, unreconciled.</li>
+</ul>
+<h3 id="9-december-2026--restructured">9 December 2026 · restructured</h3>
+<p>Rebuilt around the economics of cyber risk, adding the two clocks, the three AI exposures, root-cause statuses, six committee questions and the defensive counterargument. Corrections:</p>
+<ul>
+<li>“Administrator-level access” reverted to the FBI’s term, “privileged access”.</li>
+<li>The 1,600-console figure is now attributed to Check Point researchers, as the FBI cites it, not to the FBI.</li>
+<li>The 2,250 figure is described throughout as attempted sign-ins, and cited to the FBI.</li>
+<li>“12,000 copies” is now defined as Wiz’s count of raw GitHub fork events.</li>
+<li>“Super Intelligence” is explained as the FBI’s undefined term.</li>
+<li>BleepingComputer is reclassified as secondary reporting.</li>
+<li>Severity ratings removed (no stated methodology), along with the claim that monitoring generally assumes human-paced attacks.</li>
+<li>A claim that ARTEX won a red-team challenge was cut; its only source relays another firm’s reconstruction.</li>
+<li>The suggestion that similar scanning gaps exist in most banks is now presented as unsupported.</li>
+</ul>
+<h3 id="9-december-2026--checked-against-primary-sources">9 December 2026 · checked against primary sources</h3>
+<ul>
+<li>South Korean figure corrected to the FBI’s ~67,000; bank names and the ~68,000 figure attributed to press reporting.</li>
+<li>The PSA’s list of addresses counted at 102 (the PSA states no total), replacing an incorrect “roughly 130”.</li>
+<li>The two missed scan editions and their windows named; the Barracuda link to ARTEX attributed to Barracuda’s disclosure.</li>
+</ul>
+<h3 id="8-december-2026--initial-version">8 December 2026 · initial version</h3>
+<p>Unreconciled figures are shown side by side rather than merged: exposed consoles (Check Point 1,600+; Censys 1,465 hosts, about 815 deployments; ExtraHop 3,447 hosts on a different measure) and intrusion speed (FBI under three hours in some cases; Google about four hours on average).</p>
+</section></div>
+</article></main>
+<footer class="footer"><div class="footer-inner"><div class="footer-brand">The Virtual Officer — Deep Dives</div><div class="footer-meta"><p>Written by Ben St Georges, drawing on 25+ years of financial-services risk, regulation, strategy, and transformation experience.</p><p class="footer-contact"><a href="mailto:ben@stgeorgesstrategy.com">ben@stgeorgesstrategy.com</a> · <a href="https://www.linkedin.com/in/benstgeorges/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p><p>Illustrative content based on sector-wide public sources. Not investment, legal, compliance, or regulatory advice.</p></div></div></footer>
+  </body>
+</html>

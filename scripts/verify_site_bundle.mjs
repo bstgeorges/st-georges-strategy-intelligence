@@ -15,6 +15,7 @@ const routes = [
   ["brief", "brief/index.html", "https://stgeorgesstrategy.com/brief/"],
   ["signals", "signals/index.html", "https://stgeorgesstrategy.com/signals/"],
   ["regulatory-horizon", "regulatory-horizon/index.html", "https://stgeorgesstrategy.com/regulatory-horizon/"],
+  ["ai-regulatory-horizon", "regulatory-horizon/ai/index.html", "https://stgeorgesstrategy.com/regulatory-horizon/ai/"],
   ["signals-ai", "signals/ai/index.html", "https://stgeorgesstrategy.com/signals/ai/"],
   ["signals-resilience", "signals/resilience/index.html", "https://stgeorgesstrategy.com/signals/resilience/"],
   ["signals-third-party", "signals/third-party/index.html", "https://stgeorgesstrategy.com/signals/third-party/"],
@@ -701,11 +702,15 @@ function main() {
     const responsivePages = new Set(report.map((item) => item.page));
     const responsiveViewports = new Set(report.map((item) => item.viewport));
     const expectedCaptureCount = responsivePages.size * responsiveViewports.size;
+    const uniqueCaptures = new Set(report.map((item) => item.page + ":" + item.viewport));
+    const hasCommittee = responsivePages.has("committee-questions");
+    const hasAiTracker = responsivePages.has("ai-regulatory-horizon");
     assert(
-      (responsivePages.size === 15 && !responsivePages.has("committee-questions")
-        || responsivePages.size === 16 && responsivePages.has("committee-questions"))
-        && report.length === expectedCaptureCount,
-      `Responsive report must cover the baseline 15 pages, plus Committee Questions in new runs, at every viewport; found ${report.length} captures`,
+      responsivePages.size === 15 + Number(hasCommittee) + Number(hasAiTracker)
+        && (!hasAiTracker || hasCommittee)
+        && report.length === expectedCaptureCount
+        && uniqueCaptures.size === expectedCaptureCount,
+      `Responsive report must cover the 15-page baseline plus present Committee Questions and AI Regulatory Horizon pages at every viewport; found ${report.length} captures`,
       failures,
     );
     if (responsiveViewports.has("1366x768")) {

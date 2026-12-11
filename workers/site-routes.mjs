@@ -20,6 +20,7 @@ const DIRECTORY_PATHS = new Set([
   "/deep-dives",
   "/deep-dives/harness-problem",
   "/regulatory-horizon",
+  "/regulatory-horizon/ai",
   "/signals",
   "/signals/ai",
   "/signals/resilience",

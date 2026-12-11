@@ -321,6 +321,18 @@ async function checkPage(browser, previewOrigin, pageName, relativePath, viewpor
         const problems = [];
         if (!select || !summary || cards.length < 5 || groups.length !== 3) return ["AI tracker controls or rows missing"];
         if (getComputedStyle(cards[0]).display !== "grid") problems.push("AI tracker stylesheet did not apply");
+        const strapline = document.querySelector(".ai-horizon-hero p");
+        const luminance = (color) => {
+          const rgb = (color.match(/[0-9]+(?:[.][0-9]+)?/g) || []).slice(0, 3).map(x => Number(x) / 255);
+          const linear = rgb.map(x => x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4);
+          return .2126 * linear[0] + .7152 * linear[1] + .0722 * linear[2];
+        };
+        if (!strapline) problems.push("AI tracker summary is missing");
+        else {
+          const fg = luminance(getComputedStyle(strapline).color);
+          const bg = luminance(getComputedStyle(strapline.closest(".ai-horizon-hero")).backgroundColor);
+          if (!((Math.max(fg, bg) + .05) / (Math.min(fg, bg) + .05) >= 4.5)) problems.push("AI tracker summary does not meet 4.5:1 contrast");
+        }
         function check(value) {
           select.value = value;
           select.dispatchEvent(new Event("change", { bubbles: true }));

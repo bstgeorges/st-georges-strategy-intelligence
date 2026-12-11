@@ -51,6 +51,7 @@ const TRANSIENT_OFFICIAL_ENDPOINTS = new Set([
 const TRANSIENT_EDITORIAL_ENDPOINTS = new Set([
   "https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/the-speed-problem-how-frontier-ai-exposes-weakness-in-enterprise-cybersecurity",
   "https://www.itv.com/news/2026-10-20/revolut-services-down-as-google-cloud-apologises-for-outage",
+  "https://www.365fanatic.com/m365-outage-12-november-2026-final-report/",
 ]);
 // Deloitte's live article is manually confirmed, but its shared navigation
 // includes the phrase "No results found", which otherwise trips the generic

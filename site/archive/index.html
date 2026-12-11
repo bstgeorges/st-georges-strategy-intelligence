@@ -40,6 +40,7 @@
       }
     </script>
     <link rel="stylesheet" href="../styles.css">
+    <script src="/reader-tools.js" defer></script>
   </head>
   <body>
     <header class="site-banner" aria-label="Primary">
@@ -82,6 +83,16 @@
           <a href="brief/index.html"><span class="meta">Weekly record</span><strong>Browse past briefs</strong><span>See what changed, week by week.</span></a>
           <a href="#topic-trails"><span class="meta">Evidence trail</span><strong>Follow a topic</strong><span>Trace AI, resilience, cyber and the other live themes.</span></a>
         </nav>
+        <search class="reader-tool" id="archive-search" hidden>
+          <h3>Find a dated edition</h3>
+          <form>
+            <label>Collection <select name="collection"><option value="">All collections</option></select></label>
+            <label>Month <input name="month" type="month" placeholder="YYYY-MM"></label>
+            <label>Title or keyword <input name="query" type="search"></label>
+            <button type="submit">Search archive</button>
+          </form>
+          <p class="meta" role="status"></p><ul class="reader-results"></ul>
+        </search>
         <div class="archive-grid" id="topic-trails">
           <!-- archive-grid:start -->
           <a class="archive-card" href="../brief/index.html"><p class="meta">Week of 6 Jul 2026</p><h3>Regulators land on both sides of the AI risk story in the same week</h3><p>Weekly brief with linked topic pages.</p></a>

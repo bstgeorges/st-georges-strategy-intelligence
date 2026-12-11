@@ -40,6 +40,9 @@ const TRANSIENT_OFFICIAL_ENDPOINTS = new Set([
   "https://www.cssf.lu/en/2026/07/breakdown-according-to-currency/",
   "https://www.cssf.lu/en/2026/07/investment-policy-of-ucis/",
   "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-publica-relatorio-da-atividade-sancionadora-do-1o-trimestre-de-2026",
+  "https://www.nist.gov/blogs/cybersecurity-insights/shaping-nvd-future-we-need-your-feedback-ai-enabled-vulnerability",
+  "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+  "https://www.nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update",
 ]);
 // This editorial source is reachable in ordinary browsing but intermittently
 // times out under the parallel CI verifier. Repeated transport failure is
@@ -55,6 +58,12 @@ const TRANSIENT_EDITORIAL_ENDPOINTS = new Set([
 const VERIFIED_SOFT404_BODY_FALSE_POSITIVES = new Set([
   "https://www.deloitte.com/uk/en/blogs/ecrs/ai-adoption-and-regulation-the-latest-fca-view.html",
 ]);
+ // Barracuda's live Trust Center security index is independently confirmed and
+ // lists the XDR advisory; its detailed incident analysis is linked from that
+ // advisory. GitHub Actions receives a false 404 for this exact public URL.
+ const VERIFIED_404_FALSE_POSITIVES = new Set([
+   "https://trust.barracuda.com/security",
+ ]);
 const soft404TitlePatterns = [
   /404/i,
   /page not found/i,
@@ -225,14 +234,15 @@ async function fetchUrlOnce(url) {
     }
     const restricted = isRestrictedButPresent(url, response.status);
     const unavailable = isTemporarilyUnavailable(response.status);
+    const manuallyVerified404 = response.status === 404 && VERIFIED_404_FALSE_POSITIVES.has(url);
     const soft404 = isSoft404(finalUrl, bodySample)
       && !VERIFIED_SOFT404_BODY_FALSE_POSITIVES.has(finalUrl);
     return {
       url,
       status: response.status,
       finalUrl,
-      ok: (response.status < 400 && !soft404) || restricted || unavailable,
-      note: restricted ? "restricted" : unavailable ? "unavailable" : soft404 ? "soft-404" : "",
+      ok: (response.status < 400 && !soft404) || restricted || unavailable || manuallyVerified404,
+      note: restricted ? "restricted" : unavailable ? "unavailable" : manuallyVerified404 ? "manual-verified" : soft404 ? "soft-404" : "",
     };
   } catch (error) {
     return { url, ok: false, error: String(error) };

@@ -10,6 +10,7 @@ import { renderPreview as renderRegulatoryHorizon } from "./render_regulatory_ho
 
 import { isSpecificPublishedSourceUrl, validatePublishedRows } from "./lib/published_source_contract.mjs";
 import { validatePublicHtmlCopy } from "./lib/public_copy_contract.mjs";
+import { validatePublicDeepDiveHtml } from "./validate_public_deep_dives.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SOURCE = path.join(ROOT, "site");
@@ -513,51 +514,12 @@ function publicHorizonHtml(html, edition, { archive = false } = {}) {
       </div>
     </footer>`;
   const publicStyle = `    <link rel="stylesheet" href="/styles.css">
-    <style>
-      .horizon-public { padding-bottom: clamp(48px, 7vw, 88px); }
-      .horizon-public .horizon-public-hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr); gap: clamp(32px, 6vw, 90px); align-items: end; padding: clamp(62px, 8vw, 104px) 0 clamp(42px, 6vw, 78px); border-bottom: 3px double var(--rule-strong); }
-      .horizon-public .horizon-public-hero h1 { max-width: 11ch; margin: 0; color: var(--ink); font: 700 clamp(48px, 6.5vw, 88px)/.98 var(--serif); }
-      .horizon-public .horizon-public-hero .intro { max-width: 27ch; margin: 24px 0 0; color: var(--body); font: 400 clamp(22px, 2.5vw, 32px)/1.28 var(--serif); font-style: italic; }
-      .horizon-public .horizon-public-hero .meta { margin: 24px 0 0; color: var(--muted); font: 500 11px/1.55 var(--mono); letter-spacing: var(--tracking-label); text-transform: uppercase; }
-      .horizon-public .hero-note { padding: clamp(24px, 3vw, 34px); border-left: 3px solid var(--accent); background: var(--paper-raised); }
-      .horizon-public .hero-note p:last-child { margin: 0; color: var(--body); font-size: 18px; }
-      .horizon-public .metric-grid, .horizon-public .deadline-grid, .horizon-public .timeline { display: grid; gap: 1px; border: 1px solid var(--rule); background: var(--rule); }
-      .horizon-public .metric-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 34px 0 0; }
-      .horizon-public .metric, .horizon-public .deadline-card, .horizon-public .timeline-month { padding: clamp(20px, 2.4vw, 30px); background: var(--paper-raised); }
-      .horizon-public .metric { min-height: 160px; }
-      .horizon-public .metric span, .horizon-public .deadline-card .date, .horizon-public .timeline-month > p { display: block; margin: 0 0 12px; color: var(--accent-readable); font: 600 11px/1.3 var(--mono); letter-spacing: var(--tracking-label); text-transform: uppercase; }
-      .horizon-public .metric strong { display: block; color: var(--ink); font: 700 clamp(40px, 4vw, 58px)/1 var(--serif); }
-      .horizon-public .metric p, .horizon-public .deadline-card > p:last-child, .horizon-public .timeline-month span, .horizon-public .filter-note { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
-      .horizon-public .section { padding: clamp(52px, 7vw, 86px) 0; border-bottom: 1px solid var(--rule); }
-      .horizon-public .section-head { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 76px); margin-bottom: 30px; }
-      .horizon-public .section-head h2 { margin: 0; font-size: clamp(32px, 4.2vw, 58px); }
-      .horizon-public .section-head > p { max-width: 64ch; margin: 0; color: var(--muted); font-size: 18px; }
-      .horizon-public .deadline-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-      .horizon-public .deadline-card { min-height: 270px; border-top: 3px solid var(--navy); }
-      .horizon-public .deadline-card .days { margin: 0 0 28px; color: var(--muted); font: 500 12px/1.3 var(--mono); }
-      .horizon-public .deadline-card h3 { font-size: 23px; }
-      .horizon-public .deadline-card a, .horizon-public .timeline-month a, .horizon-public .table-wrap a { color: var(--ink); text-decoration: underline; text-decoration-color: rgba(160, 126, 46, .55); text-underline-offset: 4px; }
-      .horizon-public .timeline { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-      .horizon-public .timeline-month { min-height: 220px; }
-      .horizon-public .timeline-month > div { display: grid; gap: 16px; }
-      .horizon-public .timeline-month a { display: grid; gap: 3px; font-size: 14px; }
-      .horizon-public .timeline-month strong { font: 600 12px/1.3 var(--mono); letter-spacing: .04em; }
-      .horizon-public .timeline-month em { color: var(--ink); font: 600 18px/1.25 var(--serif); font-style: normal; }
-      .horizon-public .filters { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 10px; margin-bottom: 14px; }
-      .horizon-public .filters select { min-height: 46px; padding: 10px 12px; border: 1px solid var(--rule-strong); border-radius: 0; background: var(--paper-raised); color: var(--ink); font: 15px var(--sans); }
-      .horizon-public .table-wrap { overflow-x: auto; border: 1px solid var(--rule); background: var(--paper-raised); }
-      .horizon-public table { width: 100%; min-width: 800px; border-collapse: collapse; }
-      .horizon-public th { padding: 14px 18px; color: var(--muted); font: 600 11px/1.3 var(--mono); letter-spacing: var(--tracking-label); text-align: left; text-transform: uppercase; }
-      .horizon-public td { padding: 18px; border-top: 1px solid var(--rule); vertical-align: top; }
-      .horizon-public td strong { font: 600 20px/1.2 var(--serif); white-space: nowrap; }
-      .horizon-public td span { display: block; margin-top: 6px; color: var(--muted); font-size: 13px; }
-      @media (max-width: 900px) { .horizon-public .horizon-public-hero, .horizon-public .section-head { grid-template-columns: 1fr; } .horizon-public .metric-grid, .horizon-public .deadline-grid, .horizon-public .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-      @media (max-width: 640px) { .horizon-public .horizon-public-hero { padding-top: 46px; } .horizon-public .metric-grid, .horizon-public .deadline-grid, .horizon-public .timeline, .horizon-public .filters { grid-template-columns: 1fr; } .horizon-public .section-head > p { font-size: 16px; } }
-    </style>`;
+    <link rel="stylesheet" href="/horizon-ui.css">`;
   return html
     .replace(/<meta name="robots" content="noindex, nofollow">/, social)
     .replace(/<title>Regulatory Horizon \| Private product preview<\/title>/, "<title>Regulatory Horizon | St Georges Strategy</title>")
-    .replace(/<style>[\s\S]*?<\/style>/, publicStyle)
+    .replace(/(?:<style>[\s\S]*?<\/style>\s*)+/, publicStyle + "\n")
+    .replace(/<script data-horizon-controller>[\s\S]*?<\/script>/, '<script src="/horizon-ui.js" defer></script>')
     .replace(/<header class="top">[\s\S]*?<\/header>/, sharedHeader)
     .replace('<main class="shell">', '<main class="page horizon-public">')
     .replace('<section class="hero">', '<section class="horizon-public-hero">')
@@ -1085,6 +1047,8 @@ function writeReleaseMetadata(out, releaseId, edition, editionRecord, signalsDat
     "assets/favicon.svg",
     "assets/og-card.png",
     "data/signals.json",
+    "regulatory-horizon/ai/tracker.css",
+    "regulatory-horizon/ai/tracker.js",
     "sitemap.xml",
   ];
   const freshness = buildProductFreshness(editionRecord, signalsData, out);
@@ -1974,6 +1938,12 @@ function updateArchiveIndexCards(out, edition) {
   const topicMeta = new Map((signalsData.topics || []).map((topic) => [topic.id, topic]));
 
   const briefDates = listEditionDates(path.join(ARCHIVE_STORE, "brief"), edition);
+  const searchRows = briefDates.map((date) => {
+    const file = path.join(ARCHIVE_STORE, "brief", date, "index.html");
+    const heading = fs.existsSync(file) ? read(file).match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || "" : "";
+    const title = decodeEntities(stripTags(heading)).replace(/\s+/g, " ").trim();
+    return { date, title: title || `Weekly Brief — ${date}`, href: briefEditionRoute(date), collection: "Weekly Brief" };
+  });
   const topicDateLists = topics.map((topic) => listEditionDates(path.join(ARCHIVE_STORE, "topics", topic), edition));
   const topicDates = new Set(topicDateLists.flat());
   const briefOnlyDates = briefDates.filter((date) => !topicDates.has(date));
@@ -1999,6 +1969,10 @@ function updateArchiveIndexCards(out, edition) {
   for (const topic of topics) {
     const meta = topicMeta.get(topic) || {};
     const dates = listEditionDates(path.join(ARCHIVE_STORE, "topics", topic), edition);
+    const collection = String(meta.title || topic).replace(/\.+$/, "");
+    searchRows.push(...dates.map((date) => ({
+      date, title: collection, href: `/signals/${topic}/archive/${date}/`, collection,
+    })));
     cards.push(
       `<a class="archive-card archive-topic" href="/signals/${topic}/archive/"><p class="meta">${dates.length ? `${dates.length} edition${dates.length === 1 ? "" : "s"} archived, latest ${dates[0]}` : "Topic archive"}</p><h3>${escapeHtml(meta.title || topic)}</h3><p>Weekly Top 5, still-material signals, and source trail.</p></a>`,
     );
@@ -2008,12 +1982,20 @@ function updateArchiveIndexCards(out, edition) {
   // snapshots. Keep older snapshots addressable but show one card per piece.
   for (const { slug, date } of listLatestDeepDiveArchiveEntries()) {
     const title = archivedDeepDiveTitle(slug, date) || `Deep Dive — ${slug.replace(/-/g, " ")}`;
+    searchRows.push({ date, title, href: `/deep-dives/${slug}/archive/${date}/`, collection: "Deep Dives" });
     cards.push(
       `<a class="archive-card archive-deep-dive" href="/deep-dives/${slug}/archive/${date}/"><p class="meta">Deep Dive / ${formatDateLong(date)}</p><h3>${escapeHtml(title)}</h3><p>Preserved analysis and source trail from the published edition.</p></a>`,
     );
   }
 
   let rebuilt = `${html.slice(0, start)}${startMarker}\n          ${cards.join("\n          ")}\n          ${html.slice(end)}`;
+
+  const collections = [...new Set(searchRows.map((row) => row.collection))].sort((a, b) => a.localeCompare(b, "en"));
+  rebuilt = rebuilt.replace('<option value="">All collections</option>', () =>
+    '<option value="">All collections</option>' + collections
+      .map((label) => `<option value="${escapeHtml(label)}">${escapeHtml(label)}</option>`).join(""));
+  searchRows.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, "en"));
+  write(path.join(out, "archive", "search-index.json"), JSON.stringify(searchRows) + "\n");
 
   const archiveMetaStartIndex = rebuilt.indexOf(archiveMetaStart);
   const archiveMetaEndIndex = rebuilt.indexOf(archiveMetaEnd);
@@ -3276,7 +3258,12 @@ function checkLocalLinks(out, failures) {
 
 function checkPublicCopy(out, failures) {
   for (const file of listFiles(out, ".html")) {
-    failures.push(...validatePublicHtmlCopy(read(file), path.relative(out, file)));
+    const relative = path.relative(out, file).split(path.sep).join("/");
+    const html = read(file);
+    failures.push(...validatePublicHtmlCopy(html, relative));
+    if (/^deep-dives\/[^/]+\/index\.html$/.test(relative)) {
+      failures.push(...validatePublicDeepDiveHtml(html, relative));
+    }
   }
 }
 

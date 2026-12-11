@@ -67,6 +67,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Reject editorial-only Deep Dive content
+        run: npm run deep-dives:validate-public
+
       # Uses a read-only deploy key scoped to the private data repository.
       - name: Check out private Regulatory Horizon data
         uses: actions/checkout@v4
@@ -160,6 +163,11 @@ jobs:
       - name: Audit generated links
         run: npm run verify:generated-links
 
+      - name: Verify desktop and mobile reader interactions before deploy
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: npm run site:responsive
+
       - name: Deploy Pages bundle
         run: >-
           npx wrangler pages deploy site-dist
@@ -205,6 +213,14 @@ jobs:
       - name: Verify exact deployed release on Pages and production
         if: steps.target.outputs.name == 'production'
         run: npm run verify:deployed-release
+
+      - name: Verify published Horizon interactions on fresh desktop and mobile pages
+        if: steps.target.outputs.name == 'production'
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        # The exact release marker is verified on the custom domain above. Run browser interactions on the
+        # same deployed Pages origin because the custom-domain bot challenge blocks GitHub's headless browser.
+        run: npm run site:responsive -- --horizon-origin https://st-georges-strategy-intelligence.pages.dev
 
       - name: Verify plain crawler responses after cache purge
         if: steps.target.outputs.name == 'production'

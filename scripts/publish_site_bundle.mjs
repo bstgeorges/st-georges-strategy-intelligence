@@ -3193,7 +3193,7 @@ function generateHeaders(out) {
   ].join(" ");
   const styleSources = ["'self'", ...inlineStyles].join(" ");
   const datedBriefHeaders = listEditionDates(path.join(ARCHIVE_STORE, "brief"))
-    .map((date) => `\n/brief/${date}/*\n  Cache-Control: public, max-age=31536000, immutable\n`)
+    .map((date) => `\n/brief/${date}/*\n  Cache-Control: public, max-age=3600\n`)
     .join("");
   const headers = `/*
   X-Frame-Options: DENY

@@ -524,6 +524,7 @@ function main() {
   const horizonFeed = read("regulatory-horizon/feed.xml");
   const horizonCalendar = read("regulatory-horizon/horizon.ics");
   assert(!read("_redirects").includes("/regulatory-horizon/ /archive/ 301"), "Reg Horizon must not redirect away from its published route", failures);
+  assert(read("_headers").includes(`/brief/${edition.publicationDate}/*\n  Cache-Control: public, max-age=3600`), "Pages origin must allow dated Brief corrections to expire after one hour", failures);
   assert(fs.existsSync(path.join(SITE, ".assetsignore")), "Worker assets ignore file missing", failures);
   assert(
     read(".assetsignore") === "_headers\n_redirects\npublish-report.json\n",

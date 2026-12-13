@@ -1,8 +1,8 @@
 {
   "version": "2026-08-14",
   "reviewStatus": "pending",
-  "candidateGeneratedAt": "2026-12-13T12:27:40.076Z",
-  "preparedAt": "2026-12-13T12:27:58.445Z",
+  "candidateGeneratedAt": "2026-12-13T12:44:54.892Z",
+  "preparedAt": "2026-12-13T12:45:14.204Z",
   "instructions": "Start with topic-readiness, decision-type groups and diversity controls, then review the proposed candidates by theme. Resilience is a materiality gate, not a quota: never promote a weak item merely to fill coverage. Copy approved URLs into signals-promotion-shortlist.json, add editorial rationales, set reviewStatus to approved, and preserve candidateGeneratedAt exactly.",
   "criteria": [
     "materiality",
@@ -966,7 +966,7 @@
           "sourceId": "arxiv-ai-rss",
           "sourceRegistryId": "arxiv-ai",
           "status": "failed",
-          "consecutiveIssueRuns": 2,
+          "consecutiveIssueRuns": 3,
           "monitoring": "supplementary",
           "action": "none",
           "detail": "Fetch failed 403 for https://export.arxiv.org/rss/cs.AI"
@@ -1029,7 +1029,7 @@
           "sourceId": "ico-news-sitemap",
           "sourceRegistryId": "ico",
           "status": "failed",
-          "consecutiveIssueRuns": 2,
+          "consecutiveIssueRuns": 3,
           "monitoring": "standard",
           "action": "investigate",
           "detail": "Fetch failed 500 for https://ico.org.uk/sitemap.xml"
@@ -1488,7 +1488,7 @@
           "sourceId": "daily-intelligence-ledger",
           "sourceRegistryId": "",
           "status": "quiet",
-          "consecutiveIssueRuns": 9,
+          "consecutiveIssueRuns": 10,
           "monitoring": "standard",
           "action": "investigate",
           "detail": "no-approved-items"

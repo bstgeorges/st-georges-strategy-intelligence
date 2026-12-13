@@ -86,6 +86,7 @@ const routes = [
   ["/brief/", "brief/index.html"],
   ["/signals/", "signals/index.html"],
   ["/regulatory-horizon/", "regulatory-horizon/index.html"],
+  ["/regulatory-horizon/ai/", "regulatory-horizon/ai/index.html"],
   ["/signals/ai/", "signals/ai/index.html"],
   ["/signals/resilience/", "signals/resilience/index.html"],
   ["/signals/third-party/", "signals/third-party/index.html"],
@@ -522,6 +523,9 @@ function publicHorizonHtml(html, edition, { archive = false } = {}) {
     .replace(/<header class="top">[\s\S]*?<\/header>/, sharedHeader)
     .replace('<main class="shell">', '<main class="page horizon-public">')
     .replace('<section class="hero">', '<section class="horizon-public-hero">')
+    .replace('<main class="page horizon-public">', archive
+      ? '<main class="page horizon-public">'
+      : '<main class="page horizon-public"><p class="meta"><a href="/regulatory-horizon/ai/">AI Regulatory Horizon: milestones for financial services</a></p>')
     .replace(/<p class="footer">[\s\S]*?<\/p>\s*<\/main>/, '</main>\n' + sharedFooter)
     .replace("Private product preview · not published", archiveLabel)
     .replace("Every date links directly to its official source. This private preview has not been released to the public site.", archive
@@ -1043,6 +1047,8 @@ function writeReleaseMetadata(out, releaseId, edition, editionRecord, signalsDat
     "assets/favicon.svg",
     "assets/og-card.png",
     "data/signals.json",
+    "regulatory-horizon/ai/tracker.css",
+    "regulatory-horizon/ai/tracker.js",
     "sitemap.xml",
   ];
   const freshness = buildProductFreshness(editionRecord, signalsData, out);

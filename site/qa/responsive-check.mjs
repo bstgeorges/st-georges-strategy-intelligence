@@ -34,6 +34,7 @@ const pages = [
   ["signals-technology-failure", "signals/technology-failure/index.html"],
   ["signals-data", "signals/data/index.html"],
   ["regulatory-horizon", "regulatory-horizon/index.html"],
+  ["ai-regulatory-horizon", "regulatory-horizon/ai/index.html"],
   ["committee-questions", "committee-questions/index.html"],
   ["deep-dives", "deep-dives/index.html"],
   ["archive", "archive/index.html"],
@@ -308,6 +309,45 @@ async function checkPage(browser, previewOrigin, pageName, relativePath, viewpor
       })()`,
     });
     interactions.push(...(result.result?.value || ["Browser could not verify the Horizon filters"]));
+  }
+  if (pageName === "ai-regulatory-horizon") {
+    const result = await page.send("Runtime.evaluate", {
+      returnByValue: true,
+      expression: `(() => {
+        const select = document.querySelector("#jurisdiction");
+        const summary = document.querySelector("#summary");
+        const cards = [...document.querySelectorAll("article[data-region]")];
+        const groups = [...document.querySelectorAll("[data-tracker-group]")];
+        const problems = [];
+        if (!select || !summary || cards.length < 5 || groups.length !== 3) return ["AI tracker controls or rows missing"];
+        if (getComputedStyle(cards[0]).display !== "grid") problems.push("AI tracker stylesheet did not apply");
+        const strapline = document.querySelector(".ai-horizon-hero p");
+        const luminance = (color) => {
+          const rgb = (color.match(/[0-9]+(?:[.][0-9]+)?/g) || []).slice(0, 3).map(x => Number(x) / 255);
+          const linear = rgb.map(x => x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4);
+          return .2126 * linear[0] + .7152 * linear[1] + .0722 * linear[2];
+        };
+        if (!strapline) problems.push("AI tracker summary is missing");
+        else {
+          const fg = luminance(getComputedStyle(strapline).color);
+          const bg = luminance(getComputedStyle(strapline.closest(".ai-horizon-hero")).backgroundColor);
+          if (!((Math.max(fg, bg) + .05) / (Math.min(fg, bg) + .05) >= 4.5)) problems.push("AI tracker summary does not meet 4.5:1 contrast");
+        }
+        function check(value) {
+          select.value = value;
+          select.dispatchEvent(new Event("change", { bubbles: true }));
+          const expected = cards.filter(card => value === "all" || card.dataset.region === value);
+          if (cards.some(card => card.hidden === expected.includes(card))) problems.push("Wrong cards for " + value);
+          if (!summary.textContent.startsWith(String(expected.length) + " ")) problems.push("Wrong result count for " + value);
+          if (groups.some(group => group.hidden === expected.some(card => group.contains(card)))) problems.push("Wrong time groups for " + value);
+          if (expected.some(card => !card.querySelector('time[datetime]') || !card.querySelector('a[href^="https://"]'))) problems.push("Missing date or source link for " + value);
+        }
+        for (const option of select.options) if (option.value !== "all") check(option.value);
+        check("all");
+        return problems;
+      })()`,
+    });
+    interactions.push(...(result.result?.value || ["Browser could not verify the AI tracker filters"]));
   }
   if (pageName === "archive") {
     const result = await page.send("Runtime.evaluate", {

@@ -1,8 +1,8 @@
 {
   "version": "2026-08-14",
   "reviewStatus": "pending",
-  "candidateGeneratedAt": "2026-12-13T11:07:14.743Z",
-  "preparedAt": "2026-12-13T11:08:06.012Z",
+  "candidateGeneratedAt": "2026-12-13T12:27:40.076Z",
+  "preparedAt": "2026-12-13T12:27:58.445Z",
   "instructions": "Start with topic-readiness, decision-type groups and diversity controls, then review the proposed candidates by theme. Resilience is a materiality gate, not a quota: never promote a weak item merely to fill coverage. Copy approved URLs into signals-promotion-shortlist.json, add editorial rationales, set reviewStatus to approved, and preserve candidateGeneratedAt exactly.",
   "criteria": [
     "materiality",
@@ -19,11 +19,11 @@
   "editorial": {
     "decisionTypeCounts": {
       "rule-change": 5,
-      "enforcement": 2,
-      "active-threat": 7,
+      "enforcement": 1,
+      "active-threat": 6,
       "outage": 5,
       "research": 6,
-      "context": 66
+      "context": 62
     },
     "decisionTypeGroups": [
       {
@@ -50,7 +50,7 @@
             "sourceName": "Australian Prudential Regulation Authority",
             "sourceOwner": "apra",
             "publishedAt": "2026-12-10T00:00:00.000Z",
-            "relevanceScore": 79,
+            "relevanceScore": 78,
             "decisionType": "rule-change",
             "region": "Global/other",
             "topics": [
@@ -101,21 +101,8 @@
       {
         "id": "enforcement",
         "label": "enforcement",
-        "candidateCount": 2,
+        "candidateCount": 1,
         "candidates": [
-          {
-            "title": "Luxury London properties forfeited following two further Unexplained Wealth Orders",
-            "url": "https://www.nationalcrimeagency.gov.uk/news/luxury-london-properties-forfeited-following-two-further-unexplained-wealth-orders",
-            "sourceName": "National Crime Agency",
-            "sourceOwner": "uk-nca",
-            "publishedAt": "2026-12-08T16:33:27.000Z",
-            "relevanceScore": 61,
-            "decisionType": "enforcement",
-            "region": "UK/EMEA",
-            "topics": [
-              "financial-crime"
-            ]
-          },
           {
             "title": "Notice: Imposition of Monetary Penalty - Russell School Trust",
             "url": "https://www.gov.uk/government/publications/imposition-of-monetary-penalty-russell-school-trust",
@@ -134,28 +121,15 @@
       {
         "id": "active-threat",
         "label": "active threat",
-        "candidateCount": 7,
+        "candidateCount": 6,
         "candidates": [
-          {
-            "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
-            "url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
-            "sourceName": "Rapid7 Research",
-            "sourceOwner": "rapid7",
-            "publishedAt": "2026-12-11T16:27:18.000Z",
-            "relevanceScore": 97,
-            "decisionType": "active-threat",
-            "region": "Global/other",
-            "topics": [
-              "cyber"
-            ]
-          },
           {
             "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
             "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
             "sourceName": "US Cybersecurity and Infrastructure Security Agency",
             "sourceOwner": "cisa",
             "publishedAt": "2026-12-11T12:00:00.000Z",
-            "relevanceScore": 97,
+            "relevanceScore": 96,
             "decisionType": "active-threat",
             "region": "US",
             "topics": [
@@ -181,7 +155,7 @@
             "sourceName": "US Cybersecurity and Infrastructure Security Agency",
             "sourceOwner": "cisa",
             "publishedAt": "2026-12-10T12:00:00.000Z",
-            "relevanceScore": 95,
+            "relevanceScore": 94,
             "decisionType": "active-threat",
             "region": "US",
             "topics": [
@@ -207,7 +181,7 @@
             "sourceName": "UK National Cyber Security Centre",
             "sourceOwner": "uk-ncsc",
             "publishedAt": "2026-12-09T12:00:00.000Z",
-            "relevanceScore": 93,
+            "relevanceScore": 92,
             "decisionType": "active-threat",
             "region": "UK/EMEA",
             "topics": [
@@ -317,7 +291,7 @@
             "sourceName": "Check Point Research",
             "sourceOwner": "checkpoint",
             "publishedAt": "2026-12-10T12:09:19.000Z",
-            "relevanceScore": 95,
+            "relevanceScore": 94,
             "decisionType": "research",
             "region": "Global/other",
             "topics": [
@@ -343,7 +317,7 @@
             "sourceName": "Anthropic",
             "sourceOwner": "anthropic",
             "publishedAt": "2026-12-10T00:00:00.000Z",
-            "relevanceScore": 64,
+            "relevanceScore": 63,
             "decisionType": "research",
             "region": "Global/other",
             "topics": [
@@ -356,7 +330,7 @@
             "sourceName": "Google DeepMind",
             "sourceOwner": "google-deepmind",
             "publishedAt": "2026-12-01T00:00:00.000Z",
-            "relevanceScore": 61,
+            "relevanceScore": 60,
             "decisionType": "research",
             "region": "Global/other",
             "topics": [
@@ -369,7 +343,7 @@
             "sourceName": "Google DeepMind",
             "sourceOwner": "google-deepmind",
             "publishedAt": "2026-12-03T00:00:00.000Z",
-            "relevanceScore": 50,
+            "relevanceScore": 49,
             "decisionType": "research",
             "region": "Global/other",
             "topics": [
@@ -382,7 +356,7 @@
             "sourceName": "Google DeepMind",
             "sourceOwner": "google-deepmind",
             "publishedAt": "2026-12-01T00:00:00.000Z",
-            "relevanceScore": 46,
+            "relevanceScore": 45,
             "decisionType": "research",
             "region": "Global/other",
             "topics": [
@@ -394,7 +368,7 @@
       {
         "id": "context",
         "label": "context",
-        "candidateCount": 66,
+        "candidateCount": 62,
         "candidates": [
           {
             "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 50 (2026)",
@@ -428,7 +402,7 @@
             "sourceName": "Commission nationale de l'informatique et des libertés",
             "sourceOwner": "fr-cnil",
             "publishedAt": "2026-12-11T00:00:00.000Z",
-            "relevanceScore": 96,
+            "relevanceScore": 95,
             "decisionType": "context",
             "region": "UK/EMEA",
             "topics": [
@@ -480,7 +454,7 @@
             "sourceName": "Commission nationale de l'informatique et des libertés",
             "sourceOwner": "fr-cnil",
             "publishedAt": "2026-12-10T00:00:00.000Z",
-            "relevanceScore": 94,
+            "relevanceScore": 93,
             "decisionType": "context",
             "region": "UK/EMEA",
             "topics": [
@@ -514,111 +488,111 @@
             ]
           },
           {
-            "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-            "url": "https://www.cnil.fr/fr/paname",
-            "sourceName": "Commission nationale de l'informatique et des libertés",
-            "sourceOwner": "fr-cnil",
-            "publishedAt": "2026-12-08T00:00:00.000Z",
-            "relevanceScore": 90,
+            "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+            "url": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+            "sourceName": "Rapid7 Research",
+            "sourceOwner": "rapid7",
+            "publishedAt": "2026-12-09T10:44:57.000Z",
+            "relevanceScore": 92,
             "decisionType": "context",
-            "region": "UK/EMEA",
+            "region": "Global/other",
             "topics": [
-              "data"
+              "cyber"
             ]
           }
         ]
       }
     ],
     "diversity": {
-      "candidateRows": 104,
-      "uniqueCandidateEvents": 91,
-      "crossThemeDuplicatesCollapsed": 13,
+      "candidateRows": 97,
+      "uniqueCandidateEvents": 85,
+      "crossThemeDuplicatesCollapsed": 12,
       "sourceOwnerConcentration": [
         {
           "sourceOwner": "fr-amf",
           "sourceName": "Autorité des marchés financiers",
           "count": 7,
-          "share": 7.7
+          "share": 8.2
         },
         {
           "sourceOwner": "apra",
           "sourceName": "Australian Prudential Regulation Authority",
           "count": 6,
-          "share": 6.6
-        },
-        {
-          "sourceOwner": "uk-boe-pra",
-          "sourceName": "Bank of England and Prudential Regulation Authority",
-          "count": 6,
-          "share": 6.6
+          "share": 7.1
         },
         {
           "sourceOwner": "fr-cnil",
           "sourceName": "Commission nationale de l'informatique et des libertés",
           "count": 5,
-          "share": 5.5
+          "share": 5.9
         },
         {
           "sourceOwner": "github-status",
           "sourceName": "GitHub Status",
           "count": 5,
-          "share": 5.5
+          "share": 5.9
         },
         {
           "sourceOwner": "nvidia",
           "sourceName": "NVIDIA Newsroom",
           "count": 5,
-          "share": 5.5
+          "share": 5.9
         },
         {
           "sourceOwner": "rapid7",
           "sourceName": "Rapid7 Research",
           "count": 5,
-          "share": 5.5
+          "share": 5.9
         },
         {
-          "sourceOwner": "sec",
-          "sourceName": "US Securities and Exchange Commission",
-          "count": 5,
-          "share": 5.5
+          "sourceOwner": "uk-boe-pra",
+          "sourceName": "Bank of England and Prudential Regulation Authority",
+          "count": 4,
+          "share": 4.7
+        },
+        {
+          "sourceOwner": "checkpoint",
+          "sourceName": "Check Point Research",
+          "count": 4,
+          "share": 4.7
         }
       ],
       "sourceOwnerConcentrationWarning": "",
       "regionalBalance": [
         {
           "region": "UK/EMEA",
-          "count": 31,
-          "share": 34.1
+          "count": 28,
+          "share": 32.9
         },
         {
           "region": "US",
-          "count": 10,
-          "share": 11
+          "count": 9,
+          "share": 10.6
         },
         {
           "region": "Global/other",
-          "count": 50,
-          "share": 54.9
+          "count": 48,
+          "share": 56.5
         }
       ],
       "newVersusContinuing": {
-        "newCandidateEvents": 91,
-        "alreadyPublishedCandidates": 0,
+        "newCandidateEvents": 84,
+        "alreadyPublishedCandidates": 1,
         "continuingPublishedEvents": 24,
-        "currentEditionTop5Events": 38
+        "currentEditionTop5Events": 37
       }
     },
     "topicReadiness": [
       {
         "id": "ai",
-        "candidateCount": 18,
+        "candidateCount": 17,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
       },
       {
         "id": "market-structure",
-        "candidateCount": 20,
+        "candidateCount": 19,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -632,14 +606,14 @@
       },
       {
         "id": "resilience",
-        "candidateCount": 7,
+        "candidateCount": 5,
         "minimumCandidateCount": 3,
         "status": "editorial-review-required",
         "instruction": "Do not promote a Resilience item merely to fill coverage. It must identify a discrete operating exposure or control decision and be supported by a specific primary source. If none qualifies, retain a verified existing anchor and record the gap."
       },
       {
         "id": "financial-crime",
-        "candidateCount": 7,
+        "candidateCount": 6,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -653,14 +627,14 @@
       },
       {
         "id": "technology-failure",
-        "candidateCount": 11,
+        "candidateCount": 10,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
       },
       {
         "id": "data",
-        "candidateCount": 15,
+        "candidateCount": 14,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -669,8 +643,8 @@
     "sourceHealth": {
       "runsRetained": 12,
       "healthy": 84,
-      "watching": 1,
-      "investigate": 2,
+      "watching": 0,
+      "investigate": 3,
       "supplementary": 1,
       "entries": [
         {
@@ -992,10 +966,10 @@
           "sourceId": "arxiv-ai-rss",
           "sourceRegistryId": "arxiv-ai",
           "status": "failed",
-          "consecutiveIssueRuns": 1,
+          "consecutiveIssueRuns": 2,
           "monitoring": "supplementary",
           "action": "none",
-          "detail": "The operation was aborted due to timeout"
+          "detail": "Fetch failed 403 for https://export.arxiv.org/rss/cs.AI"
         },
         {
           "sourceId": "ecb-supervision-rss",
@@ -1055,9 +1029,9 @@
           "sourceId": "ico-news-sitemap",
           "sourceRegistryId": "ico",
           "status": "failed",
-          "consecutiveIssueRuns": 1,
+          "consecutiveIssueRuns": 2,
           "monitoring": "standard",
-          "action": "watch",
+          "action": "investigate",
           "detail": "Fetch failed 500 for https://ico.org.uk/sitemap.xml"
         },
         {
@@ -1514,7 +1488,7 @@
           "sourceId": "daily-intelligence-ledger",
           "sourceRegistryId": "",
           "status": "quiet",
-          "consecutiveIssueRuns": 8,
+          "consecutiveIssueRuns": 9,
           "monitoring": "standard",
           "action": "investigate",
           "detail": "no-approved-items"
@@ -1536,7 +1510,7 @@
       "id": "ai",
       "readiness": {
         "id": "ai",
-        "candidateCount": 18,
+        "candidateCount": 17,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -1565,28 +1539,6 @@
             "safety"
           ],
           "whyCandidate": "Pulled from OpenAI via rss ingestion and matched the topic rules."
-        },
-        {
-          "title": "The political economy of multi-agent governance",
-          "url": "https://www.anthropic.com/research/multi-agent-governance",
-          "sourceName": "Anthropic",
-          "sourceOwner": "anthropic",
-          "sourceTier": "primary",
-          "sourceCategory": "ai",
-          "publishedAt": "2026-12-09T00:00:00.000Z",
-          "dateSource": "page-published",
-          "relevanceScore": 77,
-          "decisionType": "context",
-          "riskAreas": [
-            "ai-and-models"
-          ],
-          "tags": [
-            "model-releases",
-            "agents",
-            "enterprise-ai",
-            "safety"
-          ],
-          "whyCandidate": "Pulled from Anthropic via sitemap ingestion and matched the topic rules."
         },
         {
           "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
@@ -1651,6 +1603,28 @@
             "infrastructure"
           ],
           "whyCandidate": "Pulled from NVIDIA Newsroom via rss ingestion and matched the topic rules."
+        },
+        {
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "sourceName": "Anthropic",
+          "sourceOwner": "anthropic",
+          "sourceTier": "primary",
+          "sourceCategory": "ai",
+          "publishedAt": "2026-12-10T00:00:00.000Z",
+          "dateSource": "page-published",
+          "relevanceScore": 63,
+          "decisionType": "research",
+          "riskAreas": [
+            "ai-and-models"
+          ],
+          "tags": [
+            "model-releases",
+            "agents",
+            "enterprise-ai",
+            "safety"
+          ],
+          "whyCandidate": "Pulled from Anthropic via sitemap ingestion and matched the topic rules."
         }
       ]
     },
@@ -1658,7 +1632,7 @@
       "id": "market-structure",
       "readiness": {
         "id": "market-structure",
-        "candidateCount": 20,
+        "candidateCount": 19,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -1918,7 +1892,7 @@
       "id": "resilience",
       "readiness": {
         "id": "resilience",
-        "candidateCount": 7,
+        "candidateCount": 5,
         "minimumCandidateCount": 3,
         "status": "editorial-review-required",
         "instruction": "Do not promote a Resilience item merely to fill coverage. It must identify a discrete operating exposure or control decision and be supported by a specific primary source. If none qualifies, retain a verified existing anchor and record the gap."
@@ -1946,30 +1920,6 @@
             "observability"
           ],
           "whyCandidate": "Pulled from Sentry Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "title": "First meeting of the Systemic Resilience Council",
-          "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-          "sourceName": "Bank of England and Prudential Regulation Authority",
-          "sourceOwner": "uk-boe-pra",
-          "sourceTier": "primary",
-          "sourceCategory": "prudential",
-          "publishedAt": "2026-12-09T15:00:00.000Z",
-          "dateSource": "feed",
-          "relevanceScore": 80,
-          "decisionType": "context",
-          "riskAreas": [
-            "market-plumbing",
-            "digital-resilience",
-            "balance-sheet"
-          ],
-          "tags": [
-            "prudential-policy",
-            "payments",
-            "operational-resilience",
-            "uk"
-          ],
-          "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
         },
         {
           "title": "CRM Search is unavailable for some customers",
@@ -2001,7 +1951,7 @@
           "sourceCategory": "prudential",
           "publishedAt": "2026-12-02T00:00:00.000Z",
           "dateSource": "page-published",
-          "relevanceScore": 78,
+          "relevanceScore": 77,
           "decisionType": "context",
           "riskAreas": [
             "digital-resilience",
@@ -2016,27 +1966,51 @@
           "whyCandidate": "Pulled from Australian Prudential Regulation Authority via sitemap ingestion and matched the topic rules."
         },
         {
-          "title": "OSFI expects institutions to accelerate post-quantum cryptography (PQC) migration - Office of the Superintendent of Financial Institutions",
-          "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
-          "sourceName": "Office of the Superintendent of Financial Institutions",
-          "sourceOwner": "osfi",
+          "title": "Strength through resilience, adaptability and trust – insurance for a stronger Europe - Speech by Deputy Governor McMunn at Insurance Ireland",
+          "url": "https://www.centralbank.ie/news/article/speech-deputy-governor-mcmunn-insurance-ireland-22-october-2026",
+          "sourceName": "Central Bank of Ireland",
+          "sourceOwner": "ireland-cbi",
           "sourceTier": "primary",
           "sourceCategory": "prudential",
-          "publishedAt": "2026-12-11T00:00:00.000Z",
-          "dateSource": "page-published",
-          "relevanceScore": 74,
+          "publishedAt": "2026-10-22T09:40:36.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 61,
+          "decisionType": "context",
+          "riskAreas": [
+            "market-plumbing",
+            "digital-resilience",
+            "crime-and-sanctions",
+            "board-accountability"
+          ],
+          "tags": [
+            "prudential-policy",
+            "supervision",
+            "operational-resilience",
+            "ireland"
+          ],
+          "whyCandidate": "Pulled from Central Bank of Ireland via rss ingestion and matched the topic rules."
+        },
+        {
+          "title": "Transparency and predictability: a foundation for future resilience − speech by Katharine Braddick",
+          "url": "https://www.bankofengland.co.uk/speech/2026/november/katharine-braddick-speech-at-the-uk-finance-annual-dinner",
+          "sourceName": "Bank of England and Prudential Regulation Authority",
+          "sourceOwner": "uk-boe-pra",
+          "sourceTier": "primary",
+          "sourceCategory": "prudential",
+          "publishedAt": "2026-11-18T14:00:00.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 55,
           "decisionType": "context",
           "riskAreas": [
             "digital-resilience",
             "board-accountability"
           ],
           "tags": [
-            "prudential-supervision",
-            "operational-risk",
-            "reporting",
-            "canada"
+            "supervision",
+            "operational-resilience",
+            "uk"
           ],
-          "whyCandidate": "Pulled from Office of the Superintendent of Financial Institutions via sitemap ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -2044,7 +2018,7 @@
       "id": "financial-crime",
       "readiness": {
         "id": "financial-crime",
-        "candidateCount": 7,
+        "candidateCount": 6,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -2101,28 +2075,6 @@
           "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
         },
         {
-          "title": "Luxury London properties forfeited following two further Unexplained Wealth Orders",
-          "url": "https://www.nationalcrimeagency.gov.uk/news/luxury-london-properties-forfeited-following-two-further-unexplained-wealth-orders",
-          "sourceName": "National Crime Agency",
-          "sourceOwner": "uk-nca",
-          "sourceTier": "primary",
-          "sourceCategory": "financial-crime",
-          "publishedAt": "2026-12-08T16:33:27.000Z",
-          "dateSource": "feed",
-          "relevanceScore": 61,
-          "decisionType": "enforcement",
-          "riskAreas": [
-            "crime-and-sanctions"
-          ],
-          "tags": [
-            "fraud",
-            "money-laundering",
-            "sanctions",
-            "organised-crime"
-          ],
-          "whyCandidate": "Pulled from National Crime Agency via rss ingestion and matched the topic rules."
-        },
-        {
           "title": "Notice: Imposition of Monetary Penalty - Russell School Trust",
           "url": "https://www.gov.uk/government/publications/imposition-of-monetary-penalty-russell-school-trust",
           "sourceName": "UK Office of Financial Sanctions Implementation",
@@ -2166,6 +2118,31 @@
             "france"
           ],
           "whyCandidate": "Pulled from Autorité des marchés financiers via rss ingestion and matched the topic rules."
+        },
+        {
+          "title": "CFTC Secures Court Order Directing Texas Man and His Company to Pay Over $13 Million in Commodities Fraud",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9320-26",
+          "sourceName": "US Commodity Futures Trading Commission",
+          "sourceOwner": "cftc",
+          "sourceTier": "primary",
+          "sourceCategory": "markets",
+          "publishedAt": "2026-11-03T16:26:00.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 55,
+          "decisionType": "context",
+          "riskAreas": [
+            "market-plumbing",
+            "crime-and-sanctions",
+            "board-accountability"
+          ],
+          "tags": [
+            "derivatives",
+            "market-conduct",
+            "enforcement",
+            "recordkeeping",
+            "us"
+          ],
+          "whyCandidate": "Pulled from US Commodity Futures Trading Commission via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -2203,27 +2180,6 @@
           "whyCandidate": "Pulled from SentinelOne Labs via rss ingestion and matched the topic rules."
         },
         {
-          "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
-          "url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
-          "sourceName": "Rapid7 Research",
-          "sourceOwner": "rapid7",
-          "sourceTier": "primary",
-          "sourceCategory": "cyber",
-          "publishedAt": "2026-12-11T16:27:18.000Z",
-          "dateSource": "feed",
-          "relevanceScore": 97,
-          "decisionType": "active-threat",
-          "riskAreas": [
-            "cyber-security",
-            "digital-resilience"
-          ],
-          "tags": [
-            "cyber",
-            "vulnerability-management"
-          ],
-          "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
-        },
-        {
           "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure",
           "url": "https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
           "sourceName": "Rapid7 Research",
@@ -2253,7 +2209,7 @@
           "sourceCategory": "cyber",
           "publishedAt": "2026-12-11T12:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 97,
+          "relevanceScore": 96,
           "decisionType": "active-threat",
           "riskAreas": [
             "digital-resilience"
@@ -2286,6 +2242,27 @@
             "vulnerability-management"
           ],
           "whyCandidate": "Pulled from Rapid7 Research via rss ingestion and matched the topic rules."
+        },
+        {
+          "title": "Planning for the holidays, and your next cybersecurity event",
+          "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event",
+          "sourceName": "Cisco Talos Intelligence Group",
+          "sourceOwner": "cisco-talos",
+          "sourceTier": "primary",
+          "sourceCategory": "cyber",
+          "publishedAt": "2026-12-10T19:00:00.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 95,
+          "decisionType": "context",
+          "riskAreas": [
+            "cyber-security",
+            "digital-resilience"
+          ],
+          "tags": [
+            "cyber",
+            "threat-intelligence"
+          ],
+          "whyCandidate": "Pulled from Cisco Talos Intelligence Group via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -2293,7 +2270,7 @@
       "id": "technology-failure",
       "readiness": {
         "id": "technology-failure",
-        "candidateCount": 11,
+        "candidateCount": 10,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -2415,7 +2392,7 @@
       "id": "data",
       "readiness": {
         "id": "data",
-        "candidateCount": 15,
+        "candidateCount": 14,
         "minimumCandidateCount": 1,
         "status": "editorial-review-required",
         "instruction": "Select only specific, source-supported candidates that add a decision, control, dependency or exposure not already covered in the live edition."
@@ -2432,7 +2409,7 @@
           "sourceCategory": "regulation",
           "publishedAt": "2026-12-11T00:00:00.000Z",
           "dateSource": "page-published",
-          "relevanceScore": 96,
+          "relevanceScore": 95,
           "decisionType": "context",
           "riskAreas": [
             "board-accountability",
@@ -2455,7 +2432,7 @@
           "sourceCategory": "regulation",
           "publishedAt": "2026-12-10T00:00:00.000Z",
           "dateSource": "page-published",
-          "relevanceScore": 94,
+          "relevanceScore": 93,
           "decisionType": "context",
           "riskAreas": [
             "board-accountability",
@@ -2478,7 +2455,7 @@
           "sourceCategory": "regulation",
           "publishedAt": "2026-12-08T00:00:00.000Z",
           "dateSource": "page-published",
-          "relevanceScore": 90,
+          "relevanceScore": 89,
           "decisionType": "context",
           "riskAreas": [
             "board-accountability",
@@ -2519,14 +2496,14 @@
         },
         {
           "title": "Data Protection Commission",
-          "url": "https://dataprotection.ie/index.php/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training",
+          "url": "https://www.dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training",
           "sourceName": "Data Protection Commission Ireland",
           "sourceOwner": "ireland-dpc",
           "sourceTier": "primary",
           "sourceCategory": "regulation",
           "publishedAt": "2026-12-04T00:00:00.000Z",
           "dateSource": "page-published",
-          "relevanceScore": 82,
+          "relevanceScore": 81,
           "decisionType": "context",
           "riskAreas": [
             "board-accountability",

@@ -6,7 +6,7 @@ function escapeHtml(value) {
     .replace(/"/g, "&quot;");
 }
 
-function committeeQuestionLinks(question) {
+export function committeeQuestionLinks(question) {
   const routesById = {
     brief: ["/brief/", "Current brief"],
     ai: ["/signals/ai/", "AI signals"],
@@ -18,11 +18,18 @@ function committeeQuestionLinks(question) {
     "financial-crime": ["/signals/financial-crime/", "Financial crime signals"],
     "technology-failure": ["/signals/technology-failure/", "Technology failure signals"],
   };
-  return (question.links || [])
+  const internal = (question.links || [])
     .map((id) => routesById[id])
     .filter(Boolean)
     .map(([href, label]) => `<a href="${href}">${escapeHtml(label)}</a>`)
     .join("");
+  const sources = (question.references || []).map((reference) => {
+    let url;
+    try { url = new URL(reference.url); } catch { throw new Error("Committee reference must use a valid HTTPS URL."); }
+    if (url.protocol !== "https:" || !reference.label || url.username || url.password) throw new Error("Committee reference must use a labelled HTTPS URL without credentials.");
+    return `<a href="${escapeHtml(url.href)}" rel="noopener noreferrer">${escapeHtml(reference.label)}</a>`;
+  }).join("");
+  return internal + sources;
 }
 
 function currentCommitteeQuestions(editionRecord) {

@@ -16,6 +16,12 @@
     "links": [
       "brief",
       "ai"
+    ],
+    "references": [
+      {
+        "label": "Coding-agent process study",
+        "url": "https://arxiv.org/abs/2612.12229"
+      }
     ]
   },
   "committeeQuestions": [
@@ -27,6 +33,12 @@
       "links": [
         "brief",
         "ai"
+      ],
+      "references": [
+        {
+          "label": "Coding-agent process study",
+          "url": "https://arxiv.org/abs/2612.12229"
+        }
       ]
     },
     {
@@ -59,7 +71,7 @@
     "observation": "The Bank of England’s Systemic Resilience Council first met on 2 December and has made recovery of core banking and payments after severe cyber disruption an initial workstream. Separately, the NCSC reports active exploitation of a Microsoft ASP.NET vulnerability and warns that isolating affected systems can itself interrupt service.",
     "executiveJudgement": "Both developments point to the same operating question: can a critical service recover when the systems and providers it relies on are disrupted together? The council’s programme is an industry initiative, not evidence that joint recovery is already effective. The vulnerability alert does not establish that any particular bank has been compromised.",
     "implication": "Choose one critical service and its most consequential external dependency. Ask the service owner and resilience lead to run a joint recovery test, show the point at which the dependency is needed, and bring the agreed fallback, evidence gaps and restoration decision to the next risk committee.",
-    "archiveCorrection": "On 13 December, Edition 26 was updated to lead with shared-service recovery, identify the Systemic Resilience Council and affected Microsoft product, link the NCSC alert, clarify OSFI’s issue and modification dates, and remove repeated questions."
+    "archiveCorrection": "On 13 December, Edition 26 was updated to lead with shared-service recovery, identify the Systemic Resilience Council and affected Microsoft product, link the NCSC alert, clarify OSFI’s issue and modification dates, and remove repeated questions. A direct link to the coding-agent study was added to Committee Question 01."
   },
   "weeklyReadout": {
     "heading": "Can a critical service recover across a shared dependency?",

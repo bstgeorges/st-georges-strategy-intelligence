@@ -6,7 +6,7 @@ Use this workflow for the Sunday refresh of the live Intelligence and AI Signals
 
 Target day: Sunday
 
-The configured Codex task starts at 12:00 Europe/London on Sundays. The site owner has authorised it to prepare and publish the edition without a separate human sign-off, provided every source, freshness, quality, build and release check passes. Record Codex review as automated review, not human review. A human can still run or repair the process manually.
+The configured Codex task starts at 09:00 Europe/London on Sundays. The site owner has authorised it to prepare and publish the edition without a separate human sign-off, provided every source, freshness, quality, build and release check passes. Record Codex review as automated review, not human review. A human can still run or repair the process manually.
 
 The task is a **local Codex automation**. It needs the desktop app and the Mac to be available, and it may be interrupted by authentication or execution approvals. The 15 November 2026 edition was prepared and verified interactively; a full future unattended run has not yet been demonstrated. Scheduling the task is not proof of publication.
 
@@ -36,7 +36,7 @@ This means the weekly process can start from the GitHub Actions artifact rather 
 
 Candidate collection and editorial approval are separate stages:
 
-Before a new weekly edition is released, review the lead, all five selected signals, the judgement and the committee questions together against this week's original sources, the available briefing handoffs, the candidate feed and the previous edition. Check the most consequential credible developments even if they were ranked below the shortlist, account for material omissions in the dated notes, and verify titles, dates, claims, caveats and source links. Record whether the review was automated or human; an automated review is not a human sign-off.
+Before a new weekly edition is released, review the lead, all five selected signals, the judgement and the committee questions together against this week's original sources, the available briefing handoffs, the candidate feed and the previous edition. Rank by materiality and decision relevance rather than reserving the lead for a topic. A draft without an explicit editorial ranking is provisional; candidate volume is not evidence of importance. Check the most consequential credible developments even if they were ranked below the shortlist, account for material omissions in the dated notes, and verify titles, dates, claims, caveats and source links. Record whether the review was automated or human; an automated review is not a human sign-off.
 
 After that review, run `npm run editorial:seal -- --method automated --summary "<specific selection and source-review rationale>"` (use `human` for human review). The seal records a digest of the edition, five lead sources and locked Brief text and requires the dated `docs/weekly-refresh-notes-YYYY-MM-DD.md`. `release:readiness` fails if those decisions change after the seal. The seal records a review; it cannot prove the judgement or source checks were good, so the substantive review remains essential. Do not seal unreviewed material simply to pass a check.
 

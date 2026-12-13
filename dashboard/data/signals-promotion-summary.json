@@ -25,15 +25,20 @@
       "leadRow": {
         "title": "Canadian supervisor asks firms to accelerate post-quantum migration",
         "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
-        "source": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-11",
+        "source": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-08",
         "evidence": {
           "sourceTitle": "OSFI expects institutions to accelerate post-quantum cryptography (PQC) migration - Office of the Superintendent of Financial Institutions",
           "organisation": "Office of the Superintendent of Financial Institutions",
-          "publishedDate": "2026-12-11",
+          "publishedDate": "2026-12-08",
           "sourceType": "regulator",
-          "significance": "OSFI expects federally regulated financial institutions to accelerate migration, prioritise critical systems and third parties, and demonstrate progress. It does not specify a universal completion date in this letter.",
+          "significance": "OSFI expects federally regulated financial institutions to accelerate migration immediately, including third-party dependencies; the letter gives no specific completion date.",
           "sourceUrl": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
-          "accessedDate": "2026-12-13"
+          "accessedDate": "2026-12-13",
+          "sourceDateVerification": {
+            "status": "manual-verified",
+            "verifiedDate": "2026-12-13",
+            "reason": "OSFI metadata dcterms.issued states 8 December 2026; the page displays 11 December and dcterms.modified 11 December 2026."
+          }
         }
       }
     },
@@ -95,7 +100,7 @@
       "id": "cyber",
       "freshCount": 1,
       "leadRow": {
-        "title": "An exploited web-server flaw makes containment and recovery a single decision",
+        "title": "An exploited Microsoft ASP.NET flaw makes containment a recovery decision",
         "url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
         "source": "Primary / Rapid7 Research / 2026-12-11",
         "evidence": {
@@ -103,7 +108,7 @@
           "organisation": "Rapid7 Research",
           "publishedDate": "2026-12-11",
           "sourceType": "company announcement",
-          "significance": "Rapid7 reports exploitation of a .NET Framework ASP.NET vulnerability in customer environments. The UK NCSC separately confirms awareness of active exploitation; response choices must consider service impact.",
+          "significance": "Rapid7 reports exploitation of a Microsoft .NET Framework ASP.NET flaw in customer environments. The NCSC independently reports active exploitation and warns that isolation may interrupt service.",
           "sourceUrl": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
           "accessedDate": "2026-12-13"
         }
@@ -113,7 +118,7 @@
       "id": "technology-failure",
       "freshCount": 1,
       "leadRow": {
-        "title": "UK resilience council puts shared recovery on the agenda",
+        "title": "Systemic Resilience Council puts shared recovery on the agenda",
         "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
         "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-09",
         "evidence": {
@@ -121,7 +126,7 @@
           "organisation": "Bank of England and Prudential Regulation Authority",
           "publishedDate": "2026-12-09",
           "sourceType": "regulator",
-          "significance": "The Bank of England says its new council will work on banking and payments recovery, sterling markets, frontier AI in cyber defence and cryptographic agility across the financial system.",
+          "significance": "The Bank of England’s Systemic Resilience Council first met on 2 December. Its workstreams include recovery of core banking and payments, sterling markets, frontier AI in cyber defence and cryptographic agility.",
           "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
           "accessedDate": "2026-12-13"
         }
@@ -150,5 +155,12 @@
         }
       }
     }
+  ],
+  "editorialRanking": [
+    "technology-failure",
+    "cyber",
+    "ai",
+    "resilience",
+    "data"
   ]
 }

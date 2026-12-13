@@ -1210,7 +1210,7 @@ function weeklyJudgementArchiveBlock(editionRecord) {
   const correctionNote = archiveCorrection ? `\n        <p class="archive-correction-note">${escapeHtml(archiveCorrection)}</p>` : "";
   if (![observation, executiveJudgement, implication].every(Boolean)) return "";
   return `      <!-- archive-weekly-judgement:start -->
-      <section class="band home-judgement archived-weekly-judgement" aria-labelledby="archived-weekly-judgement-title">
+      <section class="band home-judgement archived-weekly-judgement" id="weekly-readout" aria-labelledby="archived-weekly-judgement-title">
         <header class="judgement-header">
           <p class="eyebrow">Weekly Judgement</p>
           <p class="judgement-edition">Week ending ${escapeHtml(formatDateLong(editionRecord.publicationDate))} · ${escapeHtml(editionRecord.editionNumber)}</p>
@@ -1240,7 +1240,9 @@ function addWeeklyJudgementToBriefArchive(html, editionRecord) {
   if (html.includes("<!-- archive-weekly-judgement:start -->")) return html;
   const block = weeklyJudgementArchiveBlock(editionRecord);
   if (!block) return html;
-  return html.replace("      <section class=\"band brief-scan\"", `${block}\n\n      <section class="band brief-scan"`);
+  // The archived judgement already preserves the complete readout. Replacing
+  // its live counterpart avoids repeating the same three beats back-to-back.
+  return html.replace(/\s*<section class="band brief-scan"[\s\S]*?<\/section>/, `\n${block}`);
 }
 
 function renderCurrentEditionExperience(out, editionRecord, horizonData) {
@@ -3000,7 +3002,7 @@ function renderSignalsHubFromData(out, signalsData, editionRecord) {
       <section class="band">
         <div class="section-heading">
           <div><p class="eyebrow">Eight active streams</p><h2>Follow the live themes</h2></div>
-          <p>Each topic opens with a current Top 5 and then preserves only the signals that are still useful for decisions, controls, or committee challenge.</p>
+          <p>Each topic opens with up to five current signals and then preserves only the signals that are still useful for decisions, controls, or committee challenge.</p>
         </div>
         <div class="signal-overview-grid">
           ${topicCards}

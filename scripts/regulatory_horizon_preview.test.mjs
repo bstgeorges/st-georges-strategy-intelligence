@@ -23,4 +23,12 @@ test("omits the comparison strip from a first Regulatory Horizon edition", () =>
   assert.match(html, /Official dates ahead/);
   assert.match(html, /not a complete calendar/);
   assert.match(html, /Example consultation/);
+  assert.match(html, /Example consultation<\/a> <span>Consultation<\/span>/);
+  assert.match(html, /id="horizon-empty" aria-hidden="true" hidden/);
+});
+
+test("shows the empty row when there are no confirmed dates", () => {
+  const html = renderPreview({ register: { asOf: "2026-09-26", items: [] }, changes: {}, editorial: {} });
+  assert.match(html, /id="horizon-empty" aria-hidden="false"/);
+  assert.doesNotMatch(html, /id="horizon-empty" aria-hidden="false" hidden/);
 });

@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-13T12:03:48.218Z",
+  "generatedAt": "2026-12-13T12:22:49.579Z",
   "source": "site/data/signals.json",
   "edition": "2026-12-13",
   "rowCount": 63,
   "uniqueUrlCount": 57,
   "summary": {
-    "match": 15,
-    "candidate-match": 26,
+    "match": 17,
+    "candidate-match": 23,
     "restricted": 3,
+    "no-source-date-found": 1,
     "manual-verified": 7,
     "evergreen": 6
   },
@@ -269,6 +270,10 @@
           "source": "body.iso"
         },
         {
+          "date": "2026-07-07",
+          "source": "body.iso"
+        },
+        {
           "date": "2026-11-26",
           "source": "body.human"
         },
@@ -294,10 +299,6 @@
         },
         {
           "date": "2026-10-28",
-          "source": "body.human"
-        },
-        {
-          "date": "2026-11-17",
           "source": "body.human"
         }
       ],
@@ -503,7 +504,7 @@
       "finalUrl": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
       "status": 200,
       "expectedDates": [
-        "2026-12-11"
+        "2026-12-08"
       ],
       "sourceDate": "2026-12-08",
       "sourceDateEvidence": "body.iso",
@@ -521,36 +522,44 @@
           "source": "body.month-first"
         }
       ],
-      "result": "candidate-match",
-      "confidence": "candidate-match",
+      "result": "match",
+      "confidence": "verified",
       "rows": [
         {
           "topic": "resilience",
           "section": "top5",
           "title": "Canadian supervisor asks firms to accelerate post-quantum migration",
           "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
-          "displayedDate": "2026-12-11",
-          "displayedSourceDate": "2026-12-11",
+          "displayedDate": "2026-12-08",
+          "displayedSourceDate": "2026-12-08",
           "displayedSourceDates": [
-            "2026-12-11"
+            "2026-12-08"
           ],
-          "sourceLabel": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-11",
+          "sourceLabel": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-08",
           "sourceType": "regulator",
-          "manualVerification": null
+          "manualVerification": {
+            "status": "manual-verified",
+            "verifiedDate": "2026-12-13",
+            "reason": "OSFI metadata dcterms.issued states 8 December 2026; the page displays 11 December and dcterms.modified 11 December 2026."
+          }
         },
         {
           "topic": "third-party",
           "section": "stillMaterial",
           "title": "Post-quantum migration plans must include material suppliers",
           "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
-          "displayedDate": "2026-12-11",
-          "displayedSourceDate": "2026-12-11",
+          "displayedDate": "2026-12-08",
+          "displayedSourceDate": "2026-12-08",
           "displayedSourceDates": [
-            "2026-12-11"
+            "2026-12-08"
           ],
-          "sourceLabel": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-11",
+          "sourceLabel": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-08",
           "sourceType": "regulator",
-          "manualVerification": null
+          "manualVerification": {
+            "status": "manual-verified",
+            "verifiedDate": "2026-12-13",
+            "reason": "OSFI metadata dcterms.issued states 8 December 2026; the page displays 11 December and dcterms.modified 11 December 2026."
+          }
         }
       ]
     },
@@ -657,15 +666,15 @@
           "source": "body.iso"
         },
         {
-          "date": "2026-12-09",
-          "source": "body.iso"
-        },
-        {
           "date": "2026-12-07",
           "source": "body.iso"
         },
         {
           "date": "2026-12-04",
+          "source": "body.iso"
+        },
+        {
+          "date": "2026-12-01",
           "source": "body.iso"
         },
         {
@@ -677,15 +686,15 @@
           "source": "body.human"
         },
         {
-          "date": "2026-12-09",
-          "source": "body.human"
-        },
-        {
           "date": "2026-12-07",
           "source": "body.human"
         },
         {
           "date": "2026-12-04",
+          "source": "body.human"
+        },
+        {
+          "date": "2026-12-01",
           "source": "body.human"
         }
       ],
@@ -999,7 +1008,7 @@
         {
           "topic": "technology-failure",
           "section": "top5",
-          "title": "UK resilience council puts shared recovery on the agenda",
+          "title": "Systemic Resilience Council puts shared recovery on the agenda",
           "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
           "displayedDate": "2026-12-09",
           "displayedSourceDate": "2026-12-09",
@@ -1081,11 +1090,11 @@
           "source": "body.iso"
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-07",
           "source": "body.iso"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-04",
           "source": "body.iso"
         },
         {
@@ -1105,11 +1114,11 @@
           "source": "body.human"
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-07",
           "source": "body.human"
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-04",
           "source": "body.human"
         }
       ],
@@ -1306,15 +1315,15 @@
           "source": "body.iso"
         },
         {
-          "date": "2026-12-09",
-          "source": "body.iso"
-        },
-        {
           "date": "2026-12-07",
           "source": "body.iso"
         },
         {
           "date": "2026-12-04",
+          "source": "body.iso"
+        },
+        {
+          "date": "2026-12-01",
           "source": "body.iso"
         },
         {
@@ -1326,11 +1335,11 @@
           "source": "body.human"
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-04",
           "source": "body.human"
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-01",
           "source": "body.human"
         }
       ],
@@ -1460,12 +1469,16 @@
       "expectedDates": [
         "2026-11-06"
       ],
-      "sourceDate": "2026-09-18",
+      "sourceDate": "2026-11-06",
       "sourceDateEvidence": "time.datetime",
       "candidates": [
         {
-          "date": "2026-09-18",
+          "date": "2026-11-06",
           "source": "time.datetime"
+        },
+        {
+          "date": "2026-11-06",
+          "source": "body.iso"
         },
         {
           "date": "2026-09-18",
@@ -1477,10 +1490,6 @@
         },
         {
           "date": "2026-06-19",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-05-01",
           "source": "body.iso"
         },
         {
@@ -1512,8 +1521,8 @@
           "source": "body.human"
         }
       ],
-      "result": "candidate-match",
-      "confidence": "candidate-match",
+      "result": "match",
+      "confidence": "verified",
       "rows": [
         {
           "topic": "market-structure",
@@ -1696,64 +1705,15 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2024/3005/oj",
       "finalUrl": "https://eur-lex.europa.eu/eli/reg/2024/3005/oj",
-      "status": 200,
+      "status": 202,
       "expectedDates": [
         "2026-07-02"
       ],
-      "sourceDate": "2024-11-27",
-      "sourceDateEvidence": "body.human",
-      "candidates": [
-        {
-          "date": "2024-11-27",
-          "source": "body.iso"
-        },
-        {
-          "date": "2026-07-02",
-          "source": "body.iso"
-        },
-        {
-          "date": "2025-01-01",
-          "source": "body.iso"
-        },
-        {
-          "date": "2024-12-12",
-          "source": "body.iso"
-        },
-        {
-          "date": "2024-11-27",
-          "source": "body.human"
-        },
-        {
-          "date": "2015-09-25",
-          "source": "body.human"
-        },
-        {
-          "date": "2016-11-22",
-          "source": "body.human"
-        },
-        {
-          "date": "2017-06-23",
-          "source": "body.human"
-        },
-        {
-          "date": "2019-12-11",
-          "source": "body.human"
-        },
-        {
-          "date": "2021-06-30",
-          "source": "body.human"
-        },
-        {
-          "date": "2017-04-26",
-          "source": "body.human"
-        },
-        {
-          "date": "2018-03-08",
-          "source": "body.human"
-        }
-      ],
-      "result": "candidate-match",
-      "confidence": "candidate-match",
+      "sourceDate": "",
+      "sourceDateEvidence": "",
+      "candidates": [],
+      "result": "no-source-date-found",
+      "confidence": "undated",
       "rows": [
         {
           "topic": "market-structure",
@@ -2236,7 +2196,7 @@
         {
           "topic": "cyber",
           "section": "top5",
-          "title": "An exploited web-server flaw makes containment and recovery a single decision",
+          "title": "An exploited Microsoft ASP.NET flaw makes containment a recovery decision",
           "url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
           "displayedDate": "2026-12-11",
           "displayedSourceDate": "2026-12-11",

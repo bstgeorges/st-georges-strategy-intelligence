@@ -1,24 +1,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { rankBriefTopics } from "./lib/brief_topic_ranking.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SIGNALS_PATH = path.join(ROOT, "site", "data", "signals.json");
 const SUMMARY_PATH = path.join(ROOT, "dashboard", "data", "signals-promotion-summary.json");
 const BRIEF_PATH = path.join(ROOT, "site", "brief", "index.html");
-
-// Fixed editorial priority used as a tie-break when several topics have the same
-// freshness this week, and as the fallback order if the promotion summary is missing.
-const PRIORITY_ORDER = [
-  "ai",
-  "cyber",
-  "financial-crime",
-  "resilience",
-  "market-structure",
-  "third-party",
-  "technology-failure",
-  "data",
-];
 
 const TOPIC_META = {
   ai: "AI governance",
@@ -70,25 +58,6 @@ function escapeHtml(value) {
     .replace(/"/g, "&quot;");
 }
 
-// AI is always the lead item — it's the flagship theme for the product and shouldn't be
-// bumped by an off-topic feed having an unusually "fresh" week. The remaining four slots
-// are ranked by freshness (tie-broken by editorial priority), so an untrustworthy topic
-// with several fresh-but-questionable candidates can crowd out other topics but can never
-// become the whole issue's lead story on its own.
-function rankTopics(signalsData, summary) {
-  const freshById = new Map((summary?.topics || []).map((topic) => [topic.id, topic.freshCount || 0]));
-  const byId = new Map(signalsData.topics.map((topic) => [topic.id, topic]));
-
-  const anchor = byId.has("ai") ? ["ai"] : [];
-  const rest = PRIORITY_ORDER.filter((id) => byId.has(id) && id !== "ai").sort(
-    (a, b) => (freshById.get(b) || 0) - (freshById.get(a) || 0),
-  );
-
-  return [...anchor, ...rest]
-    .slice(0, 5)
-    .map((id) => ({ id, topic: byId.get(id), freshCount: freshById.get(id) || 0 }));
-}
-
 function buildTopFiveList(ranked) {
   return ranked
     .map(({ id, topic }, index) => {
@@ -108,7 +77,7 @@ function main() {
   const summary = fs.existsSync(SUMMARY_PATH) ? readJson(SUMMARY_PATH) : null;
   let html = fs.readFileSync(BRIEF_PATH, "utf8");
 
-  const ranked = rankTopics(signalsData, summary);
+  const ranked = rankBriefTopics(signalsData, summary);
   if (ranked.length < 5) {
     throw new Error(`Only found ${ranked.length} ranked topics; expected 5. Check site/data/signals.json.`);
   }
@@ -152,6 +121,7 @@ function main() {
   fs.writeFileSync(BRIEF_PATH, html);
   console.log(`Drafted ${path.relative(ROOT, BRIEF_PATH)} for week of ${displayDate}.`);
   console.log("Top 5 this week:");
+  if (!summary?.editorialRanking) console.log("Provisional order only: choose the lead and rank by materiality before publication.");
   for (const { id, topic, freshCount } of ranked) {
     console.log(`- ${id} (${freshCount} fresh): ${topic.top5[0].title}`);
   }

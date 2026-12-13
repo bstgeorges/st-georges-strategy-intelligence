@@ -61,6 +61,7 @@
       if (shown) count++;
     });
     empty.hidden = count !== 0;
+    empty.setAttribute("aria-hidden", count !== 0 ? "true" : "false");
     empty.firstElementChild.textContent = "No upcoming dates match these filters.";
     byId("filter-note").textContent = count + " official date" + (count === 1 ? "" : "s") + " shown.";
   }

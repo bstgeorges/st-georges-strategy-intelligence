@@ -1,13 +1,13 @@
 {
   "editionNumber": "Edition 26",
-  "title": "Test the hand-offs, not just the result.",
+  "title": "Test recovery across the hand-off.",
   "weekOf": "2026-12-07",
   "publicationDate": "2026-12-13",
   "canonicalUrl": "https://stgeorgesstrategy.com/brief/",
   "status": "current",
   "signalsRanked": 5,
   "streamsScanned": 8,
-  "mainJudgement": "Test the hand-offs, not just the result.",
+  "mainJudgement": "Test recovery across the hand-off.",
   "committeeQuestion": {
     "domain": "Agent control",
     "question": "Which mandatory step can an agent-supported workflow bypass while still producing a plausible result?",
@@ -53,23 +53,38 @@
     }
   ],
   "judgement": {
-    "title": "Test the hand-offs, not just the result.",
-    "editorialAngle": "Test procedural control and recovery across organisational and agent hand-offs.",
-    "distinctFromPrevious": "The previous edition focused on cryptographic migration and staged service recovery; this edition tests control evidence at agent and cross-firm hand-offs.",
-    "observation": "Anthropic reports that its internal multi-agent systems have shown collective failures, and researchers found coding agents often failed to follow procedural requirements in a controlled benchmark. The Bank of England has also set recovery of banking and payment services across the financial system as a workstream of its new resilience council.",
-    "executiveJudgement": "The common challenge is coordination across boundaries: a satisfactory individual action does not establish that the wider process was controlled or that dependent services can recover together. The agent findings are research in particular environments, not measured bank failure rates. The council statement describes a work programme, not proof that collective recovery is already effective.",
-    "implication": "Choose one consequential agent-supported workflow and one critical external dependency. Ask the accountable owners to demonstrate the mandatory control at each hand-off, test a failure across the boundary, and bring the missing evidence and recovery decision to the next risk committee."
+    "title": "Test recovery across the hand-off.",
+    "editorialAngle": "Test recovery of a critical service across a shared-provider or market dependency.",
+    "distinctFromPrevious": "The previous edition focused on cryptographic migration and staged service recovery; this edition asks whether recovery works across a shared external dependency.",
+    "observation": "The Bank of England’s Systemic Resilience Council first met on 2 December and has made recovery of core banking and payments after severe cyber disruption an initial workstream. Separately, the NCSC reports active exploitation of a Microsoft ASP.NET vulnerability and warns that isolating affected systems can itself interrupt service.",
+    "executiveJudgement": "Both developments point to the same operating question: can a critical service recover when the systems and providers it relies on are disrupted together? The council’s programme is an industry initiative, not evidence that joint recovery is already effective. The vulnerability alert does not establish that any particular bank has been compromised.",
+    "implication": "Choose one critical service and its most consequential external dependency. Ask the service owner and resilience lead to run a joint recovery test, show the point at which the dependency is needed, and bring the agreed fallback, evidence gaps and restoration decision to the next risk committee.",
+    "archiveCorrection": "On 13 December, Edition 26 was updated to lead with shared-service recovery, identify the Systemic Resilience Council and affected Microsoft product, link the NCSC alert, clarify OSFI’s issue and modification dates, and remove repeated questions."
   },
   "weeklyReadout": {
-    "heading": "Can the control survive the hand-off?",
+    "heading": "Can a critical service recover across a shared dependency?",
     "steps": [
-      "Choose an agent-supported workflow and an external dependency.",
-      "Identify mandatory control and recovery hand-offs.",
-      "Test a failure across each boundary.",
-      "Record missing evidence and the accountable decision."
+      "Choose one critical service and its key external dependency.",
+      "Test the shared recovery hand-off.",
+      "Agree a fallback and the decision owner.",
+      "Bring gaps and restoration evidence to the committee."
     ]
   },
   "topSignals": [
+    {
+      "topic": "technology-failure",
+      "title": "Systemic Resilience Council puts shared recovery on the agenda",
+      "label": "Bank of England · Council statement · 9 Dec 2026",
+      "why": "The Bank of England’s Systemic Resilience Council first met on 2 December. Its workstreams include recovery of core banking and payments, sterling markets, frontier AI in cyber defence and cryptographic agility.",
+      "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-09"
+    },
+    {
+      "topic": "cyber",
+      "title": "An exploited Microsoft ASP.NET flaw makes containment a recovery decision",
+      "label": "Rapid7 · 11 Dec 2026; NCSC · 9 Dec 2026",
+      "why": "Rapid7 reports exploitation of a Microsoft .NET Framework ASP.NET flaw in customer environments. The NCSC independently reports active exploitation and warns that isolation may interrupt service.",
+      "source": "Primary / Rapid7 Research / 2026-12-11"
+    },
     {
       "topic": "ai",
       "title": "Agent teams can fail collectively even when individual tasks look sound",
@@ -78,25 +93,11 @@
       "source": "Primary / Anthropic / 2026-12-09"
     },
     {
-      "topic": "cyber",
-      "title": "An exploited web-server flaw makes containment and recovery a single decision",
-      "label": "Rapid7 and NCSC · Vulnerability response · Dec 2026",
-      "why": "Rapid7 reports exploitation of a .NET Framework ASP.NET vulnerability in customer environments. The UK NCSC separately confirms awareness of active exploitation; response choices must consider service impact.",
-      "source": "Primary / Rapid7 Research / 2026-12-11"
-    },
-    {
-      "topic": "technology-failure",
-      "title": "UK resilience council puts shared recovery on the agenda",
-      "label": "Bank of England · Council statement · 9 Dec 2026",
-      "why": "The Bank of England says its new council will work on banking and payments recovery, sterling markets, frontier AI in cyber defence and cryptographic agility across the financial system.",
-      "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-09"
-    },
-    {
       "topic": "resilience",
       "title": "Canadian supervisor asks firms to accelerate post-quantum migration",
-      "label": "OSFI · Supervisory letter · 11 Dec 2026",
-      "why": "OSFI expects federally regulated financial institutions to accelerate migration, prioritise critical systems and third parties, and demonstrate progress. It does not specify a universal completion date in this letter.",
-      "source": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-11"
+      "label": "OSFI · Issued 8 Dec; updated 11 Dec 2026",
+      "why": "OSFI expects federally regulated financial institutions to accelerate migration immediately, including third-party dependencies; the letter gives no specific completion date.",
+      "source": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-08"
     },
     {
       "topic": "data",

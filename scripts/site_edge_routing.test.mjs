@@ -68,11 +68,11 @@ test("current directories are canonicalised and normal asset paths are not inter
   });
 });
 
-test("permanent Brief editions can be cached while current pages revalidate", async () => {
+test("dated Brief editions expire after an hour while current pages revalidate", async () => {
   const assets = { fetch: () => new Response("edition", { headers: { "content-type": "text/html" } }) };
   const edition = await worker.fetch(new Request("https://stgeorgesstrategy.com/brief/2026-09-27/"), { ASSETS: assets });
   const latest = await worker.fetch(new Request("https://stgeorgesstrategy.com/brief/"), { ASSETS: assets });
-  assert.equal(edition.headers.get("cache-control"), "public, max-age=31536000, immutable");
+  assert.equal(edition.headers.get("cache-control"), "public, max-age=3600");
   assert.equal(latest.headers.get("cache-control"), "no-cache, max-age=0, s-maxage=0, must-revalidate");
 });
 

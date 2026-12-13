@@ -1,8 +1,8 @@
 {
   "version": "2026-08-14",
   "reviewStatus": "pending",
-  "candidateGeneratedAt": "2026-12-13T12:44:54.892Z",
-  "preparedAt": "2026-12-13T12:45:14.204Z",
+  "candidateGeneratedAt": "2026-12-13T19:41:34.015Z",
+  "preparedAt": "2026-12-13T19:41:47.854Z",
   "instructions": "Start with topic-readiness, decision-type groups and diversity controls, then review the proposed candidates by theme. Resilience is a materiality gate, not a quota: never promote a weak item merely to fill coverage. Copy approved URLs into signals-promotion-shortlist.json, add editorial rationales, set reviewStatus to approved, and preserve candidateGeneratedAt exactly.",
   "criteria": [
     "materiality",
@@ -63,7 +63,7 @@
             "sourceName": "US Securities and Exchange Commission",
             "sourceOwner": "sec",
             "publishedAt": "2026-12-08T14:06:33.000Z",
-            "relevanceScore": 78,
+            "relevanceScore": 77,
             "decisionType": "rule-change",
             "region": "US",
             "topics": [
@@ -168,7 +168,7 @@
             "sourceName": "Check Point Research",
             "sourceOwner": "checkpoint",
             "publishedAt": "2026-12-09T13:00:13.000Z",
-            "relevanceScore": 93,
+            "relevanceScore": 92,
             "decisionType": "active-threat",
             "region": "Global/other",
             "topics": [
@@ -194,7 +194,7 @@
             "sourceName": "Check Point Research",
             "sourceOwner": "checkpoint",
             "publishedAt": "2026-12-08T13:00:20.000Z",
-            "relevanceScore": 91,
+            "relevanceScore": 90,
             "decisionType": "active-threat",
             "region": "Global/other",
             "topics": [
@@ -214,7 +214,7 @@
             "sourceName": "GitHub Status",
             "sourceOwner": "github-status",
             "publishedAt": "2026-12-10T17:32:26.000Z",
-            "relevanceScore": 86,
+            "relevanceScore": 85,
             "decisionType": "outage",
             "region": "Global/other",
             "topics": [
@@ -228,21 +228,7 @@
             "sourceName": "Sentry Status",
             "sourceOwner": "sentry-status",
             "publishedAt": "2026-12-11T17:52:26.000Z",
-            "relevanceScore": 82,
-            "decisionType": "outage",
-            "region": "Global/other",
-            "topics": [
-              "resilience",
-              "technology-failure"
-            ]
-          },
-          {
-            "title": "CRM Search is unavailable for some customers",
-            "url": "https://status.hubspot.com/incidents/yrnwzd2cb6br",
-            "sourceName": "HubSpot Status",
-            "sourceOwner": "hubspot-status",
-            "publishedAt": "2026-12-08T12:51:49.000Z",
-            "relevanceScore": 80,
+            "relevanceScore": 81,
             "decisionType": "outage",
             "region": "Global/other",
             "topics": [
@@ -262,6 +248,20 @@
             "topics": [
               "technology-failure",
               "third-party"
+            ]
+          },
+          {
+            "title": "CRM Search is unavailable for some customers",
+            "url": "https://status.hubspot.com/incidents/yrnwzd2cb6br",
+            "sourceName": "HubSpot Status",
+            "sourceOwner": "hubspot-status",
+            "publishedAt": "2026-12-08T12:51:49.000Z",
+            "relevanceScore": 79,
+            "decisionType": "outage",
+            "region": "Global/other",
+            "topics": [
+              "resilience",
+              "technology-failure"
             ]
           },
           {
@@ -304,7 +304,7 @@
             "sourceName": "Bank of England and Prudential Regulation Authority",
             "sourceOwner": "uk-boe-pra",
             "publishedAt": "2026-12-10T14:00:00.000Z",
-            "relevanceScore": 80,
+            "relevanceScore": 79,
             "decisionType": "research",
             "region": "UK/EMEA",
             "topics": [
@@ -376,7 +376,7 @@
             "sourceName": "SentinelOne Labs",
             "sourceOwner": "sentinelone",
             "publishedAt": "2026-12-11T18:21:50.000Z",
-            "relevanceScore": 97,
+            "relevanceScore": 96,
             "decisionType": "context",
             "region": "Global/other",
             "topics": [
@@ -389,7 +389,7 @@
             "sourceName": "Rapid7 Research",
             "sourceOwner": "rapid7",
             "publishedAt": "2026-12-11T14:00:00.000Z",
-            "relevanceScore": 97,
+            "relevanceScore": 96,
             "decisionType": "context",
             "region": "Global/other",
             "topics": [
@@ -415,7 +415,7 @@
             "sourceName": "Cisco Talos Intelligence Group",
             "sourceOwner": "cisco-talos",
             "publishedAt": "2026-12-10T19:00:00.000Z",
-            "relevanceScore": 95,
+            "relevanceScore": 94,
             "decisionType": "context",
             "region": "Global/other",
             "topics": [
@@ -428,7 +428,7 @@
             "sourceName": "Rapid7 Research",
             "sourceOwner": "rapid7",
             "publishedAt": "2026-12-10T18:00:00.000Z",
-            "relevanceScore": 95,
+            "relevanceScore": 94,
             "decisionType": "context",
             "region": "Global/other",
             "topics": [
@@ -441,7 +441,7 @@
             "sourceName": "Rapid7 Research",
             "sourceOwner": "rapid7",
             "publishedAt": "2026-12-10T13:13:46.000Z",
-            "relevanceScore": 95,
+            "relevanceScore": 94,
             "decisionType": "context",
             "region": "Global/other",
             "topics": [
@@ -467,7 +467,7 @@
             "sourceName": "Palo Alto Networks Unit 42",
             "sourceOwner": "paloalto-unit42",
             "publishedAt": "2026-12-09T17:40:58.000Z",
-            "relevanceScore": 93,
+            "relevanceScore": 92,
             "decisionType": "context",
             "region": "Global/other",
             "topics": [
@@ -480,7 +480,7 @@
             "sourceName": "Check Point Research",
             "sourceOwner": "checkpoint",
             "publishedAt": "2026-12-09T13:00:38.000Z",
-            "relevanceScore": 93,
+            "relevanceScore": 92,
             "decisionType": "context",
             "region": "Global/other",
             "topics": [
@@ -966,7 +966,7 @@
           "sourceId": "arxiv-ai-rss",
           "sourceRegistryId": "arxiv-ai",
           "status": "failed",
-          "consecutiveIssueRuns": 3,
+          "consecutiveIssueRuns": 4,
           "monitoring": "supplementary",
           "action": "none",
           "detail": "Fetch failed 403 for https://export.arxiv.org/rss/cs.AI"
@@ -1029,7 +1029,7 @@
           "sourceId": "ico-news-sitemap",
           "sourceRegistryId": "ico",
           "status": "failed",
-          "consecutiveIssueRuns": 3,
+          "consecutiveIssueRuns": 4,
           "monitoring": "standard",
           "action": "investigate",
           "detail": "Fetch failed 500 for https://ico.org.uk/sitemap.xml"
@@ -1488,7 +1488,7 @@
           "sourceId": "daily-intelligence-ledger",
           "sourceRegistryId": "",
           "status": "quiet",
-          "consecutiveIssueRuns": 10,
+          "consecutiveIssueRuns": 11,
           "monitoring": "standard",
           "action": "investigate",
           "detail": "no-approved-items"
@@ -1527,7 +1527,7 @@
           "sourceCategory": "ai",
           "publishedAt": "2026-12-09T16:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 78,
+          "relevanceScore": 77,
           "decisionType": "context",
           "riskAreas": [
             "ai-and-models"
@@ -1570,7 +1570,7 @@
           "sourceCategory": "ai",
           "publishedAt": "2026-12-11T19:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 67,
+          "relevanceScore": 66,
           "decisionType": "context",
           "riskAreas": [
             "ai-and-models"
@@ -1592,7 +1592,7 @@
           "sourceCategory": "ai-infrastructure",
           "publishedAt": "2026-12-03T16:00:33.000Z",
           "dateSource": "feed",
-          "relevanceScore": 66,
+          "relevanceScore": 65,
           "decisionType": "context",
           "riskAreas": [
             "ai-and-models",
@@ -1673,7 +1673,7 @@
           "sourceCategory": "markets",
           "publishedAt": "2026-12-11T19:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 82,
+          "relevanceScore": 81,
           "decisionType": "context",
           "riskAreas": [
             "market-plumbing",
@@ -1698,7 +1698,7 @@
           "sourceCategory": "regulation",
           "publishedAt": "2026-12-10T16:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 80,
+          "relevanceScore": 79,
           "decisionType": "context",
           "riskAreas": [
             "market-plumbing",
@@ -1722,7 +1722,7 @@
           "sourceCategory": "prudential",
           "publishedAt": "2026-12-10T14:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 80,
+          "relevanceScore": 79,
           "decisionType": "research",
           "riskAreas": [
             "market-plumbing",
@@ -1738,29 +1738,28 @@
           "whyCandidate": "Pulled from Bank of England and Prudential Regulation Authority via rss ingestion and matched the topic rules."
         },
         {
-          "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-          "sourceName": "US Securities and Exchange Commission",
-          "sourceOwner": "sec",
+          "title": "Les crypto-actifs : un investissement de plus en plus présent dans le portefeuille des Français",
+          "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/les-crypto-actifs-un-investissement-de-plus-en-plus-present-dans-le-portefeuille-des-francais?at_medium=RSS%20feeds&at_campaign=Communiqu%C3%A9s%20de%20presse&type=RSS",
+          "sourceName": "Autorité des marchés financiers",
+          "sourceOwner": "fr-amf",
           "sourceTier": "primary",
           "sourceCategory": "markets",
-          "publishedAt": "2026-12-08T14:06:33.000Z",
+          "publishedAt": "2026-12-02T08:26:16.000Z",
           "dateSource": "feed",
           "relevanceScore": 78,
-          "decisionType": "rule-change",
+          "decisionType": "context",
           "riskAreas": [
             "market-plumbing",
             "crime-and-sanctions",
             "board-accountability"
           ],
           "tags": [
+            "rulemaking",
             "markets",
-            "enforcement",
-            "disclosure",
-            "crypto",
-            "us"
+            "consultations",
+            "france"
           ],
-          "whyCandidate": "Pulled from US Securities and Exchange Commission via rss ingestion and matched the topic rules."
+          "whyCandidate": "Pulled from Autorité des marchés financiers via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -1777,6 +1776,28 @@
       "editorialRationale": "",
       "proposedCandidates": [
         {
+          "title": "Incident with Webhooks",
+          "url": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
+          "sourceName": "GitHub Status",
+          "sourceOwner": "github-status",
+          "sourceTier": "primary",
+          "sourceCategory": "technology",
+          "publishedAt": "2026-12-13T19:30:35.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 87,
+          "decisionType": "context",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "developer-platform",
+            "provider-incident",
+            "dependency",
+            "service-disruption"
+          ],
+          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
+        },
+        {
           "title": "Incident with Copilot",
           "url": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
           "sourceName": "GitHub Status",
@@ -1785,7 +1806,7 @@
           "sourceCategory": "technology",
           "publishedAt": "2026-12-10T19:00:35.000Z",
           "dateSource": "feed",
-          "relevanceScore": 88,
+          "relevanceScore": 87,
           "decisionType": "context",
           "riskAreas": [
             "digital-resilience"
@@ -1807,7 +1828,7 @@
           "sourceCategory": "technology",
           "publishedAt": "2026-12-10T17:32:26.000Z",
           "dateSource": "feed",
-          "relevanceScore": 86,
+          "relevanceScore": 85,
           "decisionType": "outage",
           "riskAreas": [
             "digital-resilience"
@@ -1829,7 +1850,7 @@
           "sourceCategory": "technology",
           "publishedAt": "2026-12-10T16:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 82,
+          "relevanceScore": 81,
           "decisionType": "context",
           "riskAreas": [
             "digital-resilience"
@@ -1853,28 +1874,6 @@
           "dateSource": "feed",
           "relevanceScore": 80,
           "decisionType": "outage",
-          "riskAreas": [
-            "digital-resilience"
-          ],
-          "tags": [
-            "developer-platform",
-            "provider-incident",
-            "dependency",
-            "service-disruption"
-          ],
-          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "title": "Degraded availability for GPT-6 Luna in Copilot",
-          "url": "https://www.githubstatus.com/incidents/gp7nhc88bwv9",
-          "sourceName": "GitHub Status",
-          "sourceOwner": "github-status",
-          "sourceTier": "primary",
-          "sourceCategory": "technology",
-          "publishedAt": "2026-11-19T16:37:00.000Z",
-          "dateSource": "feed",
-          "relevanceScore": 63,
-          "decisionType": "context",
           "riskAreas": [
             "digital-resilience"
           ],
@@ -1909,7 +1908,7 @@
           "sourceCategory": "ai-infrastructure",
           "publishedAt": "2026-12-11T17:52:26.000Z",
           "dateSource": "feed",
-          "relevanceScore": 82,
+          "relevanceScore": 81,
           "decisionType": "outage",
           "riskAreas": [
             "digital-resilience",
@@ -1930,7 +1929,7 @@
           "sourceCategory": "ai-infrastructure",
           "publishedAt": "2026-12-08T12:51:49.000Z",
           "dateSource": "feed",
-          "relevanceScore": 80,
+          "relevanceScore": 79,
           "decisionType": "outage",
           "riskAreas": [
             "digital-resilience",
@@ -2058,7 +2057,7 @@
           "sourceCategory": "markets",
           "publishedAt": "2026-12-07T17:09:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 74,
+          "relevanceScore": 73,
           "decisionType": "context",
           "riskAreas": [
             "market-plumbing",
@@ -2167,7 +2166,7 @@
           "sourceCategory": "cyber",
           "publishedAt": "2026-12-11T18:21:50.000Z",
           "dateSource": "feed",
-          "relevanceScore": 97,
+          "relevanceScore": 96,
           "decisionType": "context",
           "riskAreas": [
             "cyber-security",
@@ -2188,7 +2187,7 @@
           "sourceCategory": "cyber",
           "publishedAt": "2026-12-11T14:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 97,
+          "relevanceScore": 96,
           "decisionType": "context",
           "riskAreas": [
             "cyber-security",
@@ -2252,7 +2251,7 @@
           "sourceCategory": "cyber",
           "publishedAt": "2026-12-10T19:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 95,
+          "relevanceScore": 94,
           "decisionType": "context",
           "riskAreas": [
             "cyber-security",
@@ -2279,6 +2278,28 @@
       "editorialRationale": "",
       "proposedCandidates": [
         {
+          "title": "Incident with Webhooks",
+          "url": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
+          "sourceName": "GitHub Status",
+          "sourceOwner": "github-status",
+          "sourceTier": "primary",
+          "sourceCategory": "technology",
+          "publishedAt": "2026-12-13T19:30:35.000Z",
+          "dateSource": "feed",
+          "relevanceScore": 87,
+          "decisionType": "context",
+          "riskAreas": [
+            "digital-resilience"
+          ],
+          "tags": [
+            "developer-platform",
+            "provider-incident",
+            "dependency",
+            "service-disruption"
+          ],
+          "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
+        },
+        {
           "title": "Incident with Copilot",
           "url": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
           "sourceName": "GitHub Status",
@@ -2287,7 +2308,7 @@
           "sourceCategory": "technology",
           "publishedAt": "2026-12-10T19:00:35.000Z",
           "dateSource": "feed",
-          "relevanceScore": 88,
+          "relevanceScore": 87,
           "decisionType": "context",
           "riskAreas": [
             "digital-resilience"
@@ -2309,7 +2330,7 @@
           "sourceCategory": "technology",
           "publishedAt": "2026-12-10T17:32:26.000Z",
           "dateSource": "feed",
-          "relevanceScore": 86,
+          "relevanceScore": 85,
           "decisionType": "outage",
           "riskAreas": [
             "digital-resilience"
@@ -2331,7 +2352,7 @@
           "sourceCategory": "ai-infrastructure",
           "publishedAt": "2026-12-11T17:52:26.000Z",
           "dateSource": "feed",
-          "relevanceScore": 82,
+          "relevanceScore": 81,
           "decisionType": "outage",
           "riskAreas": [
             "digital-resilience",
@@ -2352,7 +2373,7 @@
           "sourceCategory": "technology",
           "publishedAt": "2026-12-10T16:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 82,
+          "relevanceScore": 81,
           "decisionType": "context",
           "riskAreas": [
             "digital-resilience"
@@ -2364,27 +2385,6 @@
             "service-disruption"
           ],
           "whyCandidate": "Pulled from GitHub Status via rss ingestion and matched the topic rules."
-        },
-        {
-          "title": "CRM Search is unavailable for some customers",
-          "url": "https://status.hubspot.com/incidents/yrnwzd2cb6br",
-          "sourceName": "HubSpot Status",
-          "sourceOwner": "hubspot-status",
-          "sourceTier": "primary",
-          "sourceCategory": "ai-infrastructure",
-          "publishedAt": "2026-12-08T12:51:49.000Z",
-          "dateSource": "feed",
-          "relevanceScore": 80,
-          "decisionType": "outage",
-          "riskAreas": [
-            "digital-resilience",
-            "board-accountability"
-          ],
-          "tags": [
-            "service-status",
-            "customer-platform"
-          ],
-          "whyCandidate": "Pulled from HubSpot Status via rss ingestion and matched the topic rules."
         }
       ]
     },
@@ -2478,7 +2478,7 @@
           "sourceCategory": "markets",
           "publishedAt": "2026-12-11T19:00:00.000Z",
           "dateSource": "feed",
-          "relevanceScore": 82,
+          "relevanceScore": 81,
           "decisionType": "context",
           "riskAreas": [
             "market-plumbing",

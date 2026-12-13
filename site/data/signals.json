@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-06",
-  "generatedAt": "2026-12-06T00:00:00.000Z",
+  "edition": "2026-12-13",
+  "generatedAt": "2026-12-13T00:00:00.000Z",
   "source": "site-bundle-publisher",
   "topics": [
     {
@@ -9,6 +9,20 @@
       "title": "AI, agents, and control evidence.",
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "Agent teams can fail collectively even when individual tasks look sound",
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
+          "source": "Primary / Anthropic / 2026-12-09",
+          "evidence": {
+            "sourceTitle": "The political economy of multi-agent governance",
+            "organisation": "Anthropic",
+            "publishedDate": "2026-12-09",
+            "sourceType": "research",
+            "significance": "Anthropic describes collective failures observed in internal multi-agent systems and controlled reproductions; its findings are exploratory research, not production failure rates.",
+            "sourceUrl": "https://www.anthropic.com/research/multi-agent-governance",
+            "accessedDate": "2026-12-13"
+          }
+        },
         {
           "title": "AI labs accelerate the move to post-quantum cryptography",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -74,25 +88,6 @@
             "sourceUrl": "https://openai.com/index/combatting-adversarial-distillation",
             "accessedDate": "2026-11-22"
           }
-        },
-        {
-          "title": "A stop instruction is only one part of agent containment",
-          "url": "https://openai.com/index/control-room/",
-          "source": "Primary / OpenAI / 2026-11-09",
-          "evidence": {
-            "sourceTitle": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-            "organisation": "OpenAI",
-            "publishedDate": "2026-11-09",
-            "sourceType": "company announcement",
-            "significance": "OpenAI says Control Room can halt further model output within 35 seconds after receiving a stop instruction and denies inference if the control service is unavailable. This is its account of research infrastructure, not proof that completed actions can be reversed or that an enterprise deployment has the same control.",
-            "sourceUrl": "https://openai.com/index/control-room/",
-            "accessedDate": "2026-11-15",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-15",
-              "reason": "The 9 November announcement date is independently recorded by Japan AISI’s 13 November roundup. OpenAI’s primary page describes the stop-instruction boundary, inference enforcement and fail-closed design."
-            }
-          }
         }
       ],
       "stillMaterial": [
@@ -155,6 +150,20 @@
       "title": "Failure paths, fallback evidence, and customer impact.",
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "Canadian supervisor asks firms to accelerate post-quantum migration",
+          "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
+          "source": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-11",
+          "evidence": {
+            "sourceTitle": "OSFI expects institutions to accelerate post-quantum cryptography (PQC) migration - Office of the Superintendent of Financial Institutions",
+            "organisation": "Office of the Superintendent of Financial Institutions",
+            "publishedDate": "2026-12-11",
+            "sourceType": "regulator",
+            "significance": "OSFI expects federally regulated financial institutions to accelerate migration, prioritise critical systems and third parties, and demonstrate progress. It does not specify a universal completion date in this letter.",
+            "sourceUrl": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
+            "accessedDate": "2026-12-13"
+          }
+        },
         {
           "title": "DWP recovery shows why restoring access is only part of resilience",
           "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
@@ -221,25 +230,6 @@
               "reason": "PRA primary speech page displays publication date 22 October 2026 and states the new directorate and intended joint FCA consultation. Primary page rechecked on 22 November 2026."
             }
           }
-        },
-        {
-          "title": "OpenAI reports stronger containment after frontier-model boundary tests",
-          "url": "https://openai.com/index/securing-our-frontier-model-training-environment/",
-          "source": "Primary / OpenAI / 2026-10-23",
-          "evidence": {
-            "sourceTitle": "Securing our frontier model training environment",
-            "organisation": "OpenAI",
-            "publishedDate": "2026-10-23",
-            "sourceType": "company announcement",
-            "significance": "OpenAI says it hardened its internal training and evaluation environments, including no live internet access for frontier training, and used high-compute red-teaming to find weaknesses. This is the provider’s account of its research environment, not independent assurance or evidence about customer deployments.",
-            "sourceUrl": "https://openai.com/index/securing-our-frontier-model-training-environment/",
-            "accessedDate": "2026-12-06",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-12-06",
-              "reason": "OpenAI’s primary post is dated 23 October 2026 and expressly describes its own model training and evaluation environments, not customer deployments. Rechecked the linked primary publication on 6 December 2026."
-            }
-          }
         }
       ],
       "stillMaterial": [
@@ -278,21 +268,19 @@
           }
         },
         {
-          "rank": 10,
-          "title": "Patch SLAs are compressing as AI changes vulnerability discovery",
-          "url": "https://www.wired.com/story/cisa-ai-vulnerability-directive",
-          "source": "Other reporting / WIRED / 2026-06-10",
-          "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant resilience control anchor; no stronger fresh source cleared this week's editorial threshold.",
+          "title": "A cross-system recovery exercise depends on shared service mapping",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+          "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-09",
           "evidence": {
-            "sourceTitle": "Patch SLAs are compressing as AI changes vulnerability discovery",
-            "organisation": "WIRED",
-            "publishedDate": "2026-06-10",
-            "sourceType": "other reporting",
-            "significance": "Supports the signal by linking WIRED evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.wired.com/story/cisa-ai-vulnerability-directive",
-            "accessedDate": "2026-07-09"
-          }
+            "sourceTitle": "First meeting of the Systemic Resilience Council",
+            "organisation": "Bank of England and Prudential Regulation Authority",
+            "publishedDate": "2026-12-09",
+            "sourceType": "regulator",
+            "significance": "The council identifies shared dependencies and core banking and payments recovery as cross-system work.",
+            "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+            "accessedDate": "2026-12-13"
+          },
+          "stillMaterialReviewedAt": "2026-12-13"
         }
       ]
     },
@@ -364,18 +352,19 @@
           }
         },
         {
-          "title": "BIS puts critical third-party dependence inside the cyber-resilience test",
-          "url": "https://www.bis.org/media-releases/20260908-global-standard-setting-bodies-publish-toolkit-cyber-resilience-fmis-and-discussion-paper-fmis",
-          "source": "Primary / Bank for International Settlements / 2026-09-08",
+          "title": "The Bank sees limits in third-party oversight of frontier AI",
+          "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+          "source": "Primary / Bank of England / 2026-11-26",
           "evidence": {
-            "sourceTitle": "Global standard-setting bodies publish a toolkit for cyber resilience at FMIs and a discussion paper on FMIs’ reliance on third-party service providers",
-            "organisation": "Bank for International Settlements",
-            "publishedDate": "2026-09-08",
-            "sourceType": "international standard setter",
-            "significance": "CPMI-IOSCO's toolkit and discussion paper connect cyber resilience to financial market infrastructures' reliance on critical third-party services. Firms should be able to show the service map, the intervention and escalation authority, and the evidence that recovery and supplier arrangements work together; comments are requested by 1 December 2026.",
-            "sourceUrl": "https://www.bis.org/media-releases/20260908-global-standard-setting-bodies-publish-toolkit-cyber-resilience-fmis-and-discussion-paper-fmis",
-            "accessedDate": "2026-09-13"
-          }
+            "sourceTitle": "Financial Stability Report – November 2026",
+            "organisation": "Bank of England",
+            "publishedDate": "2026-11-26",
+            "sourceType": "regulator",
+            "significance": "The Bank of England says shared-provider oversight can address some concentration risks but may not fully mitigate risks from frontier AI capabilities and their use. This is the Bank’s assessment, not a finding about a particular firm.",
+            "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+            "accessedDate": "2026-11-29"
+          },
+          "stillMaterialReviewedAt": "2026-12-06"
         }
       ],
       "stillMaterial": [
@@ -397,23 +386,6 @@
           }
         },
         {
-          "rank": 10,
-          "title": "FSB consults on sound practices for AI adoption, including third-party and vendor concentration risk oversight",
-          "url": "https://www.fsb.org/2026/06/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-consultation-report/",
-          "source": "Primary / FSB / 2026-06-10",
-          "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant third-party control anchor; no stronger fresh source cleared this week's editorial threshold.",
-          "evidence": {
-            "sourceTitle": "FSB consults on sound practices for AI adoption, including third-party and vendor concentration risk oversight",
-            "organisation": "FSB",
-            "publishedDate": "2026-06-10",
-            "sourceType": "regulator",
-            "significance": "Supports the signal by linking FSB evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.fsb.org/2026/06/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-consultation-report/",
-            "accessedDate": "2026-07-09"
-          }
-        },
-        {
           "title": "The Bank sees limits in third-party oversight of frontier AI",
           "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
           "source": "Primary / Bank of England / 2026-11-26",
@@ -427,6 +399,21 @@
             "accessedDate": "2026-11-29"
           },
           "stillMaterialReviewedAt": "2026-12-06"
+        },
+        {
+          "title": "Post-quantum migration plans must include material suppliers",
+          "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
+          "source": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-11",
+          "evidence": {
+            "sourceTitle": "OSFI expects institutions to accelerate post-quantum cryptography (PQC) migration - Office of the Superintendent of Financial Institutions",
+            "organisation": "Office of the Superintendent of Financial Institutions",
+            "publishedDate": "2026-12-11",
+            "sourceType": "regulator",
+            "significance": "OSFI says migration roadmaps should focus on critical systems, sensitive information and third-party dependencies.",
+            "sourceUrl": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
+            "accessedDate": "2026-12-13"
+          },
+          "stillMaterialReviewedAt": "2026-12-13"
         }
       ]
     },
@@ -436,6 +423,20 @@
       "title": "Capital, liquidity, infrastructure, and concentration risk.",
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "UK tokenisation roadmap turns infrastructure ambition into a delivery sequence",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+          "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-07",
+          "evidence": {
+            "sourceTitle": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+            "organisation": "Bank of England and Prudential Regulation Authority",
+            "publishedDate": "2026-12-07",
+            "sourceType": "regulator",
+            "significance": "The Bank of England and FCA set out planned milestones for tokenised securities and settlement; the roadmap describes future initiatives rather than completed market infrastructure.",
+            "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+            "accessedDate": "2026-12-13"
+          }
+        },
         {
           "title": "CFTC proposes protections for direct retail clearing",
           "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
@@ -480,11 +481,11 @@
             "sourceType": "regulator",
             "significance": "The survey was open 21–23 October and received responses from 80 selected market participants. Published median expectations placed Bank Rate at 4.00% after the December meeting and 4.25% in February and March 2027. These are respondents' expectations, not an MPC decision or Bank forecast. Use as a scenario input for borrowers and infrastructure providers exposed to financing-cost changes.",
             "sourceUrl": "https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-november-2026",
-            "accessedDate": "2026-11-08",
+            "accessedDate": "2026-12-13",
             "sourceDateVerification": {
               "status": "manual-verified",
-              "verifiedDate": "2026-11-08",
-              "reason": "The Bank of England page is dated 6 November 2026 and states the 80-respondent base and question-level median Bank Rate expectations."
+              "verifiedDate": "2026-12-13",
+              "reason": "The Bank of England primary page states publication on 6 November 2026, responses from 80 participants, and the median rate expectations shown. The survey records expectations rather than a policy decision."
             }
           }
         },
@@ -504,25 +505,6 @@
               "status": "manual-verified",
               "verifiedDate": "2026-12-06",
               "reason": "The SEC-hosted Form S-1 states it was filed on 26 October 2026 and shows the proposed offering terms are incomplete and subject to effectiveness. Rechecked the linked primary publication on 6 December 2026. The SEC notice of effectiveness was also checked and records 18 November 2026."
-            }
-          }
-        },
-        {
-          "title": "FCA review finds varied conflicts controls in private markets",
-          "url": "https://www.fca.org.uk/publications/multi-firm-reviews/conflicts-interest-fair-customer-treatment-private-markets",
-          "source": "Primary / Financial Conduct Authority / 2026-10-23",
-          "evidence": {
-            "sourceTitle": "Conflicts of interest and fair customer treatment in private markets",
-            "organisation": "Financial Conduct Authority",
-            "publishedDate": "2026-10-23",
-            "sourceType": "regulator",
-            "significance": "The FCA reports varied control maturity and calls on firms to review gaps in identifying and managing conflicts. Treat this as supervisory feedback from a multi-firm review, not a new rule.",
-            "sourceUrl": "https://www.fca.org.uk/publications/multi-firm-reviews/conflicts-interest-fair-customer-treatment-private-markets",
-            "accessedDate": "2026-11-22",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-22",
-              "reason": "FCA primary review page displays 23 October 2026 and describes its findings and requested firm action. Primary page rechecked on 22 November 2026."
             }
           }
         }
@@ -588,6 +570,20 @@
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
         {
+          "title": "Cross-border asset recovery tests the trace from suspected proceeds to property",
+          "url": "https://www.nationalcrimeagency.gov.uk/news/luxury-london-properties-forfeited-following-two-further-unexplained-wealth-orders",
+          "source": "Primary / National Crime Agency / 2026-12-08",
+          "evidence": {
+            "sourceTitle": "Luxury London properties forfeited following two further Unexplained Wealth Orders",
+            "organisation": "National Crime Agency",
+            "publishedDate": "2026-12-08",
+            "sourceType": "regulator",
+            "significance": "The NCA reports two court-approved settlements to recover UK assets connected in its assessment to the Singapore money-laundering investigation. Allegations and settlement terms should not be treated as findings beyond the source.",
+            "sourceUrl": "https://www.nationalcrimeagency.gov.uk/news/luxury-london-properties-forfeited-following-two-further-unexplained-wealth-orders",
+            "accessedDate": "2026-12-13"
+          }
+        },
+        {
           "title": "SEC alleges brokerage statements masked unexecuted trades",
           "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
           "source": "Primary / US Securities and Exchange Commission / 2026-12-04",
@@ -651,20 +647,6 @@
             "significance": "FINMA says its revised anti-money-laundering ordinance enters into force on 1 January 2027. The associated self-regulation provides a four-month transition period; affected firms must assess which provisions apply to their own activities.",
             "sourceUrl": "https://www.finma.ch/en/news/2026/11/20261110-mm-gwv-finma",
             "accessedDate": "2026-11-15"
-          }
-        },
-        {
-          "title": "OFSI grants a time-bound licence to wind down Zarubezhneft transactions",
-          "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611080040",
-          "source": "Primary / UK Office of Financial Sanctions Implementation / 2026-10-08",
-          "evidence": {
-            "sourceTitle": "Guidance: OFSI General Licence - INT/2026/11080040",
-            "organisation": "UK Office of Financial Sanctions Implementation",
-            "publishedDate": "2026-10-08",
-            "sourceType": "regulator",
-            "significance": "OFSI's licence permits defined persons and relevant UK institutions to wind down or divest from transactions involving Zarubezhneft JSC or its subsidiaries. It runs from 8 October to 21 November 2026 and requires complete, readable records for six years. Firms should confirm entity ownership, transaction scope and licence conditions before relying on the permission.",
-            "sourceUrl": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611080040",
-            "accessedDate": "2026-10-11"
           }
         }
       ],
@@ -756,6 +738,20 @@
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
         {
+          "title": "An exploited web-server flaw makes containment and recovery a single decision",
+          "url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+          "source": "Primary / Rapid7 Research / 2026-12-11",
+          "evidence": {
+            "sourceTitle": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+            "organisation": "Rapid7 Research",
+            "publishedDate": "2026-12-11",
+            "sourceType": "company announcement",
+            "significance": "Rapid7 reports exploitation of a .NET Framework ASP.NET vulnerability in customer environments. The UK NCSC separately confirms awareness of active exploitation; response choices must consider service impact.",
+            "sourceUrl": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+            "accessedDate": "2026-12-13"
+          }
+        },
+        {
           "title": "Microsoft traces AI-assisted intrusion across Linux systems",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike",
           "source": "Primary / Microsoft Security Blog / 2026-12-01",
@@ -801,20 +797,6 @@
             "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2",
             "accessedDate": "2026-11-22"
           }
-        },
-        {
-          "title": "GSocket persistence can survive the initial application patch",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2",
-          "source": "Primary / Microsoft Security Blog / 2026-11-11",
-          "evidence": {
-            "sourceTitle": "The global socket: how threat actors are weaponizing GSocket for stealthy C2",
-            "organisation": "Microsoft Security Blog",
-            "publishedDate": "2026-11-11",
-            "sourceType": "company announcement",
-            "significance": "Microsoft describes attackers using an outbound relay after compromising internet-facing applications. Patching the initial flaw does not itself remove the relay client or persistence; the report describes observed telemetry rather than the prevalence of compromise across banks.",
-            "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2",
-            "accessedDate": "2026-11-15"
-          }
         }
       ],
       "stillMaterial": [
@@ -859,21 +841,24 @@
           }
         },
         {
-          "rank": 9,
-          "title": "NIST proof keeps continuous adversarial monitoring ahead of fixed AI guardrails",
-          "url": "https://www.nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update",
-          "source": "Primary / NIST / 2026-06-09",
-          "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant cyber control anchor; no stronger fresh source cleared this week's editorial threshold.",
+          "title": "NCSC links exploitation response with the risk of outage",
+          "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/Active-exploitation-of-vulnerability-affecting-Microsoft-NET-Framework-ASPNET.pdf",
+          "source": "Primary / National Cyber Security Centre / 2026-12-09",
           "evidence": {
-            "sourceTitle": "NIST mathematical proof supports transition to continuous monitor and update",
-            "organisation": "NIST",
-            "publishedDate": "2026-06-09",
+            "sourceTitle": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+            "organisation": "National Cyber Security Centre",
+            "publishedDate": "2026-12-09",
             "sourceType": "regulator",
-            "significance": "NIST's work retains continuous monitoring and updating as the relevant control anchor when fixed AI guardrails no longer reflect the operating threat.",
-            "sourceUrl": "https://www.nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update",
-            "accessedDate": "2026-09-07"
-          }
+            "significance": "NCSC is aware of active exploitation and cautions that isolating affected systems may disrupt service.",
+            "sourceUrl": "https://www.ncsc.gov.uk/sites/default/files/2026-12/Active-exploitation-of-vulnerability-affecting-Microsoft-NET-Framework-ASPNET.pdf",
+            "accessedDate": "2026-12-13",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-13",
+              "reason": "The NCSC primary PDF explicitly states published 9 December 2026 on page 2."
+            }
+          },
+          "stillMaterialReviewedAt": "2026-12-13"
         }
       ],
       "shortlistCount": 4,
@@ -887,6 +872,20 @@
       "shortlistRationale": "No additional technology-failure candidate cleared the editorial materiality threshold for this edition.",
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "UK resilience council puts shared recovery on the agenda",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+          "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-09",
+          "evidence": {
+            "sourceTitle": "First meeting of the Systemic Resilience Council",
+            "organisation": "Bank of England and Prudential Regulation Authority",
+            "publishedDate": "2026-12-09",
+            "sourceType": "regulator",
+            "significance": "The Bank of England says its new council will work on banking and payments recovery, sterling markets, frontier AI in cyber defence and cryptographic agility across the financial system.",
+            "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+            "accessedDate": "2026-12-13"
+          }
+        },
         {
           "title": "GitHub disruption left some workflow events unreplayed",
           "url": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
@@ -941,25 +940,6 @@
               "status": "manual-verified",
               "verifiedDate": "2026-11-15",
               "reason": "GitHub Status timestamps this incident on 7 October 2026; the initial report identifies a disruption between 15:06 and 15:16 UTC. The primary incident record was checked directly. Rechecked against the linked primary source on 15 November 2026."
-            }
-          }
-        },
-        {
-          "title": "Incident with Git Operations, Issues, Actions and Pull Requests",
-          "url": "https://www.githubstatus.com/incidents/qpfv5p86dmrl",
-          "source": "Primary / GitHub Status / 2026-10-07",
-          "evidence": {
-            "sourceTitle": "Incident with Git Operations, Issues, Actions and Pull Requests",
-            "organisation": "GitHub Status",
-            "publishedDate": "2026-10-07",
-            "sourceType": "company announcement",
-            "significance": "GitHub reported a second roughly ten-minute service disruption on 7 October, affecting Git operations, issues, pull requests and Actions, after an earlier incident that day. The provider said durable mitigation was in progress and later reported recovery. Treat the pair as a same-day recurrence, not evidence of a prolonged or continuing outage.",
-            "sourceUrl": "https://www.githubstatus.com/incidents/qpfv5p86dmrl",
-            "accessedDate": "2026-10-11",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-15",
-              "reason": "GitHub Status timestamps this second incident on 7 October 2026; the report identifies a recurrence between 16:52 and 17:01 UTC. The primary incident record was checked directly. Rechecked against the linked primary source on 15 November 2026."
             }
           }
         }
@@ -1032,6 +1012,25 @@
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
         {
+          "title": "SEC proposes a conditional approach to off-channel recordkeeping",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+          "source": "Primary / US Securities and Exchange Commission / 2026-12-10",
+          "evidence": {
+            "sourceTitle": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+            "organisation": "US Securities and Exchange Commission",
+            "publishedDate": "2026-12-10",
+            "sourceType": "regulator",
+            "significance": "The SEC proposes a safe harbour subject to specified policies and conditions, alongside changes to investment-adviser recordkeeping. The proposals are not final rules.",
+            "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+            "accessedDate": "2026-12-13",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-13",
+              "reason": "The SEC primary release explicitly states 10 December 2026; the automated audit extracted an unrelated site date."
+            }
+          }
+        },
+        {
           "title": "APRA proposes a formal register for material providers",
           "url": "https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information",
           "source": "Primary / Australian Prudential Regulation Authority / 2026-12-03",
@@ -1101,25 +1100,6 @@
               "reason": "The CNIL primary page displays 16 October 2026 beneath the headline and describes the joint CNIL, ICO and CNPD study. The date was checked directly on the primary page. Primary page rechecked on 22 November 2026."
             }
           }
-        },
-        {
-          "title": "CNIL closes France Travail injunction after security controls were implemented",
-          "url": "https://www.cnil.fr/fr/cloture-injonction-france-travail",
-          "source": "Primary / Commission nationale de l'informatique et des libertés / 2026-10-08",
-          "evidence": {
-            "sourceTitle": "Clôture de l’injonction prononcée à l’encontre de FRANCE TRAVAIL",
-            "organisation": "Commission nationale de l'informatique et des libertés",
-            "publishedDate": "2026-10-08",
-            "sourceType": "regulator",
-            "significance": "CNIL closed its injunction after France Travail demonstrated stronger passwords, multi-factor authentication for adviser accounts, active log monitoring and access limited to job-related data. The authority did not apply the daily penalty. The case shows remediation closure tied to implemented measures, rather than a policy commitment alone.",
-            "sourceUrl": "https://www.cnil.fr/fr/cloture-injonction-france-travail",
-            "accessedDate": "2026-10-11",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-15",
-              "reason": "CNIL's primary page displays 8 October 2026 beneath the title. Its page date was checked directly. Rechecked against the linked primary source on 15 November 2026."
-            }
-          }
         }
       ],
       "stillMaterial": [
@@ -1144,26 +1124,6 @@
           }
         },
         {
-          "title": "CNIL turns e-invoicing platforms into a data-role and retention test",
-          "url": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
-          "source": "Primary / Commission nationale de l'informatique et des libertés / 2026-09-10",
-          "evidence": {
-            "sourceTitle": "Facturation électronique : quels enjeux pour la protection des données personnelles ?",
-            "organisation": "Commission nationale de l'informatique et des libertés",
-            "publishedDate": "2026-09-10",
-            "sourceType": "regulator",
-            "significance": "CNIL's guidance accompanies the live French e-invoicing reform and sets out the practical boundary between controller and processor, the need for appropriate contracts, data minimisation, retention and platform traceability. For affected firms, the implementation question is whether the chosen platform's data use, access controls and audit record match the intended operating role.",
-            "sourceUrl": "https://www.cnil.fr/fr/facturation-electronique-quels-enjeux",
-            "accessedDate": "2026-11-22",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-22",
-              "reason": "The CNIL primary page displays 10 September 2026 beneath the headline. The date and e-invoicing guidance were checked directly on the primary page. Primary page rechecked on 22 November 2026."
-            }
-          },
-          "stillMaterialReviewedAt": "2026-11-29"
-        },
-        {
           "title": "Irish DPC orders DPIAs and controls after children’s paper-record failings",
           "url": "https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-publishes-final-decision-following-inquiry-childrens-health-ireland-chi",
           "source": "Primary / Data Protection Commission Ireland / 2026-10-01",
@@ -1177,6 +1137,26 @@
             "accessedDate": "2026-10-04"
           },
           "stillMaterialReviewedAt": "2026-12-06"
+        },
+        {
+          "title": "French authorities release a tool to test AI model data memorisation",
+          "url": "https://www.cnil.fr/fr/paname",
+          "source": "Primary / Commission nationale de l'informatique et des libertés / 2026-12-08",
+          "evidence": {
+            "sourceTitle": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+            "organisation": "Commission nationale de l'informatique et des libertés",
+            "publishedDate": "2026-12-08",
+            "sourceType": "regulator",
+            "significance": "CNIL and partners released an open-source tool to assess memorisation risks in AI models; results depend on the tested model and access.",
+            "sourceUrl": "https://www.cnil.fr/fr/paname",
+            "accessedDate": "2026-12-13",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-13",
+              "reason": "The primary CNIL article displays 8 December 2026 beneath its headline."
+            }
+          },
+          "stillMaterialReviewedAt": "2026-12-13"
         }
       ]
     }

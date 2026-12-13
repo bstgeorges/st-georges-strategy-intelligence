@@ -133,13 +133,13 @@ npm run sources:promote
 npm run sources:audit
 ```
 
-4. Archive the current live pages:
+4. Confirm that the prior weekly brief exists under `dashboard/signals-archive/brief/` for its publication date; the site build maintains that archive. The legacy dashboard and AI Signals archive helper below is separate: use it only when each selected legacy source actually carries the date being archived. It refuses to relabel an older source as a newer edition. If their dates differ, archive each independently with `--target intelligence` or `--target ai-signals` and its own source date; do not overwrite an existing snapshot.
 
 ```bash
 npm run archive:current -- --date YYYY-MM-DD
 ```
 
-Use the publication date for `YYYY-MM-DD`.
+Use the source page's actual edition date for `YYYY-MM-DD`, not the current weekly brief's date by assumption.
 
 5. Update the live pages:
 

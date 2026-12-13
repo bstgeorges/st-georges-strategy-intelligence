@@ -1,21 +1,17 @@
-# Signals promotion log — 2026-12-06
+# Signals promotion log — 2026-12-13
 
 - ai: promoted 1 fresh candidate(s), kept 4 existing row(s)
-    + "Containing AI agents with honeytokens" — Primary / Anthropic / 2026-12-03 — https://www.anthropic.com/research/honeytokens
-- resilience: promoted 0 fresh candidate(s), kept 5 existing row(s)
-- third-party: promoted 0 fresh candidate(s), kept 5 existing row(s)
+    + "The political economy of multi-agent governance" — Primary / Anthropic / 2026-12-09 — https://www.anthropic.com/research/multi-agent-governance
+- resilience: promoted 1 fresh candidate(s), kept 4 existing row(s)
+    + "OSFI expects institutions to accelerate post-quantum cryptography (PQC) migration - Office of the Superintendent of Financial Institutions" — Primary / Office of the Superintendent of Financial Institutions / 2026-12-11 — https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration
+- third-party: promoted 0 fresh candidate(s), kept 5 existing row(s); skipped 3 (stale backfill excluded: https://www.bis.org/media-releases/20260908-global-standard-setting-bodies-publish-toolkit-cyber-resilience-fmis-and-discussion-paper-fmis; stale backfill excluded: https://www.ft.com/content/61ccaf26-e0cf-41af-afc6-f5eb43e4e568; stale backfill excluded: https://www.fsb.org/2026/06/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-consultation-report/)
 - market-structure: promoted 1 fresh candidate(s), kept 4 existing row(s)
-    + "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants" — Primary / US Commodity Futures Trading Commission / 2026-12-03 — https://www.cftc.gov/PressRoom/PressReleases/9333-26
+    + "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation" — Primary / Bank of England and Prudential Regulation Authority / 2026-12-07 — https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation
 - financial-crime: promoted 1 fresh candidate(s), kept 4 existing row(s)
-    + "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud" — Primary / US Securities and Exchange Commission / 2026-12-04 — https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud
+    + "Luxury London properties forfeited following two further Unexplained Wealth Orders" — Primary / National Crime Agency / 2026-12-08 — https://www.nationalcrimeagency.gov.uk/news/luxury-london-properties-forfeited-following-two-further-unexplained-wealth-orders
 - cyber: promoted 1 fresh candidate(s), kept 3 existing row(s)
-    + "Threat actors use AI-assisted framework to target Linux systems" — Primary / Microsoft Security Blog / 2026-12-01 — https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike
+    + "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero" — Primary / Rapid7 Research / 2026-12-11 — https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero
 - technology-failure: promoted 1 fresh candidate(s), kept 3 existing row(s)
-    + "Incident with Webhooks and Actions" — Primary / GitHub Status / 2026-12-02 — https://www.githubstatus.com/incidents/121bhnw0ptrb
+    + "First meeting of the Systemic Resilience Council" — Primary / Bank of England and Prudential Regulation Authority / 2026-12-09 — https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council
 - data: promoted 1 fresh candidate(s), kept 4 existing row(s)
-    + "Consultation on a new reporting standard to streamline the collection of information on material service provider and critical operations | APRA" — Primary / Australian Prudential Regulation Authority / 2026-12-03 — https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information
-
-## Editorial correction — 6 December 2026
-
-- AI lead changed to the 5 December Anthropic–OpenAI joint cryptography statement, already present in the reviewed candidate feed. The honeytoken research remains in the AI register.
-- Resilience lead changed to the 4 December update to the 27 November DWP source, independently checked as a public-sector recovery comparison. It was not a new item in the candidate feed.
+    + "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants" — Primary / US Securities and Exchange Commission / 2026-12-10 — https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel

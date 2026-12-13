@@ -1,112 +1,109 @@
 {
-  "editionNumber": "Edition 25",
-  "title": "Recover the service. Then check what it runs on.",
-  "weekOf": "2026-11-30",
-  "publicationDate": "2026-12-06",
+  "editionNumber": "Edition 26",
+  "title": "Test the hand-offs, not just the result.",
+  "weekOf": "2026-12-07",
+  "publicationDate": "2026-12-13",
   "canonicalUrl": "https://stgeorgesstrategy.com/brief/",
   "status": "current",
   "signalsRanked": 5,
   "streamsScanned": 8,
-  "mainJudgement": "Recover the service. Then check what it runs on.",
+  "mainJudgement": "Test the hand-offs, not just the result.",
   "committeeQuestion": {
-    "domain": "Cryptographic migration",
-    "question": "Where does critical business activity depend on cryptography we cannot readily replace?",
-    "why": "OpenAI and Anthropic report weaknesses in some existing cryptography and are accelerating their own post-quantum migration.",
-    "evidence": "A critical-service cryptography inventory, supplier dependencies and a prioritised migration decision.",
+    "domain": "Agent control",
+    "question": "Which mandatory step can an agent-supported workflow bypass while still producing a plausible result?",
+    "why": "Anthropic describes coordination failures in its own multi-agent research; a separate coding-agent preprint found gaps in procedural adherence.",
+    "evidence": "An execution trace and independent test of a mandatory authorisation or review step.",
     "links": [
       "brief",
-      "ai",
-      "cyber"
+      "ai"
     ]
   },
   "committeeQuestions": [
     {
-      "domain": "Cryptographic migration",
-      "question": "Where does critical business activity depend on cryptography we cannot readily replace?",
-      "why": "OpenAI and Anthropic report weaknesses in some existing cryptography and are accelerating their own post-quantum migration.",
-      "evidence": "A critical-service cryptography inventory, supplier dependencies and a prioritised migration decision.",
+      "domain": "Agent control",
+      "question": "Which mandatory step can an agent-supported workflow bypass while still producing a plausible result?",
+      "why": "Anthropic describes coordination failures in its own multi-agent research; a separate coding-agent preprint found gaps in procedural adherence.",
+      "evidence": "An execution trace and independent test of a mandatory authorisation or review step.",
       "links": [
         "brief",
-        "ai",
-        "cyber"
+        "ai"
       ]
     },
     {
-      "domain": "Operational recovery",
-      "question": "Can we continue a critical service and restore it safely after a cyber disruption?",
-      "why": "DWP reports a phased return of online services after a cyberattack; this public-sector case is a comparison, not evidence of a bank breach.",
-      "evidence": "A recent recovery exercise showing minimum service, restoration conditions and unresolved dependencies.",
-      "links": [
-        "brief",
-        "resilience",
-        "technology-failure"
-      ]
-    },
-    {
-      "domain": "Release integrity",
-      "question": "How do we detect and recover workflow events that a development platform did not process during an outage?",
-      "why": "GitHub reported that some workflow-triggering events during its 2 December disruption were not automatically replayed.",
-      "evidence": "A reconciliation of expected and completed release events for one critical pipeline during an outage exercise.",
+      "domain": "Shared recovery",
+      "question": "Can we restore one critical service when a common provider or market dependency is unavailable?",
+      "why": "The Bank of England’s resilience council has made cross-system banking and payments recovery an initial workstream.",
+      "evidence": "A joint recovery exercise showing dependencies, decision owners and unresolved hand-offs.",
       "links": [
         "brief",
         "technology-failure",
         "third-party"
       ]
+    },
+    {
+      "domain": "Cyber containment",
+      "question": "Where could a response to an exploited web-server flaw interrupt a critical service, and who decides the trade-off?",
+      "why": "The NCSC warns of active exploitation of CVE-2026-142748 and notes that isolation may cause an outage.",
+      "evidence": "An affected-system inventory, isolation decision and restoration or alternative-service plan.",
+      "links": [
+        "brief",
+        "cyber",
+        "resilience"
+      ]
     }
   ],
   "judgement": {
-    "title": "Recover the service. Then check what it runs on.",
-    "editorialAngle": "Treat the cryptographic migration and recovery of essential services as two distinct resilience decisions requiring action now.",
-    "distinctFromPrevious": "The previous edition focused on reconciling delayed regulatory filings. This correction leads with cryptographic migration and the staged recovery of essential services after disruption.",
-    "observation": "On 5 December, OpenAI and Anthropic reported weaknesses in some existing internet cryptography and said they were accelerating their own post-quantum migrations. They say the findings do not affect NIST post-quantum standards and are not an immediate public threat. On 4 December, the UK Department for Work and Pensions reported the phased restoration of online services following a cyberattack.",
-    "executiveJudgement": "Neither announcement proves a financial institution has been compromised. Together they bring two practical questions forward: whether a firm knows which cryptography protects its critical services, and whether it can keep those services operating and restore them safely during disruption. The DWP case is a public-sector comparison, not a banking incident.",
-    "implication": "Pick one critical service. Ask the technology and resilience leads to show which cryptography and suppliers it depends on, what the migration decision is, and what evidence would be needed before the service could safely return after an outage.",
-    "archiveCorrection": "Updated 6 December 2026 to give greater prominence to cryptographic migration and operational resilience after the original publication."
+    "title": "Test the hand-offs, not just the result.",
+    "editorialAngle": "Test procedural control and recovery across organisational and agent hand-offs.",
+    "distinctFromPrevious": "The previous edition focused on cryptographic migration and staged service recovery; this edition tests control evidence at agent and cross-firm hand-offs.",
+    "observation": "Anthropic reports that its internal multi-agent systems have shown collective failures, and researchers found coding agents often failed to follow procedural requirements in a controlled benchmark. The Bank of England has also set recovery of banking and payment services across the financial system as a workstream of its new resilience council.",
+    "executiveJudgement": "The common challenge is coordination across boundaries: a satisfactory individual action does not establish that the wider process was controlled or that dependent services can recover together. The agent findings are research in particular environments, not measured bank failure rates. The council statement describes a work programme, not proof that collective recovery is already effective.",
+    "implication": "Choose one consequential agent-supported workflow and one critical external dependency. Ask the accountable owners to demonstrate the mandatory control at each hand-off, test a failure across the boundary, and bring the missing evidence and recovery decision to the next risk committee."
   },
   "weeklyReadout": {
-    "heading": "Can critical services recover safely as cryptographic risk changes?",
+    "heading": "Can the control survive the hand-off?",
     "steps": [
-      "Choose one critical service and its supporting suppliers.",
-      "Identify its cryptography and migration decision.",
-      "Set the conditions for safe restoration after disruption.",
-      "Record the remaining gaps and accountable decisions."
+      "Choose an agent-supported workflow and an external dependency.",
+      "Identify mandatory control and recovery hand-offs.",
+      "Test a failure across each boundary.",
+      "Record missing evidence and the accountable decision."
     ]
   },
   "topSignals": [
     {
       "topic": "ai",
-      "title": "AI labs accelerate the move to post-quantum cryptography",
-      "label": "Anthropic and OpenAI · Joint statement · 5 Dec 2026",
-      "why": "The companies report separately finding weaknesses in some existing internet cryptography, say these do not affect NIST post-quantum standards or pose an immediate public threat, and plan to bring their own migration forward to the first half of 2027. Their methods and discovery timelines are not public.",
-      "source": "Primary / Anthropic and OpenAI / 2026-12-05"
-    },
-    {
-      "topic": "resilience",
-      "title": "DWP recovery shows why restoring access is only part of resilience",
-      "label": "DWP · Recovery update · 4 Dec 2026",
-      "why": "On 4 December the department reported phased restoration after an AI-enabled cyberattack and said some backend credentials were accessed. This is a public-sector incident; its recovery sequence offers a control comparison rather than evidence of an attack on a bank.",
-      "source": "Primary / Department for Work and Pensions / 2026-11-27"
-    },
-    {
-      "topic": "technology-failure",
-      "title": "GitHub disruption left some workflow events unreplayed",
-      "label": "GitHub Status · Incident with Webhooks and Actions",
-      "why": "GitHub reported a disruption affecting Actions, webhooks and other services on 2 December. It says some workflow-triggering events were not processed and could require users to repeat the action; restoration alone did not replay every event.",
-      "source": "Primary / GitHub Status / 2026-12-02"
+      "title": "Agent teams can fail collectively even when individual tasks look sound",
+      "label": "Anthropic · Multi-agent research · 9 Dec 2026",
+      "why": "Anthropic describes collective failures observed in internal multi-agent systems and controlled reproductions; its findings are exploratory research, not production failure rates.",
+      "source": "Primary / Anthropic / 2026-12-09"
     },
     {
       "topic": "cyber",
-      "title": "Microsoft traces AI-assisted intrusion across Linux systems",
-      "label": "Microsoft Security Blog · Threat actors use AI-assisted framework to target Linux systems",
-      "why": "Microsoft reports an intrusion at an internet service provider and assesses that AI assisted parts of the operation; its evidence does not establish complete autonomy. The account supports testing application-origin shell detection and credential containment.",
-      "source": "Primary / Microsoft Security Blog / 2026-12-01"
+      "title": "An exploited web-server flaw makes containment and recovery a single decision",
+      "label": "Rapid7 and NCSC · Vulnerability response · Dec 2026",
+      "why": "Rapid7 reports exploitation of a .NET Framework ASP.NET vulnerability in customer environments. The UK NCSC separately confirms awareness of active exploitation; response choices must consider service impact.",
+      "source": "Primary / Rapid7 Research / 2026-12-11"
+    },
+    {
+      "topic": "technology-failure",
+      "title": "UK resilience council puts shared recovery on the agenda",
+      "label": "Bank of England · Council statement · 9 Dec 2026",
+      "why": "The Bank of England says its new council will work on banking and payments recovery, sterling markets, frontier AI in cyber defence and cryptographic agility across the financial system.",
+      "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-09"
+    },
+    {
+      "topic": "resilience",
+      "title": "Canadian supervisor asks firms to accelerate post-quantum migration",
+      "label": "OSFI · Supervisory letter · 11 Dec 2026",
+      "why": "OSFI expects federally regulated financial institutions to accelerate migration, prioritise critical systems and third parties, and demonstrate progress. It does not specify a universal completion date in this letter.",
+      "source": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-11"
     },
     {
       "topic": "data",
-      "title": "APRA proposes a formal register for material providers",
-      "label": "APRA · Proposed reporting standard · 3 Dec 2026",
-      "why": "APRA proposes a cross-industry reporting standard for material service providers and critical operations, with comments due 26 February 2027. The proposed commencement and first submission dates are not yet final requirements.",
-      "source": "Primary / Australian Prudential Regulation Authority / 2026-12-03"
+      "title": "SEC proposes a conditional approach to off-channel recordkeeping",
+      "label": "SEC · Proposal · 10 Dec 2026",
+      "why": "The SEC proposes a safe harbour subject to specified policies and conditions, alongside changes to investment-adviser recordkeeping. The proposals are not final rules.",
+      "source": "Primary / US Securities and Exchange Commission / 2026-12-10"
     }
   ]
 }

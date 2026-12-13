@@ -189,7 +189,7 @@ function archiveIntelligence(options, displayDate, actions) {
   );
   html = replaceRequired(
     html,
-    /<a class="button secondary" href="https:\/\/stgeorgesstrategy\.com\/thevirtualofficer\/">&larr; The method behind this brief<\/a>/,
+    /<a class="button secondary" href="https:\/\/stgeorgesstrategy\.com\/(?:thevirtualofficer|brief)\/">(?:&larr; The method behind this brief|Five-minute edition &rarr;)<\/a>/,
     `<a class="button secondary" href="https://stgeorgesstrategy.com/intelligence/">&larr; Back to latest</a>`,
     "intelligence archive back link",
   );
@@ -359,6 +359,19 @@ function main() {
   const options = parseArgs(process.argv.slice(2));
   const displayDate = formatDisplayDate(options.date);
   const actions = [];
+
+  // Validate both sources before writing either archive. Relabelling an old
+  // live page with the requested date would create a false historical record.
+  if (options.target === "all" || options.target === "intelligence") {
+    const html = readRelative("dashboard/index.html");
+    const sourceDate = html.match(/<p class="edition-line">Live edition · (.*?) · /)?.[1];
+    if (sourceDate !== displayDate) throw new Error(`Intelligence source edition is ${sourceDate || "missing"}; requested archive date is ${displayDate}.`);
+  }
+  if (options.target === "all" || options.target === "ai-signals") {
+    const data = JSON.parse(readRelative("dashboard/data/ai-signals.json"));
+    const sourceDate = data.edition?.displayDate;
+    if (sourceDate !== displayDate) throw new Error(`AI Signals source edition is ${sourceDate || "missing"}; requested archive date is ${displayDate}.`);
+  }
 
   if (options.target === "all" || options.target === "intelligence") {
     archiveIntelligence(options, displayDate, actions);

@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-13",
-  "generatedAt": "2026-12-13T00:00:00.000Z",
+  "edition": "2026-12-20",
+  "generatedAt": "2026-12-20T00:00:00.000Z",
   "source": "site-bundle-publisher",
   "topics": [
     {
@@ -9,6 +9,20 @@
       "title": "AI, agents, and control evidence.",
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "OpenAI finds gaps in researchers’ oversight of agent decisions",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "Primary / OpenAI / 2026-12-18",
+          "evidence": {
+            "sourceTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+            "organisation": "OpenAI",
+            "publishedDate": "2026-12-18",
+            "sourceType": "company announcement",
+            "significance": "In OpenAI’s internal study, researchers sometimes could not identify decisions made by their agents. The survey concerns research workflows at one organisation, not a financial-services failure rate.",
+            "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+            "accessedDate": "2026-12-20"
+          }
+        },
         {
           "title": "Agent teams can fail collectively even when individual tasks look sound",
           "url": "https://www.anthropic.com/research/multi-agent-governance",
@@ -74,20 +88,6 @@
             "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
             "accessedDate": "2026-11-29"
           }
-        },
-        {
-          "title": "Model safeguards can be challenged through coordinated extraction",
-          "url": "https://openai.com/index/combatting-adversarial-distillation",
-          "source": "Primary / OpenAI / 2026-11-20",
-          "evidence": {
-            "sourceTitle": "Combatting adversarial distillation",
-            "organisation": "OpenAI",
-            "publishedDate": "2026-11-20",
-            "sourceType": "company announcement",
-            "significance": "OpenAI describes layered defences against adversarial distillation, including request-level protection and investigations. These are the provider’s account of its controls, not independent evidence of their effectiveness.",
-            "sourceUrl": "https://openai.com/index/combatting-adversarial-distillation",
-            "accessedDate": "2026-11-22"
-          }
         }
       ],
       "stillMaterial": [
@@ -148,7 +148,7 @@
       "id": "resilience",
       "route": "/signals/resilience/",
       "title": "Failure paths, fallback evidence, and customer impact.",
-      "stillMaterialReviewedAt": "2026-12-06",
+      "stillMaterialReviewedAt": "2026-12-20",
       "top5": [
         {
           "title": "Canadian supervisor asks firms to accelerate post-quantum migration",
@@ -239,40 +239,6 @@
       ],
       "stillMaterial": [
         {
-          "rank": 8,
-          "title": "Agent guardrails need operational recovery and incident communications",
-          "url": "https://www.techradar.com/pro/phishing-the-agent-why-ai-guardrails-arent-enough",
-          "source": "Other reporting / TechRadar / 2026-06-22",
-          "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant resilience control anchor; no stronger fresh source cleared this week's editorial threshold.",
-          "evidence": {
-            "sourceTitle": "Agent guardrails need operational recovery and incident communications",
-            "organisation": "TechRadar",
-            "publishedDate": "2026-06-22",
-            "sourceType": "other reporting",
-            "significance": "Supports the signal by linking TechRadar evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.techradar.com/pro/phishing-the-agent-why-ai-guardrails-arent-enough",
-            "accessedDate": "2026-07-09"
-          }
-        },
-        {
-          "rank": 9,
-          "title": "Regional network degradation can create uneven customer impact",
-          "url": "https://www.techradar.com/news/live/x-and-reddit-down-june-2026",
-          "source": "Other reporting / TechRadar / 2026-06-22",
-          "retention": "six-month-anchor",
-          "retentionReason": "Reviewed for the 2026-10-04 edition. Retained as a relevant resilience control anchor; no stronger fresh source cleared this week's editorial threshold.",
-          "evidence": {
-            "sourceTitle": "Regional network degradation can create uneven customer impact",
-            "organisation": "TechRadar",
-            "publishedDate": "2026-06-22",
-            "sourceType": "other reporting",
-            "significance": "Supports the signal by linking TechRadar evidence to the current governance, resilience, control, or market question.",
-            "sourceUrl": "https://www.techradar.com/news/live/x-and-reddit-down-june-2026",
-            "accessedDate": "2026-07-09"
-          }
-        },
-        {
           "title": "A cross-system recovery exercise depends on shared service mapping",
           "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
           "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-09",
@@ -286,6 +252,44 @@
             "accessedDate": "2026-12-13"
           },
           "stillMaterialReviewedAt": "2026-12-13"
+        },
+        {
+          "title": "NCSC links exploitation response with the risk of outage",
+          "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/Active-exploitation-of-vulnerability-affecting-Microsoft-NET-Framework-ASPNET.pdf",
+          "source": "Primary / National Cyber Security Centre / 2026-12-09",
+          "evidence": {
+            "sourceTitle": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+            "organisation": "National Cyber Security Centre",
+            "publishedDate": "2026-12-09",
+            "sourceType": "regulator",
+            "significance": "NCSC is aware of active exploitation and cautions that isolating affected systems may disrupt service.",
+            "sourceUrl": "https://www.ncsc.gov.uk/sites/default/files/2026-12/Active-exploitation-of-vulnerability-affecting-Microsoft-NET-Framework-ASPNET.pdf",
+            "accessedDate": "2026-12-13",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-13",
+              "reason": "The NCSC primary PDF explicitly states published 9 December 2026 on page 2."
+            }
+          },
+          "stillMaterialReviewedAt": "2026-12-13",
+          "rank": 7
+        },
+        {
+          "rank": 8,
+          "title": "The FCA asks firms to demonstrate resilience they can deliver now",
+          "url": "https://www.fca.org.uk/publications/good-and-poor-practice/operational-resilience-demonstrating-resilience-practice",
+          "source": "Primary / Financial Conduct Authority / 2026-11-11",
+          "evidence": {
+            "sourceTitle": "Operational resilience: demonstrating resilience in practice",
+            "organisation": "Financial Conduct Authority",
+            "publishedDate": "2026-11-11",
+            "sourceType": "regulator",
+            "significance": "The FCA’s review of 2025–26 self-assessments asks in-scope firms to demonstrate present capabilities under severe but plausible disruption rather than rely on future plans.",
+            "sourceUrl": "https://www.fca.org.uk/publications/good-and-poor-practice/operational-resilience-demonstrating-resilience-practice",
+            "accessedDate": "2026-12-20"
+          },
+          "retention": "six-month-anchor",
+          "retentionReason": "Reviewed on 20 December as a continuing supervisory baseline on current resilience capabilities."
         }
       ]
     },
@@ -434,6 +438,20 @@
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
         {
+          "title": "The FSB targets blind spots in leveraged sovereign-bond trading",
+          "url": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets",
+          "source": "Primary / Financial Stability Board / 2026-12-14",
+          "evidence": {
+            "sourceTitle": "FSB consults on metrics for a common global approach to monitoring nonbank leverage in sovereign bond markets",
+            "organisation": "Financial Stability Board",
+            "publishedDate": "2026-12-14",
+            "sourceType": "regulator",
+            "significance": "The Financial Stability Board proposes common metrics for authorities to monitor nonbank leveraged strategies in sovereign bond markets, including exposures, borrowing and rollover risk. It is a consultation, not a new reporting rule.",
+            "sourceUrl": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets",
+            "accessedDate": "2026-12-20"
+          }
+        },
+        {
           "title": "UK tokenisation roadmap turns infrastructure ambition into a delivery sequence",
           "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
           "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-07",
@@ -496,25 +514,6 @@
               "status": "manual-verified",
               "verifiedDate": "2026-12-13",
               "reason": "The Bank of England primary page states publication on 6 November 2026, responses from 80 participants, and the median rate expectations shown. The survey records expectations rather than a policy decision."
-            }
-          }
-        },
-        {
-          "title": "Anthropic’s S-1 puts compute commitments and provider economics in view",
-          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
-          "source": "Primary / Anthropic, PBC / U.S. Securities and Exchange Commission / 2026-10-26",
-          "evidence": {
-            "sourceTitle": "Form S-1 Registration Statement",
-            "organisation": "Anthropic, PBC / U.S. Securities and Exchange Commission",
-            "publishedDate": "2026-10-26",
-            "sourceType": "regulator",
-            "significance": "Anthropic’s initial 26 October registration statement discloses provider financial and infrastructure commitments. Its offering terms were incomplete at that filing date; later SEC records say the amended registration became effective on 18 November, so the initial filing should not be treated as the current offering status.",
-            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
-            "accessedDate": "2026-12-06",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-12-06",
-              "reason": "The SEC-hosted Form S-1 states it was filed on 26 October 2026 and shows the proposed offering terms are incomplete and subject to effectiveness. Rechecked the linked primary publication on 6 December 2026. The SEC notice of effectiveness was also checked and records 18 November 2026."
             }
           }
         }
@@ -702,7 +701,7 @@
           }
         },
         {
-          "title": "OFSI extends Maritime Mutual reinsurance wind-down licence and adds monthly reporting",
+          "title": "OFSI extends the Maritime Mutual wind-down licence with monthly reporting",
           "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int20268893924",
           "source": "Primary / UK Office of Financial Sanctions Implementation / 2026-10-07",
           "evidence": {
@@ -710,13 +709,13 @@
             "organisation": "UK Office of Financial Sanctions Implementation",
             "publishedDate": "2026-10-07",
             "sourceType": "regulator",
-            "significance": "OFSI amended and extended this licence on 7 October through 6 October 2027. The amendment adds monthly reporting within 14 days of each month end, while preserving six-year record keeping. Its permissions concern specified pre-designation reinsurance contracts and payments; firms should check the complete terms before relying on the licence.",
+            "significance": "OFSI amended and extended the licence on 7 October through 6 October 2027. Monthly reporting within 14 days of each month end was introduced in July. The permissions concern specified pre-designation insurance or reinsurance contracts; firms should check the complete licence before relying on it.",
             "sourceUrl": "https://www.gov.uk/government/publications/ofsi-general-licence-int20268893924",
-            "accessedDate": "2026-10-11",
+            "accessedDate": "2026-12-20",
             "sourceDateVerification": {
               "status": "manual-verified",
-              "verifiedDate": "2026-11-15",
-              "reason": "The GOV.UK page records a 7 October 2026 amendment; the attached primary licence PDF is signed as amended on that date and sets the revised reporting and expiry terms. Rechecked against the linked primary source on 15 November 2026."
+              "verifiedDate": "2026-12-20",
+              "reason": "The GOV.UK change history confirms the 7 October amendment and identifies July as the introduction of monthly reporting; the official publication notice confirms the 6 October 2027 expiry."
             }
           }
         },
@@ -731,11 +730,11 @@
             "sourceType": "regulator",
             "significance": "The GOV.UK record says its 1 October update changed General Licence INT/2022/2470156 and publication notices for four licence numbers. Firms relying on the Russian oil-services or price-cap permissions should compare the attached versions with internal procedures and confirm any related reporting requirements from the licence text.",
             "sourceUrl": "https://www.gov.uk/government/publications/russian-oil-services-ban",
-            "accessedDate": "2026-10-11",
+            "accessedDate": "2026-12-20",
             "sourceDateVerification": {
               "status": "manual-verified",
-              "verifiedDate": "2026-11-15",
-              "reason": "GOV.UK gives 1 October 2026 as the last-updated date and identifies the licence and publication-notice files changed in that update; the date refers to the recorded revision, not original publication. Rechecked against the linked primary source on 15 November 2026."
+              "verifiedDate": "2026-12-20",
+              "reason": "The official GOV.UK change history identifies 1 October 2026 as the date the listed licence and notices were updated; this is a revision date, not initial publication."
             }
           }
         }
@@ -747,6 +746,20 @@
       "title": "Threats, vulnerabilities, identity, and response.",
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
+        {
+          "title": "CISA flags exploited flaws in collaboration and backup products",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "source": "Primary / US Cybersecurity and Infrastructure Security Agency / 2026-12-18",
+          "evidence": {
+            "sourceTitle": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+            "organisation": "US Cybersecurity and Infrastructure Security Agency",
+            "publishedDate": "2026-12-18",
+            "sourceType": "regulator",
+            "significance": "CISA added ten vulnerabilities to its known-exploited catalogue, including flaws affecting Mitel MiCollab and Acronis Backup. The alert does not establish that a particular financial institution is affected.",
+            "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+            "accessedDate": "2026-12-20"
+          }
+        },
         {
           "title": "An exploited Microsoft ASP.NET flaw makes containment a recovery decision",
           "url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
@@ -792,20 +805,6 @@
             "significance": "Microsoft Threat Intelligence describes how actors use ARTEX for reconnaissance and other attack stages, and provides hunting guidance. These are Microsoft’s observations, not a sector-wide prevalence estimate.",
             "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse",
             "accessedDate": "2026-11-29"
-          }
-        },
-        {
-          "title": "Outage recovery messages can become a phishing lure",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2",
-          "source": "Primary / Microsoft Security Blog / 2026-11-16",
-          "evidence": {
-            "sourceTitle": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
-            "organisation": "Microsoft Security Blog",
-            "publishedDate": "2026-11-16",
-            "sourceType": "company announcement",
-            "significance": "Microsoft reports a high-volume campaign impersonating Microsoft 365 service-health messages. It assesses the activity was likely credential phishing; its evidence did not confirm credential capture or later compromise.",
-            "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2",
-            "accessedDate": "2026-11-22"
           }
         }
       ],
@@ -883,6 +882,20 @@
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
         {
+          "title": "The Bank finalises rules for systemic sterling stablecoins",
+          "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+          "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-15",
+          "evidence": {
+            "sourceTitle": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
+            "organisation": "Bank of England and Prudential Regulation Authority",
+            "publishedDate": "2026-12-15",
+            "sourceType": "regulator",
+            "significance": "The Bank has published final policy and a Code of Practice for sterling-denominated systemic stablecoin issuers. Its requirements apply to firms recognised as systemic by HM Treasury, alongside FCA oversight.",
+            "sourceUrl": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+            "accessedDate": "2026-12-20"
+          }
+        },
+        {
           "title": "Systemic Resilience Council puts shared recovery on the agenda",
           "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
           "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-09",
@@ -931,25 +944,6 @@
               "status": "manual-verified",
               "verifiedDate": "2026-11-22",
               "reason": "Google Cloud Status incident page states the event date as 20 October and describes the europe-west2-b power event and subsequent regional impacts. Primary page rechecked on 22 November 2026."
-            }
-          }
-        },
-        {
-          "title": "Incident with Git Operations, Pull Requests and Actions",
-          "url": "https://www.githubstatus.com/incidents/djlmxz2zd0j7",
-          "source": "Primary / GitHub Status / 2026-10-07",
-          "evidence": {
-            "sourceTitle": "Incident with Git Operations, Pull Requests and Actions",
-            "organisation": "GitHub Status",
-            "publishedDate": "2026-10-07",
-            "sourceType": "company announcement",
-            "significance": "GitHub reported a roughly ten-minute disruption on 7 October affecting Git operations, webhooks, issues, pull requests and Actions. A second service-wide disruption occurred later the same day. The first report says the cause was still under investigation and mitigations were being applied; users of hosted development workflows should check whether release, change-control or recovery plans account for temporary platform unavailability.",
-            "sourceUrl": "https://www.githubstatus.com/incidents/djlmxz2zd0j7",
-            "accessedDate": "2026-10-11",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-15",
-              "reason": "GitHub Status timestamps this incident on 7 October 2026; the initial report identifies a disruption between 15:06 and 15:16 UTC. The primary incident record was checked directly. Rechecked against the linked primary source on 15 November 2026."
             }
           }
         }
@@ -1022,6 +1016,25 @@
       "stillMaterialReviewedAt": "2026-12-06",
       "top5": [
         {
+          "title": "A voting strategy exposes a beneficial-ownership reporting failure",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+          "source": "Primary / US Securities and Exchange Commission / 2026-12-16",
+          "evidence": {
+            "sourceTitle": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+            "organisation": "US Securities and Exchange Commission",
+            "publishedDate": "2026-12-16",
+            "sourceType": "regulator",
+            "significance": "The SEC says RTW acquired and hedged a temporary stake to influence a contested election without making the required disclosure. RTW settled without admitting the findings.",
+            "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+            "accessedDate": "2026-12-20",
+            "sourceDateVerification": {
+              "status": "manual-verified",
+              "verifiedDate": "2026-12-20",
+              "reason": "The SEC press release displays Washington D.C., Dec. 16, 2026; the automated audit extracted an unrelated site date."
+            }
+          }
+        },
+        {
           "title": "SEC proposes a conditional approach to off-channel recordkeeping",
           "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
           "source": "Primary / US Securities and Exchange Commission / 2026-12-10",
@@ -1089,25 +1102,6 @@
               "status": "manual-verified",
               "verifiedDate": "2026-11-22",
               "reason": "The CNIL primary page displays 18 novembre 2026 immediately below its headline and describes the sanction and plaintext passwords. The page date and decision were checked directly."
-            }
-          }
-        },
-        {
-          "title": "European regulators link data protection with value in finance",
-          "url": "https://www.cnil.fr/fr/protection-donnees-valeur-finance-etude-autorites-europeennes",
-          "source": "Primary / Commission nationale de l'informatique et des libertés / 2026-10-16",
-          "evidence": {
-            "sourceTitle": "De la protection des données à la création de valeur en finance : des autorités européennes publient une étude et des bonnes pratiques",
-            "organisation": "Commission nationale de l'informatique et des libertés",
-            "publishedDate": "2026-10-16",
-            "sourceType": "regulator",
-            "significance": "CNIL, the UK ICO and Luxembourg’s CNPD jointly examine how data protection and governance affect trust, resilience, AI use and the valuation of financial data. This is joint analysis and good practice, not a new rule.",
-            "sourceUrl": "https://www.cnil.fr/fr/protection-donnees-valeur-finance-etude-autorites-europeennes",
-            "accessedDate": "2026-11-22",
-            "sourceDateVerification": {
-              "status": "manual-verified",
-              "verifiedDate": "2026-11-22",
-              "reason": "The CNIL primary page displays 16 October 2026 beneath the headline and describes the joint CNIL, ICO and CNPD study. The date was checked directly on the primary page. Primary page rechecked on 22 November 2026."
             }
           }
         }

@@ -52,16 +52,22 @@ function collect(pages, kind, previous, through) {
       // Briefings may follow an administrative preamble in the same message.
       // Match a standalone issue heading, not a sentence discussing the briefing.
       const heading = kind === "daily"
-        ? /^\s*(?:#{1,6}\s*)?(?:\*\*)?daily\s+intelligence(?:\s+briefing)?(?:\*\*)?\s*(?:[·|—–-]|$)/im.exec(item.text)
+        ? /^\s*(?:#{1,6}\s*)?(?:\*\*)?daily\s+intelligence(?:\s+briefing|\s+(?:&|&amp;|and)\s+risk\s+radar)?(?:\*\*)?\s*(?:[·|—–-]|$)/im.exec(item.text)
         : /^\s*(?:#{1,6}\s*)?(?:\*\*)?ai\s+risk\s*(?:&|&amp;|and)\s*frontier\s+brief(?:\*\*)?\s*$/im.exec(item.text);
       if (!heading) continue;
+      // Radar titles also appear in administrative task lists. Only its
+      // standalone Markdown issue heading denotes an emitted edition.
+      if (kind === "daily" && /risk\s+radar/i.test(heading[0]) && !/^\s*#{1,6}\s+daily\s+intelligence/i.test(heading[0])) continue;
       // A documented format example is not an undated delivered issue.
       if (kind === "daily" && /^\s*(?:#{1,6}\s*)?(?:\*\*)?daily\s+intelligence\s*[·|—–-]\s*\\?\[DATE\\?\]/i.test(item.text.slice(heading.index))) continue;
       const date = issueDate(item.text.slice(heading.index));
       if (!date) throw new Error(`A ${kind} briefing has no recognizable issue date; inspect it rather than silently excluding it.`);
       if (date <= previous || date > through) continue;
       if (item.truncated) throw new Error(`The ${kind} issue dated ${date} was truncated; its full content is required.`);
-      issues.push({ date, threadId: id, messageId: item.id || null });
+      const issueText = item.text.slice(heading.index);
+      if (kind === "daily" && /(?:research execution|intelligence production) exception/i.test(issueText.slice(0, 700))) continue;
+      const partial = kind === "daily" && /\b(?:partial intelligence|provisional evidenced subset)\b/i.test(issueText);
+      issues.push({ date, threadId: id, messageId: item.id || null, ...(partial ? { partial: true } : {}) });
     }
   }
   for (const [id, state] of states) {
@@ -92,7 +98,8 @@ export function reconcileBriefings({ previous, through, dailyPages, weeklyPages 
     const date = new Date(ms).toISOString().slice(0, 10);
     if (!daily.some((issue) => issue.date === date)) missingDays.push(date);
   }
-  return { previous, through, daily, latestWeekly: weekly.at(-1), missingDays };
+  const partialDays = [...new Set(daily.filter((issue) => issue.partial).map((issue) => issue.date))];
+  return { previous, through, daily, latestWeekly: weekly.at(-1), missingDays, partialDays };
 }
 
 function main(args) {

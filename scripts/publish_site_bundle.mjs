@@ -1177,6 +1177,14 @@ function renderHomepageJudgement(out, editionRecord) {
   const html = read(file);
   const { observation, executiveJudgement, implication } = editionRecord.judgement;
   const judgementTitle = editionRecord.judgement.title || "A note for the week";
+  const reference = editionRecord.judgement.reference;
+  let sourceLink = "";
+  if (reference) {
+    let url;
+    try { url = new URL(reference.url); } catch { throw new Error("Judgement reference must use a valid HTTPS URL."); }
+    if (url.protocol !== "https:" || url.username || url.password || !reference.label) throw new Error("Judgement reference must use a labelled HTTPS URL without credentials.");
+    sourceLink = `<p class="source-row"><a href="${escapeHtml(url.href)}" rel="noopener noreferrer">${escapeHtml(reference.label)}</a></p>`;
+  }
   const block = `<!-- judgement:start -->
         <section class="home-judgement" aria-labelledby="weekly-judgement-title">
           <header class="judgement-header">
@@ -1188,6 +1196,7 @@ function renderHomepageJudgement(out, editionRecord) {
             <div class="judgement-beat">
               <p class="judgement-label">What happened</p>
               <p class="judgement-text">${escapeHtml(observation)}</p>
+              ${sourceLink}
             </div>
             <div class="judgement-beat">
               <p class="judgement-label">Why it matters</p>

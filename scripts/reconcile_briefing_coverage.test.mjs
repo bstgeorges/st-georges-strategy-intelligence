@@ -14,6 +14,17 @@ test("reads multiple messages in one turn and records absent days without failin
   assert.equal(report.latestWeekly.date, "2026-11-13");
 });
 
+test("recognises provisional radar issues without counting production exceptions as briefings", () => {
+  const radar = page("radar", [
+    ["partial", "# Daily Intelligence &amp; Risk Radar\nSunday, 15 November 2026 | 07:00\nPartial intelligence coverage"],
+    ["failure", "# Daily Intelligence &amp; Risk Radar\nSaturday, 14 November 2026\nResearch execution exception: no briefing was produced."],
+  ]);
+  const report = reconcileBriefings({ ...args, dailyPages: [radar] });
+  assert.deepEqual(report.daily.map((issue) => issue.messageId), ["partial"]);
+  assert.deepEqual(report.partialDays, ["2026-11-15"]);
+  assert.ok(report.missingDays.includes("2026-11-14"));
+});
+
 test("finds issues after a preamble and ignores administrative mentions", () => {
   const mixed = page("d", [["admin", "I updated the Daily Intelligence Briefing instructions.\nDAILY INTELLIGENCE · \\[DATE\\] · 07:00 UK"], ["revised", `${"Administrative preamble. ".repeat(30)}\n\nDAILY INTELLIGENCE · SUNDAY 15 NOVEMBER 2026\nRevised issue`]]);
   assert.deepEqual(reconcileBriefings({ ...args, dailyPages: [mixed] }).daily.map((issue) => issue.id || issue.messageId), ["revised"]);

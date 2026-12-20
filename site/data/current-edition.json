@@ -1,122 +1,136 @@
 {
-  "editionNumber": "Edition 26",
-  "title": "Test recovery across the hand-off.",
-  "weekOf": "2026-12-07",
-  "publicationDate": "2026-12-13",
+  "editionNumber": "Edition 27",
+  "title": "See the leverage across the boundary.",
+  "weekOf": "2026-12-14",
+  "publicationDate": "2026-12-20",
   "canonicalUrl": "https://stgeorgesstrategy.com/brief/",
   "status": "current",
   "signalsRanked": 5,
   "streamsScanned": 8,
-  "mainJudgement": "Test recovery across the hand-off.",
+  "mainJudgement": "See the leverage across the boundary.",
   "committeeQuestion": {
-    "domain": "Agent control",
-    "question": "Which mandatory step can an agent-supported workflow bypass while still producing a plausible result?",
-    "why": "Anthropic describes coordination failures in its own multi-agent research; a separate coding-agent preprint found gaps in procedural adherence.",
-    "evidence": "An execution trace and independent test of a mandatory authorisation or review step.",
+    "domain": "Agent evidence",
+    "question": "Can an agent recognise when a result rests on invalid or insufficient evidence?",
+    "why": "The FEAL preprint tests laboratory agents on interpreting observations; it is not a banking failure-rate study.",
+    "evidence": "One invalid-input scenario and the agent’s recorded decision to stop or escalate.",
     "links": [
       "brief",
       "ai"
     ],
     "references": [
       {
-        "label": "Coding-agent process study",
-        "url": "https://arxiv.org/abs/2612.12229"
+        "label": "FEAL study",
+        "url": "https://arxiv.org/abs/2612.25628"
       }
     ]
   },
   "committeeQuestions": [
     {
-      "domain": "Agent control",
-      "question": "Which mandatory step can an agent-supported workflow bypass while still producing a plausible result?",
-      "why": "Anthropic describes coordination failures in its own multi-agent research; a separate coding-agent preprint found gaps in procedural adherence.",
-      "evidence": "An execution trace and independent test of a mandatory authorisation or review step.",
+      "domain": "Agent evidence",
+      "question": "Can an agent recognise when a result rests on invalid or insufficient evidence?",
+      "why": "The FEAL preprint tests laboratory agents on interpreting observations; it is not a banking failure-rate study.",
+      "evidence": "One invalid-input scenario and the agent’s recorded decision to stop or escalate.",
       "links": [
         "brief",
         "ai"
       ],
       "references": [
         {
-          "label": "Coding-agent process study",
-          "url": "https://arxiv.org/abs/2612.12229"
+          "label": "FEAL study",
+          "url": "https://arxiv.org/abs/2612.25628"
         }
       ]
     },
     {
-      "domain": "Shared recovery",
-      "question": "Can we restore one critical service when a common provider or market dependency is unavailable?",
-      "why": "The Bank of England’s resilience council has made cross-system banking and payments recovery an initial workstream.",
-      "evidence": "A joint recovery exercise showing dependencies, decision owners and unresolved hand-offs.",
+      "domain": "Market leverage",
+      "question": "Can we see our largest nonbank counterparty’s sovereign-bond financing across entities?",
+      "why": "The FSB consultation proposes cross-border measures of exposures, borrowing and rollover risk for authorities.",
+      "evidence": "One counterparty view showing financing, collateral and the gaps that prevent aggregation.",
       "links": [
         "brief",
-        "technology-failure",
-        "third-party"
+        "market-structure"
+      ],
+      "references": [
+        {
+          "label": "FSB consultation",
+          "url": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets"
+        }
       ]
     },
     {
-      "domain": "Cyber containment",
-      "question": "Where could a response to an exploited web-server flaw interrupt a critical service, and who decides the trade-off?",
-      "why": "The NCSC warns of active exploitation of CVE-2026-142748 and notes that isolation may cause an outage.",
-      "evidence": "An affected-system inventory, isolation decision and restoration or alternative-service plan.",
+      "domain": "Security intervention",
+      "question": "Who can authorise a temporary service interruption to apply an urgent security update?",
+      "why": "Australia’s Council of Financial Regulators says some services may need to be temporarily offline for security updates.",
+      "evidence": "A named decision-maker, customer-impact assessment and restart criteria for one service.",
       "links": [
         "brief",
         "cyber",
         "resilience"
+      ],
+      "references": [
+        {
+          "label": "Council statement",
+          "url": "https://www.cfr.gov.au/news/2026/mr-26-08.html"
+        }
       ]
     }
   ],
   "judgement": {
-    "title": "Test recovery across the hand-off.",
-    "editorialAngle": "Test recovery of a critical service across a shared-provider or market dependency.",
-    "distinctFromPrevious": "The previous edition focused on cryptographic migration and staged service recovery; this edition asks whether recovery works across a shared external dependency.",
-    "observation": "The Bank of England’s Systemic Resilience Council first met on 2 December and has made recovery of core banking and payments after severe cyber disruption an initial workstream. Separately, the NCSC reports active exploitation of a Microsoft ASP.NET vulnerability and warns that isolating affected systems can itself interrupt service.",
-    "executiveJudgement": "Both developments point to the same operating question: can a critical service recover when the systems and providers it relies on are disrupted together? The council’s programme is an industry initiative, not evidence that joint recovery is already effective. The vulnerability alert does not establish that any particular bank has been compromised.",
-    "implication": "Choose one critical service and its most consequential external dependency. Ask the service owner and resilience lead to run a joint recovery test, show the point at which the dependency is needed, and bring the agreed fallback, evidence gaps and restoration decision to the next risk committee.",
-    "archiveCorrection": "On 13 December, Edition 26 was updated to lead with shared-service recovery, identify the Systemic Resilience Council and affected Microsoft product, link the NCSC alert, clarify OSFI’s issue and modification dates, and remove repeated questions. A direct link to the coding-agent study was added to Committee Question 01."
+    "title": "See the leverage across the boundary.",
+    "editorialAngle": "Expose gaps in a single nonbank counterparty’s sovereign-bond financing view.",
+    "distinctFromPrevious": "Last week asked whether a critical service could recover across a shared provider. This week asks whether financing exposure can be assembled across legal entities before market stress.",
+    "observation": "The Financial Stability Board has proposed common measures for authorities to monitor leveraged nonbank trading in sovereign bond markets. Its consultation highlights exposures, borrowing and rollover risk, and the difficulty of comparing positions across borders.",
+    "executiveJudgement": "The proposals are for authorities and do not impose a new reporting obligation on firms. They nevertheless point to a practical blind spot: a bank may see individual trades while lacking a joined-up view of financing to the same counterparty across entities. That is an inference about a possible control gap, not a finding that banks currently have one.",
+    "implication": "Ask the financing risk owner to assemble one large nonbank counterparty’s sovereign-bond financing across the group, including collateral and maturity. Bring the resulting view and any material gaps to the next risk committee.",
+    "reference": {
+      "label": "FSB consultation",
+      "url": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets"
+    }
   },
   "weeklyReadout": {
-    "heading": "Can a critical service recover across a shared dependency?",
+    "heading": "Can we see nonbank financing across the group?",
     "steps": [
-      "Choose one critical service and its key external dependency.",
-      "Test the shared recovery hand-off.",
-      "Agree a fallback and the decision owner.",
-      "Bring gaps and restoration evidence to the committee."
+      "Choose one large nonbank financing counterparty.",
+      "Assemble sovereign-bond financing across entities.",
+      "Show collateral, maturity and missing data.",
+      "Bring the view to the risk committee."
     ]
   },
   "topSignals": [
     {
+      "topic": "market-structure",
+      "title": "The FSB targets blind spots in leveraged sovereign-bond trading",
+      "label": "FSB · Consultation · 14 Dec 2026",
+      "why": "The Financial Stability Board proposes common metrics for authorities to monitor nonbank leveraged strategies in sovereign bond markets, including exposures, borrowing and rollover risk. It is a consultation, not a new reporting rule.",
+      "source": "Primary / Financial Stability Board / 2026-12-14"
+    },
+    {
       "topic": "technology-failure",
-      "title": "Systemic Resilience Council puts shared recovery on the agenda",
-      "label": "Bank of England · Council statement · 9 Dec 2026",
-      "why": "The Bank of England’s Systemic Resilience Council first met on 2 December. Its workstreams include recovery of core banking and payments, sterling markets, frontier AI in cyber defence and cryptographic agility.",
-      "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-09"
+      "title": "The Bank finalises rules for systemic sterling stablecoins",
+      "label": "Bank of England · Final policy · 15 Dec 2026",
+      "why": "The Bank has published final policy and a Code of Practice for sterling-denominated systemic stablecoin issuers. Its requirements apply to firms recognised as systemic by HM Treasury, alongside FCA oversight.",
+      "source": "Primary / Bank of England and Prudential Regulation Authority / 2026-12-15"
     },
     {
       "topic": "cyber",
-      "title": "An exploited Microsoft ASP.NET flaw makes containment a recovery decision",
-      "label": "Rapid7 · 11 Dec 2026; NCSC · 9 Dec 2026",
-      "why": "Rapid7 reports exploitation of a Microsoft .NET Framework ASP.NET flaw in customer environments. The NCSC independently reports active exploitation and warns that isolation may interrupt service.",
-      "source": "Primary / Rapid7 Research / 2026-12-11"
+      "title": "CISA flags exploited flaws in collaboration and backup products",
+      "label": "CISA · Exploited vulnerabilities · 18 Dec 2026",
+      "why": "CISA added ten vulnerabilities to its known-exploited catalogue, including flaws affecting Mitel MiCollab and Acronis Backup. The alert does not establish that a particular financial institution is affected.",
+      "source": "Primary / US Cybersecurity and Infrastructure Security Agency / 2026-12-18"
     },
     {
       "topic": "ai",
-      "title": "Agent teams can fail collectively even when individual tasks look sound",
-      "label": "Anthropic · Multi-agent research · 9 Dec 2026",
-      "why": "Anthropic describes collective failures observed in internal multi-agent systems and controlled reproductions; its findings are exploratory research, not production failure rates.",
-      "source": "Primary / Anthropic / 2026-12-09"
-    },
-    {
-      "topic": "resilience",
-      "title": "Canadian supervisor asks firms to accelerate post-quantum migration",
-      "label": "OSFI · Issued 8 Dec; updated 11 Dec 2026",
-      "why": "OSFI expects federally regulated financial institutions to accelerate migration immediately, including third-party dependencies; the letter gives no specific completion date.",
-      "source": "Primary / Office of the Superintendent of Financial Institutions / 2026-12-08"
+      "title": "OpenAI finds gaps in researchers’ oversight of agent decisions",
+      "label": "OpenAI · Research · 18 Dec 2026",
+      "why": "In OpenAI’s internal study, researchers sometimes could not identify decisions made by their agents. The survey concerns research workflows at one organisation, not a financial-services failure rate.",
+      "source": "Primary / OpenAI / 2026-12-18"
     },
     {
       "topic": "data",
-      "title": "SEC proposes a conditional approach to off-channel recordkeeping",
-      "label": "SEC · Proposal · 10 Dec 2026",
-      "why": "The SEC proposes a safe harbour subject to specified policies and conditions, alongside changes to investment-adviser recordkeeping. The proposals are not final rules.",
-      "source": "Primary / US Securities and Exchange Commission / 2026-12-10"
+      "title": "A voting strategy exposes a beneficial-ownership reporting failure",
+      "label": "SEC · Settled order · 16 Dec 2026",
+      "why": "The SEC says RTW acquired and hedged a temporary stake to influence a contested election without making the required disclosure. RTW settled without admitting the findings.",
+      "source": "Primary / US Securities and Exchange Commission / 2026-12-16"
     }
   ]
 }

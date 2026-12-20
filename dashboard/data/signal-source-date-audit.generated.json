@@ -1,16 +1,15 @@
 {
-  "generatedAt": "2026-12-20T09:16:48.930Z",
+  "generatedAt": "2026-12-20T09:21:48.930Z",
   "source": "site/data/signals.json",
   "edition": "2026-12-20",
   "rowCount": 63,
   "uniqueUrlCount": 56,
   "summary": {
     "candidate-match": 26,
-    "match": 13,
+    "match": 14,
     "restricted": 3,
     "manual-verified": 7,
-    "evergreen": 6,
-    "fetch-error": 1
+    "evergreen": 6
   },
   "results": [
     {
@@ -2509,17 +2508,21 @@
     },
     {
       "url": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
-      "finalUrl": "",
-      "status": 0,
+      "finalUrl": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+      "status": 200,
       "expectedDates": [
         "2026-12-02"
       ],
-      "sourceDate": "",
-      "sourceDateEvidence": "",
-      "candidates": [],
-      "result": "fetch-error",
-      "confidence": "fetch-failed",
-      "error": "The operation was aborted due to timeout",
+      "sourceDate": "2026-12-02",
+      "sourceDateEvidence": "body.month-first",
+      "candidates": [
+        {
+          "date": "2026-12-02",
+          "source": "body.month-first"
+        }
+      ],
+      "result": "match",
+      "confidence": "verified",
       "rows": [
         {
           "topic": "technology-failure",
@@ -2931,7 +2934,11 @@
           ],
           "sourceLabel": "Primary / UK Information Commissioner's Office / 2026-11-24",
           "sourceType": "regulator",
-          "manualVerification": null
+          "manualVerification": {
+            "status": "manual-verified",
+            "verifiedDate": "2026-12-20",
+            "reason": "The ICO’s official Welsh-domain copy of the same article displays 24 November 2026 and was read on 20 December; the primary English-domain route returned 403 from the release runner."
+          }
         }
       ]
     },

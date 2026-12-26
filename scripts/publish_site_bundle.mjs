@@ -1699,15 +1699,22 @@ function listLatestDeepDiveArchiveEntries(maxDate = "") {
   return [...latestBySlug.values()];
 }
 
-function archivedDeepDiveTitle(slug, date) {
-  const file = path.join(DEEP_DIVE_ARCHIVE_STORE, slug, date, "index.html");
-  if (!fs.existsSync(file)) return "";
-  const heading = read(file).match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || "";
-  return heading
-    .replace(/<[^>]+>/g, "")
-    .replace(/&amp;/g, "&")
-    .replace(/&quot;/g, '"')
-    .trim();
+// Use only the frozen editorial body. Keep signal headings with their explanations
+// so a regulator named in the explanation also surfaces the original signal.
+function snapshotSearch(file, fallback) {
+  const html = read(file);
+  const title = headingFromHtml(html) || fallback;
+  const body = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || "";
+  const signals = [];
+  const passages = [];
+  const blocks = body.matchAll(/<h3\b[^>]*>[\s\S]*?<\/h3>(?:\s*<p\b[^>]*>[\s\S]*?<\/p>)?|<(h2|h4|p|blockquote|span|strong)\b[^>]*>[\s\S]*?<\/\1>/gi);
+  for (const [block] of blocks) {
+    const text = normaliseLockedText(block);
+    if (!text || text === title) continue;
+    if (/^<h3/i.test(block)) signals.push(text);
+    else passages.push(text);
+  }
+  return { title, passages: [...new Set([...signals, ...passages])] };
 }
 
 // Freezes this edition's brief and topic pages into a persistent, git-tracked store
@@ -1895,8 +1902,8 @@ function generateArchiveHubPages(out, edition) {
       description: "Every dated edition of the weekly brief, preserved exactly as published.",
       cards: briefDates.map((date) => ({
         href: briefEditionRoute(date),
-        meta: `Edition / ${date}`,
-        title: `Weekly Brief — ${date}`,
+        meta: formatDateLong(date),
+        title: headingFromHtml(read(path.join(ARCHIVE_STORE, "brief", date, "index.html"))) || "Weekly Brief",
         description: "Open the brief exactly as it was published that week.",
       })),
       backHref: "/archive/",
@@ -1945,9 +1952,7 @@ function updateArchiveIndexCards(out, edition) {
   const briefDates = listEditionDates(path.join(ARCHIVE_STORE, "brief"), edition);
   const searchRows = briefDates.map((date) => {
     const file = path.join(ARCHIVE_STORE, "brief", date, "index.html");
-    const heading = fs.existsSync(file) ? read(file).match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || "" : "";
-    const title = decodeEntities(stripTags(heading)).replace(/\s+/g, " ").trim();
-    return { date, title: title || `Weekly Brief — ${date}`, href: briefEditionRoute(date), collection: "Weekly Brief" };
+    return { date, ...snapshotSearch(file, "Weekly Brief"), href: briefEditionRoute(date), collection: "Weekly Brief" };
   });
   const topicDateLists = topics.map((topic) => listEditionDates(path.join(ARCHIVE_STORE, "topics", topic), edition));
   const topicDates = new Set(topicDateLists.flat());
@@ -1976,7 +1981,8 @@ function updateArchiveIndexCards(out, edition) {
     const dates = listEditionDates(path.join(ARCHIVE_STORE, "topics", topic), edition);
     const collection = String(meta.title || topic).replace(/\.+$/, "");
     searchRows.push(...dates.map((date) => ({
-      date, title: collection, href: `/signals/${topic}/archive/${date}/`, collection,
+      date, ...snapshotSearch(path.join(ARCHIVE_STORE, "topics", topic, date, "index.html"), collection),
+      href: `/signals/${topic}/archive/${date}/`, collection,
     })));
     cards.push(
       `<a class="archive-card archive-topic" href="/signals/${topic}/archive/"><p class="meta">${dates.length ? `${dates.length} edition${dates.length === 1 ? "" : "s"} archived, latest ${dates[0]}` : "Topic archive"}</p><h3>${escapeHtml(meta.title || topic)}</h3><p>Weekly Top 5, still-material signals, and source trail.</p></a>`,
@@ -1986,8 +1992,9 @@ function updateArchiveIndexCards(out, edition) {
   // The archive hub is an index of distinct pieces, not a changelog of their
   // snapshots. Keep older snapshots addressable but show one card per piece.
   for (const { slug, date } of listLatestDeepDiveArchiveEntries()) {
-    const title = archivedDeepDiveTitle(slug, date) || `Deep Dive — ${slug.replace(/-/g, " ")}`;
-    searchRows.push({ date, title, href: `/deep-dives/${slug}/archive/${date}/`, collection: "Deep Dives" });
+    const entry = snapshotSearch(path.join(DEEP_DIVE_ARCHIVE_STORE, slug, date, "index.html"), "Deep Dive");
+    const { title } = entry;
+    searchRows.push({ date, ...entry, href: `/deep-dives/${slug}/archive/${date}/`, collection: "Deep Dives" });
     cards.push(
       `<a class="archive-card archive-deep-dive" href="/deep-dives/${slug}/archive/${date}/"><p class="meta">Deep Dive / ${formatDateLong(date)}</p><h3>${escapeHtml(title)}</h3><p>Preserved analysis and source trail from the published edition.</p></a>`,
     );

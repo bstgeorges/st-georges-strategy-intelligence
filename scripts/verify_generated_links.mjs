@@ -44,6 +44,20 @@ const TRANSIENT_OFFICIAL_ENDPOINTS = new Set([
   "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
   "https://www.nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update",
 ]);
+// All ten returned HTTP 200 in production run 51847283074 (2026-12-25).
+// Only consecutive timeouts qualify. Never exempt the host or a new citation.
+const EUR_LEX_TIMEOUT_ENDPOINTS = new Set([
+  "https://eur-lex.europa.eu/eli/reg/2022/2554",
+  "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+  "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng",
+  "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+  "https://eur-lex.europa.eu/eli/reg/2024/3005/oj",
+  "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+  "https://eur-lex.europa.eu/eli/reg_del/2025/532/oj",
+  "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32024R1774",
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554",
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606166",
+]);
 // This editorial source is reachable in ordinary browsing but intermittently
 // times out under the parallel CI verifier. Repeated transport failure is
 // recorded as temporary unavailability, while an HTTP error or soft 404 still
@@ -222,6 +236,10 @@ async function fetchUrlOnce(url) {
           bodySample = (await response.text()).slice(0, 12000);
         }
       } catch (error) {
+        // Preserve a negative HEAD or GET even when the next read times out.
+        if (EUR_LEX_TIMEOUT_ENDPOINTS.has(url) && response.status >= 400) {
+          return { url, status: response.status, ok: false, error: String(error) };
+        }
         if (!isAbortError(error) || headResponse.status >= 400) throw error;
         return {
           url,
@@ -245,17 +263,22 @@ async function fetchUrlOnce(url) {
       note: restricted ? "restricted" : unavailable ? "unavailable" : manuallyVerified404 ? "manual-verified" : soft404 ? "soft-404" : "",
     };
   } catch (error) {
-    return { url, ok: false, error: String(error) };
+    return { url, ok: false, error: String(error), timedOut: error?.name === "AbortError" };
   } finally {
     clearTimeout(timer);
   }
 }
 
-async function fetchUrl(url) {
+export async function fetchUrl(url) {
   let lastResult;
+  let timeouts = 0;
   for (let attempt = 1; attempt <= TRANSIENT_RETRY_ATTEMPTS; attempt += 1) {
     lastResult = await fetchUrlOnce(url);
+    if (lastResult.timedOut) timeouts += 1;
     if (lastResult.ok || lastResult.status || attempt === TRANSIENT_RETRY_ATTEMPTS) break;
+  }
+  if (timeouts === TRANSIENT_RETRY_ATTEMPTS && EUR_LEX_TIMEOUT_ENDPOINTS.has(url)) {
+    return { ...lastResult, ok: true, note: "unavailable" };
   }
   if (lastResult && !lastResult.ok && isKnownRestrictedFetchFailure(url, lastResult.error)) {
     return {
@@ -351,7 +374,9 @@ async function main() {
   process.exit(0);
 }
 
-main().catch((error) => {
-  console.error(error.message);
-  process.exit(1);
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((error) => {
+    console.error(error.message);
+    process.exit(1);
+  });
+}
